@@ -1,7 +1,6 @@
 ---
 layout: null
-sitemap:
-  exclude: 'yes'
+sitemap: false
 ---
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
@@ -30,7 +29,11 @@ sitemap:
     {% endunless %}
   {% endfor %}
   {% for page in site.pages %}
-    {% unless page.sitemap.exclude == "yes" or page.name == "feed.xml" %}
+    {% comment %} HTML pages only. Hide a page with "sitemap: false"; redirect pages already set it. {% endcomment %}
+    {% assign filename = page.url | split: "/" | last %}
+    {% assign is_file = false %}
+    {% if filename contains "." %}{% unless filename contains ".html" %}{% assign is_file = true %}{% endunless %}{% endif %}
+    {% unless page.sitemap == false or is_file %}
     <url>
       <loc>{{ site.url }}{{ page.url | remove: "index.html" }}</loc>
       {% if page.sitemap.lastmod %}
