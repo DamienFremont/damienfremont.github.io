@@ -1,6 +1,8 @@
 ---
 layout: default
 permalink: /privacy-policy/
+title: Privacy Policy
+description: "Privacy policy for Damien Fremont's games and applications."
 ---
 
 # PRIVACY POLICY

@@ -4,7 +4,7 @@ tags: bdd cucumber java test
 strapline: "Dev."
 categories: top topcucumber
 thumbnail: "/upload/post-thumbnail-cucumber.png"
-description: "..."
+description: "How to make Cucumber quit after the first failed scenario, with Ruby and Java examples."
 ---
  
 ![alt text](/upload/post-thumbnail-cucumber.png)

@@ -1,6 +1,8 @@
 ---
 layout: default
 permalink: /terms-and-conditions/
+title: Terms and Conditions
+description: "Terms and conditions for Damien Fremont's games, applications and website."
 ---
 
 # Terms and Conditions
