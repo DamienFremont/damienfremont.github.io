@@ -172,7 +172,7 @@ Debug (press F5, or Menu > "Run" > "Start Debugging")
 
 Installation:
 
-1. Download [io_scene_m3d.py](./tools/blender/io_scene_m3d.py)
+1. Download [io_scene_m3d.py](https://github.com/DamienFremont/c99-raylib5-gl3-3dgame-starter/blob/main/tools/blender/io_scene_m3d.py)
 1. Start Blender
 1. Go to menu, "Edit" > "Preferences..." > "Add-ons" tab > "Install..." button
 1. Browse and double click on the downloaded file
@@ -241,7 +241,7 @@ Condition: GPU: RTX-2060, CPU: i5-9600K, RAM: 32 GB
 ## Release
 
 - Source Code (monorepo):
-  - [20260111-c99-raylib5-gl3-3dgame-starter-1.0.0-source-code](/upload/20260111-c99-raylib5-gl3-3dgame-starter-1.0.0-source-code)
+  - [20260111-c99-raylib5-gl3-3dgame-starter-1.0.0-source-code.zip](/upload/20260111-c99-raylib5-gl3-3dgame-starter-1.0.0-source-code.zip)
 - Executable (Win64):
   - [20260111-c99-raylib5-gl3-3dgame-starter-1.0.0-desktop_win64.zip](/upload/20260111-c99-raylib5-gl3-3dgame-starter-1.0.0-desktop_win64.zip)
 - Repository (GitHub):
