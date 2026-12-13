@@ -146,7 +146,7 @@ public class ServiceJAXRS {
   @Produces(MediaType.APPLICATION_JSON)
   public Page<Person> getAll( //
       @QueryParam("sort") String sort, //
-      @QueryParam("page") Integer page, //
+      @QueryParam("pageIndex") Integer page, //
       @QueryParam("size") Integer size) {
     Pageable pageRequest = new PageRequest( //
         ((page == null) ? 0 : (page-1)), //
@@ -241,7 +241,7 @@ app.controller('TableCtrl', function ($scope, Service) {
     var start = pagination.start || 0;
     var number = pagination.number || $scope.itemsByPage;
     Service.get({
-      page : 1+(start/number),
+      pageIndex : 1+(start/number),
       size : number
       },
       function(pageable) {
@@ -344,9 +344,9 @@ pagination.html
     <li ng-if="currentPage > 1">
       <a ng-click="selectPage(currentPage-1)" href="#">
         &lt;</a></li>
-    <li ng-repeat="page in pages" ng-class="{active: page==currentPage}">
-      <a ng-click="selectPage(page)" href="#{{page}}">
-        {{page}}</a></li>
+    <li ng-repeat="pageIndex in pages" ng-class="{active: pageIndex==currentPage}">
+      <a ng-click="selectPage(pageIndex)" href="#{{pageIndex}}">
+        {{pageIndex}}</a></li>
     <li ng-if="currentPage < numPages">
       <a ng-click="selectPage(currentPage+1)" href="#">
         &gt;</a></li>
