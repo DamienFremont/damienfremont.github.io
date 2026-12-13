@@ -2,23 +2,91 @@
 
 :root {
 
-    --violet: #712cf9;
-    --violet-light: #9a67ff;
+    /* SITE: same in both themes */
+    --site-brand: #712cf9;
+    --site-footer-bg: #171d25;
 
-    /* BOOTSTRAP */
-    --bs-primary: var(--violet);
+    /* NAVBAR */
+    --navbar-color: #fff;
 
-    /* SITE */
-    --navbar-color: #FFF;
-    --navbar-bg: var(--violet);
-    --site-box-shadow: #0000001a;
-
-    /* CODE */
+    /* CODE: always dark */
     --code-bg: rgb(70, 75, 85);
     --code-color: rgb(201, 209, 217);
+    --code-block-bg: #161b22;
+    --code-comment: #9a9684;
+}
+
+/* A fixed light or dark panel takes the palette of its own background, whatever the page theme. */
+
+:root,
+[data-bs-theme=light],
+.bg-light {
+    --site-bg: #eeeeee;
+    --site-surface: #ffffff;
+    --site-text: #111111;
+    --site-text-muted: #595f69;
+    --site-strapline: #b84a00;
+    --site-link: #5b1fd6;
+    --site-shadow: #0000001a;
+
+    /* Same colours as above: Bootstrap needs them as numbers */
+    --bs-body-bg-rgb: 238, 238, 238;
+    --bs-body-color-rgb: 17, 17, 17;
+    --bs-tertiary-bg-rgb: 255, 255, 255;
+    --bs-link-color-rgb: 91, 31, 214;
+    --bs-link-hover-color-rgb: 91, 31, 214;
+}
+
+[data-bs-theme=dark],
+.bg-dark {
+    --site-bg: #1e2731;
+    --site-surface: #2e3844;
+    --site-text: #ffffff;
+    --site-text-muted: #b8c0ca;
+    --site-strapline: #ff9a57;
+    --site-link: #b794ff;
+    --site-shadow: #00000033;
+
+    --bs-body-bg-rgb: 30, 39, 49;
+    --bs-body-color-rgb: 255, 255, 255;
+    --bs-tertiary-bg-rgb: 46, 56, 68;
+    --bs-link-color-rgb: 183, 148, 255;
+    --bs-link-hover-color-rgb: 183, 148, 255;
 }
 
 /* BOOTSTRAP */
+
+:root,
+[data-bs-theme=light],
+[data-bs-theme=dark],
+.bg-light,
+.bg-dark {
+    --bs-primary: var(--site-brand);
+    --bs-body-bg: var(--site-bg);
+    --bs-body-color: var(--site-text);
+    --bs-secondary-color: var(--site-text-muted);
+    --bs-secondary-bg: var(--site-surface);
+    --bs-tertiary-bg: var(--site-surface);
+    --bs-link-color: var(--site-link);
+    --bs-link-hover-color: var(--site-link);
+    --bs-box-shadow: 0 .5rem 1rem var(--site-shadow);
+}
+
+/* Bootstrap sets these on the component, so they cannot be set on :root */
+
+.card {
+    --bs-card-bg: var(--site-surface);
+}
+
+.list-group {
+    --bs-list-group-bg: var(--site-surface);
+}
+
+.pagination {
+    --bs-pagination-bg: var(--site-surface);
+    --bs-pagination-active-bg: var(--site-brand);
+    --bs-pagination-active-border-color: var(--site-brand);
+}
 
 .btn-primary {
     background-color: var(--bs-primary) !important;
@@ -26,11 +94,25 @@
 }
 
 .text-primary {
-    color: var(--bs-primary) !important;
+    color: var(--site-link) !important;
+}
+
+.text-secondary {
+    color: var(--site-text-muted) !important;
 }
 
 .bg-primary {
     background-color: var(--bs-primary) !important;
+}
+
+/* Bootstrap's blue focus ring does not show on our colours */
+:focus-visible {
+    outline: 2px solid var(--site-link) !important;
+    outline-offset: 2px;
+}
+
+.bg-primary :focus-visible {
+    outline-color: var(--navbar-color) !important;
 }
 
 .bi {
@@ -70,7 +152,7 @@
 /* HEADER BANNER */
 
 .site-banner a {
-    color: var(--violet-light);
+    color: var(--site-link);
 }
 
 /* TYPOGRAPHY */
@@ -94,7 +176,7 @@
 /* POST */
 
 .site-strapline {
-    color: #f67d6f;
+    color: var(--site-strapline);
 }
 
 img[alt=post-thumbnail], img[alt=post-image], .post-content img {
@@ -127,7 +209,22 @@ pre.highlight {
     overflow: auto;
     font-size: 85%;
     line-height: 1.45;
-    background-color: #161b22 !important;
+    background-color: var(--code-block-bg) !important;
+}
+
+/* syntax.css is a third-party file: override its unreadable colours here */
+
+pre.highlight .c,
+pre.highlight .cm,
+pre.highlight .cp,
+pre.highlight .c1,
+pre.highlight .cs,
+pre.highlight .gu {
+    color: var(--code-comment);
+}
+
+pre.highlight .err {
+    color: var(--code-color);
 }
 
 /* TAGS */
