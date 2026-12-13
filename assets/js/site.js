@@ -52,8 +52,7 @@
     showActiveTheme(getPreferredTheme())
 
     document.querySelector('#bd-theme').addEventListener('click', () => {
-          const storedTheme = getStoredTheme()
-          const theme = (storedTheme == 'dark') ? 'light' : 'dark'
+          const theme = (getPreferredTheme() == 'dark') ? 'light' : 'dark'
           setStoredTheme(theme)
           setTheme(theme)
           showActiveTheme(theme, true)
