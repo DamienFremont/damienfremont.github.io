@@ -11,11 +11,10 @@ Official website (static)
 
 # Getting started
 
-- install ruby 2 rubyinstaller-devkit-2.7.5-1-x64.exe from https://rubyinstaller.org/downloads/
+1. install Ruby 3.3 **with DevKit** (x64) from https://rubyinstaller.org/downloads/
+2. use the same versions as GitHub Pages: https://pages.github.com/versions/ (note: `bundle install` also installs Jekyll. Bundler already comes with Ruby)
 
 ````bash
-gem install jekyll -v '3.9.5'
-gem install bundler -v '1.17.3'
 bundle install
 ````
 
@@ -72,7 +71,7 @@ https://www.damienfremont.com/
 | :------: | -------------------: |
 | Language | HTML, Markdown, Ruby |
 |    UI    |     Bootstrap 5, CSS |
-|   App    |             Jekyll 4 |
+|   App    |          Jekyll 3.10 |
 
 |     Feature     |              State |
 | :-------------: | -----------------: |
