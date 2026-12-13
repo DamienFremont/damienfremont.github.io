@@ -45,3 +45,7 @@ exclude:
   - "/doc"
   - "/docs"
   - "/folder.jpg"
+  - "/README.md"
+  - "/Gemfile"
+  - "/Gemfile.lock"
+  - "/vendor"
