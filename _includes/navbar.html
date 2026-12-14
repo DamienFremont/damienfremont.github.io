@@ -16,11 +16,13 @@
             </button>
         </div>
 
-        <!-- Brand -->
+        <!-- Brand: one logo per theme, site.css shows the right one -->
 
         <a class="site-navbar-brand" href="{{ site.baseurl }}/" rel="home">
-            <img src="{{ site.baseurl }}/assets/img/navbar-brand.png" width="64" height="67" alt="">
-            <span>{{ site.title }}</span>
+            <img class="site-navbar-brand-dark" src="{{ site.baseurl }}/assets/img/navbar-brand-dark-64x.png"
+                width="256" height="64" alt="{{ site.title }}">
+            <img class="site-navbar-brand-light" src="{{ site.baseurl }}/assets/img/navbar-brand-light-64x.png"
+                width="256" height="64" alt="{{ site.title }}">
         </a>
 
         <!-- Right: desktop only, these links are also in the menu -->

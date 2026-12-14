@@ -180,15 +180,16 @@
 .site-navbar-brand {
     display: flex;
     align-items: center;
-    gap: .5rem;
-    font-size: 1.25rem;
-    font-weight: 700;
-    line-height: 1.1;
 }
 
 .site-navbar-brand img {
     width: auto;
     height: 40px;
+}
+
+[data-bs-theme=dark] .site-navbar-brand-light,
+[data-bs-theme=light] .site-navbar-brand-dark {
+    display: none;
 }
 
 /* Mobile: menu, brand, then search and theme on the right */
@@ -232,7 +233,6 @@
     .site-navbar-brand {
         order: 0;
         margin: 0;
-        font-size: 1.75rem;
     }
 
     .site-navbar-brand img {
