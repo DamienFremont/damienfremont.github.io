@@ -1,0 +1,23 @@
+<header class="site-post-header">
+
+    <ul class="site-post-tags">
+        {% for tag in page.tags %}
+        <li><a href="{{ site.baseurl }}/tag/?query={{ tag }}" rel="tag">{{ tag }}</a></li>
+        {% endfor %}
+    </ul>
+
+    <h1>
+        <span class="site-strapline">{{ page.strapline }}</span>
+        {{ page.title }}
+    </h1>
+
+    {% if page.description %}
+    <p class="site-post-intro">{{ page.description | escape }}</p>
+    {% endif %}
+
+    <p class="site-post-meta">
+        By <a href="{{ site.baseurl }}/about">Damien</a>
+        · <time datetime="{{ page.date | date: "%F" }}">{{ page.date | date: "%F" }}</time>
+    </p>
+
+</header>
