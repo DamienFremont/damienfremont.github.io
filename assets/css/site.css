@@ -304,6 +304,25 @@
     text-underline-offset: .375rem;
 }
 
+/* FOOTER */
+
+.site-footer {
+    background-color: var(--site-footer-bg);
+    color: var(--site-text);
+}
+
+.site-footer li a {
+    display: inline-block;
+    padding: .25rem 0;
+    color: var(--site-text-muted);
+    text-decoration: none;
+}
+
+.site-footer li a:hover {
+    color: var(--site-link);
+    text-decoration: underline;
+}
+
 /* TYPOGRAPHY */
 
 .text-limit-line-1 {

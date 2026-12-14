@@ -1,0 +1,18 @@
+<h2 class="h5">Follow on</h2>
+
+<ul class="list-unstyled">
+    <li><a href="https://www.linkedin.com/in/{{ site.linkedin_username }}/" target="_blank" rel="noopener">
+        {% include icons/linkedin.html %} <span class="ms-2">LinkedIn</span></a></li>
+    <li><a href="https://github.com/{{ site.github_username }}" target="_blank" rel="noopener">
+        {% include icons/github.html %} <span class="ms-2">GitHub</span></a></li>
+    <li><a href="https://x.com/{{ site.twitter_username }}" target="_blank" rel="noopener">
+        {% include icons/x.html %} <span class="ms-2">X/Twitter</span></a></li>
+    <li><a href="https://www.facebook.com/DamienFremontBlog/" target="_blank" rel="noopener">
+        {% include icons/facebook.html %} <span class="ms-2">Facebook</span></a></li>
+    <li><a href="https://play.google.com/store/apps/dev?id=8294041563468906844" target="_blank" rel="noopener">
+        {% include icons/googleplay.html %} <span class="ms-2">GooglePlay</span></a></li>
+    {% if site.social.discord_invite %}
+    <li><a href="https://discord.com/invite/{{ site.social.discord_invite }}" target="_blank" rel="noopener">
+        {% include icons/discord.html %} <span class="ms-2">Discord Server</span></a></li>
+    {% endif %}
+</ul>

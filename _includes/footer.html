@@ -1,9 +1,10 @@
-<footer class="bg-body-tertiary">
+<!-- Always dark: it takes the dark palette in both themes -->
+<footer class="site-footer" data-bs-theme="dark">
   <div class="container">
-    <div class="row pt-5">
-      <div class="col-sm-8">
+    <div class="row gy-4 py-5">
 
-        <h4>About damienfremont.com</h4>
+      <div class="col-sm-6 col-lg-4">
+        <h2 class="h5">About damienfremont.com</h2>
         <p>
           damienfremont.com is providing Java and Dev tutorials and code snippets since 2012. All published articles are
           simple and easy to understand and well tested in our development environment.
@@ -11,13 +12,20 @@
         <p>
           Source code in damienfremont.com is licensed under the MIT License, read this Code License.
         </p>
-
       </div>
-      <div class="col-sm-4">
 
-        {% include links.html %}
+      <nav class="col-sm-6 col-lg-2" aria-label="Sections">
+        {% include components/links-sections.html %}
+      </nav>
 
+      <div class="col-sm-6 col-lg-3">
+        {% include components/links-favorites.html %}
       </div>
+
+      <div class="col-sm-6 col-lg-3">
+        {% include components/links-follows.html %}
+      </div>
+
     </div>
     <div class="row border-top py-3">
 
@@ -41,6 +49,5 @@
         <a href="https://getbootstrap.com/" target="_blank" class="text-reset">Bootstrap 5</a>
       </p>
     </div>
-
   </div>
 </footer>
