@@ -9,7 +9,7 @@ description: "Top posts and latest tutorials about Java, JavaScript, Cucumber an
     {% include post-top-section.html %}
 </div>
 
-<h2 class="mt-4 fw-bold">Latest Posts</h2>
+{% include components/section-title.html title="Latest Posts" %}
 
 {% assign posts = site.posts %}
 {% assign limit = 15 %}

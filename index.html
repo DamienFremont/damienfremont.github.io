@@ -2,57 +2,42 @@
 layout: home
 ---
 
-<div class="">
+{% include components/section-title.html title="Projects" url="/games/" %}
 
-        <p class="pagination justify-content-center mt-4">
-            <a class="btn btn-primary btn-lg fw-bold rounded-pill" href="{{ site.baseurl }}/posts/">See More Posts</a>
-        </p>
-
-        <h3 class="fw-bold">Projects</h3>
-
-        <div class="row my-3">
-            <div class="col-sm-4 px-5 px-sm-3 py-3 py-sm-0">
-            {% include components/game-card.html 
-                url="https://store.steampowered.com/app/1920830/Fractal_City/"
-                title="Fractal City (WIP)"
-                type="PLATEFORMER"
-                img="/assets/img/site-games-fractalcity-card.jpg.512x.jpg"
-                steam_url="https://store.steampowered.com/app/1920830/Fractal_City/"
-            %}
-            </div>
-            <div class="col-sm-4 px-5 px-sm-3 py-3 py-sm-0">
-            {% include components/game-card.html 
-                url="https://play.google.com/store/apps/details?id=com.atalantoo.game20483dcars"
-                title="Cars 2048"
-                type="PUZZLE"
-                img="/assets/img/site-games-cars20482-card.jpg.512x.jpg"
-                googleplay_url="https://play.google.com/store/apps/details?id=com.atalantoo.game20483dcars"
-            %}
-            </div>
-            <div class="col-sm-4 px-5 px-sm-3 py-3 py-sm-0">
-            {% include components/game-card.html 
-                url="https://www.damienfremont.com/frimoussethecat/"
-                title="Frimousse The Cat"
-                type="SOCIAL APP"
-                img="/assets/img/site-projects-frimoussesocial-card.512x.jpg"
-            %}
-            </div>
-        </div>
-
-        <p class="pagination justify-content-center p-3">
-            <a class="btn btn-primary btn-lg fw-bold rounded-pill" href="{{ site.baseurl }}/games/">See More Games</a>
-        </p>
-
-       {% include post-top-section.html %}
-        
-        <h3 class="mt-4 fw-bold">Latest Dev Posts</h3>
-
-        {% assign posts = site.posts %}
-        {% assign limit = 15 %}
-        {% include components/post-list.html posts=posts limit=limit %}
-
-        <p class="pagination justify-content-center p-3">
-            <a class="btn btn-primary btn-lg fw-bold rounded-pill" href="{{ site.baseurl }}/posts/">Load More Posts</a>
-        </p>
-
+<div class="site-projects">
+    {% include components/game-card.html
+        url="https://store.steampowered.com/app/1920830/Fractal_City/"
+        title="Fractal City (WIP)"
+        type="PLATEFORMER"
+        img="/assets/img/site-games-fractalcity-card.jpg.512x.jpg"
+        steam_url="https://store.steampowered.com/app/1920830/Fractal_City/"
+    %}
+    {% include components/game-card.html
+        url="https://play.google.com/store/apps/details?id=com.atalantoo.game20483dcars"
+        title="Cars 2048"
+        type="PUZZLE"
+        img="/assets/img/site-games-cars20482-card.jpg.512x.jpg"
+        googleplay_url="https://play.google.com/store/apps/details?id=com.atalantoo.game20483dcars"
+    %}
+    {% include components/game-card.html
+        url="https://www.damienfremont.com/frimoussethecat/"
+        title="Frimousse The Cat"
+        type="SOCIAL APP"
+        img="/assets/img/site-projects-frimoussesocial-card.512x.jpg"
+    %}
 </div>
+
+{% include post-top-section.html %}
+
+{% include components/section-title.html title="Latest Posts" url="/posts/" %}
+
+{% comment %} The latest posts, without the featured ones {% endcomment %}
+{% include home-featured.html %}
+{% assign posts = "" | split: "" %}
+{% for candidate in site.posts %}
+    {% unless ids contains candidate.id %}
+        {% assign posts = posts | push: candidate %}
+    {% endunless %}
+{% endfor %}
+{% assign limit = 9 %}
+{% include components/post-list.html posts=posts limit=limit %}

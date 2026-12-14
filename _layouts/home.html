@@ -2,31 +2,11 @@
 layout: default
 ---
 
-{% comment %} Featured posts: lead, two secondary, side. A wrong ID gets the latest post that is not featured yet. {% endcomment %}
-
-{% assign ids = "" | split: "" | push: site.data.home.lead | push: site.data.home.secondary[0] | push: site.data.home.secondary[1] | push: site.data.home.side %}
-{% assign featured = "" | split: "" %}
-{% for id in ids %}
-    {% assign found = site.posts | where: "id", id | first %}
-    {% unless found %}
-        {% for candidate in site.posts %}
-            {% unless ids contains candidate.id %}
-                {% assign found = candidate %}
-                {% assign ids = ids | push: candidate.id %}
-                {% break %}
-            {% endunless %}
-        {% endfor %}
-    {% endunless %}
-    {% assign featured = featured | push: found %}
-{% endfor %}
-{% assign lead = featured[0] %}
-{% assign second = featured[1] %}
-{% assign third = featured[2] %}
-{% assign side = featured[3] %}
+{% include home-featured.html %}
 
 <div class="site-container">
 
-    <h2 class="fw-bold mt-4 mb-3">Featured Articles</h2>
+    {% include components/section-title.html title="Featured Articles" %}
 
     <div class="site-lead">
 

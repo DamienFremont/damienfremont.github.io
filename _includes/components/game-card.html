@@ -1,49 +1,31 @@
-<div>
+<div class="card shadow site-project">
 
-    <div class="image-container">
+    <a href="{{ include.url }}" target="_blank">
+        <img src="{{ site.baseurl }}{{ include.img }}" alt="{{ include.title }}" loading="lazy">
+    </a>
 
-    {% if include.url %}
-        <a class="text-decoration-none text-reset" href="{{ include.url }}" target="_blank">
-    {% endif %}
+    <div class="card-body">
 
-            <img class="card-img-top rounded shadow {{ img_css }}" src="{{ site.baseurl }}{{ include.img }}" alt="thumbnail">
+        <h3 class="h5 card-title fw-bold">{{ include.title }}</h3>
 
-    {% if include.url %}
+        <p class="card-subtitle text-muted fw-bold">{{ include.type }}</p>
+
+        {% if include.steam_url %}
+        <a class="d-inline-block mt-3" target="_blank" href="{{ include.steam_url }}">
+            <img src="{{ site.baseurl }}/assets/img/btn_steam.png" class="rounded" width="120" height="40" alt="Steam">
         </a>
-    {% endif %}
+        {% endif %}
+        {% if include.googleplay_url %}
+        <a class="d-inline-block mt-3" target="_blank" href="{{ include.googleplay_url }}">
+            <img src="{{ site.baseurl }}/assets/img/btn-googleplay.png" class="rounded" width="120" height="40" alt="Google Play">
+        </a>
+        {% endif %}
+        {% if include.github_url %}
+        <a class="d-inline-block mt-3" target="_blank" href="{{ include.github_url }}">
+            <img src="{{ site.baseurl }}/assets/img/btn-github.png" class="rounded" width="120" height="40" alt="GitHub">
+        </a>
+        {% endif %}
 
     </div>
 
-        <div class="card-body">
-
-            <h5 class="card-title mt-3">
-                <strong>{{ include.title }}</strong>
-            </h5>
-
-            <p class="card-subtitle text-muted">
-                <strong>{{ include.type }}</strong>
-            </p>
-
-            <div class="card-text mt-3">
-
-                {% if include.steam_url %}
-                <a class="store-btn text-decoration-none" target="_blank" href="{{ include.steam_url }}">
-                    <img src="/assets/img/btn_steam.png" class="rounded" width="120" height="40">
-                </a>
-                {% endif %}
-                {% if include.googleplay_url %}
-                <a class="store-btn text-decoration-none" target="_blank" href="{{ include.googleplay_url }}">
-                    <img src="/assets/img/btn-googleplay.png" class="rounded" width="120" height="40">
-                </a>
-                {% endif %}
-                {% if include.github_url %}
-                <a class="store-btn text-decoration-none" target="_blank" href="{{ include.github_url }}">
-                    <img src="/assets/img/btn-github.png" class="rounded" width="120" height="40">
-                </a>
-                {% endif %}
-
-            </div>
-
-        </div>
-   
 </div>
