@@ -1,0 +1,10 @@
+# Featured posts at the top of the home page.
+# An ID is the post's address without the domain. A wrong ID shows the latest post instead.
+
+lead: "/2026/01/11/3d-game-starter-c99-raylib5-opengl3"
+
+secondary:
+  - "/2022/03/01/cars2048-open-source-release" # shown without image on desktop
+  - "/2022/02/20/my-blog-is-turning-10-years-old-today"
+
+side: "/2019/06/20/how-to-photoshop-script-translate-text-then-save-png-for-each-language"

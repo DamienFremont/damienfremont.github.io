@@ -2,47 +2,6 @@
 layout: home
 ---
 
-{% assign post_1 = site.posts | where: 'id', "/2026/01/11/3d-game-starter-c99-raylib5-opengl3" | first %}
-{% assign post_2 = site.posts | where: 'id', "/2022/03/01/cars2048-open-source-release" | first %}
-{% assign post_3 = site.posts | where: 'id', "/2022/02/20/my-blog-is-turning-10-years-old-today" | first %}
-{% assign post_4 = site.posts | where: 'id', "/2021/02/18/test-driven-development-tdd-in-java-helloworld-examples" | first %}
-{% assign post_5 = site.posts | where: 'id', "/2020/07/05/software-architecture-train-wagons-be-agile-and-prioritize-your-stack" | first %}
-{% assign post_6 = site.posts | where: 'id', "/2019/06/20/how-to-photoshop-script-translate-text-then-save-png-for-each-language" | first %}
-
-{% assign post_project_1 = site.posts | where: 'id', "/2026/01/11/3d-game-starter-c99-raylib5-opengl3" | first %}
-{% assign post_project_2 = site.posts | where: 'id', "/2022/03/01/cars2048-open-source-release" | first %}
-
-<!-- DISABLED ADS
-<div class="mb-3">
-
-    {% include components/game-item-container.html 
-        url="https://store.steampowered.com/app/1920830/Fractal_City/"
-        img="/assets/img/site-games-fractalcity-card.jpg.512x.jpg"
-        title="Fractal City (UPCOMING)"
-        type="PLATEFORMER"
-        description="Fractal City is a puzzle and surviving game. Set in a mysterious and old city, it's an innovative new game and will offer gamers hours of unique gameplay."
-        steam_url="https://store.steampowered.com/app/1920830/Fractal_City/"
-        background="/assets/img/site-games-fractalcity-background.jpg"
-    %}
-
-</div>
--->
-<div class="mt-2 mt-md-0">
-        <h2 class="fw-bold">Featured Articles</h2>
-        <div class="row">
-            <div class="col-md-6 my-3">
-                {% include components/post-item-vertical.html post=post_1 img-height="255px" %}
-            </div>
-            <div class="col-md-6">
-                <div class="row my-3">
-                    {% include components/post-item-vertical.html post=post_2 img-height="0px" %}
-                </div>
-                <div class="row my-3">
-                    {% include components/post-item-vertical.html post=post_3 img-height="155px" %}
-                </div>
-            </div>
-        </div>
-</div>
 <div class="">
 
         <p class="pagination justify-content-center mt-4">

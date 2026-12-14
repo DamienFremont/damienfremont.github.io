@@ -8,6 +8,9 @@
 
     --site-on-brand: #111111;
     --site-header-height: 64px;
+    --site-gap: 20px;
+    --site-width: 1000px;
+    --site-side-width: 300px;
 
     /* CODE: always dark */
     --code-bg: rgb(70, 75, 85);
@@ -324,6 +327,53 @@
 .site-footer li a:hover {
     color: var(--site-link);
     text-decoration: underline;
+}
+
+/* PAGE GRID */
+
+.site-container {
+    max-width: var(--site-width);
+    margin: 0 auto;
+    padding: 0 var(--site-gap);
+}
+
+.site-columns,
+.site-lead,
+.site-lead-more {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: var(--site-gap);
+    align-content: start;
+}
+
+@media (min-width: 992px) {
+    .site-columns {
+        grid-template-columns: minmax(0, 1fr) var(--site-side-width);
+    }
+}
+
+/* HOME LEAD: one column, then lead and list, then lead, two cards and side card */
+
+@media (min-width: 768px) {
+    .site-lead {
+        grid-template-columns: minmax(0, 3fr) minmax(0, 2fr);
+    }
+}
+
+@media (min-width: 992px) {
+    .site-lead {
+        grid-template-columns: minmax(0, 1fr) 200px var(--site-side-width);
+    }
+
+    /* Narrow cards: room for the whole title */
+    .site-lead .text-limit-line-2 {
+        -webkit-line-clamp: 5;
+    }
+}
+
+.site-lead-main .card-title {
+    font-size: 1.5rem;
+    -webkit-line-clamp: 5;
 }
 
 /* TYPOGRAPHY */
