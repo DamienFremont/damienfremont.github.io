@@ -6,14 +6,20 @@
     --site-brand: #712cf9;
     --site-footer-bg: #171d25;
 
-    /* NAVBAR */
-    --navbar-color: #fff;
+    --site-on-brand: #fff;
+    --site-header-height: 64px;
 
     /* CODE: always dark */
     --code-bg: rgb(70, 75, 85);
     --code-color: rgb(201, 209, 217);
     --code-block-bg: #161b22;
     --code-comment: #9a9684;
+}
+
+@media (min-width: 992px) {
+    :root {
+        --site-header-height: 84px;
+    }
 }
 
 /* A fixed light or dark panel takes the palette of its own background, whatever the page theme. */
@@ -112,7 +118,7 @@
 }
 
 .bg-primary :focus-visible {
-    outline-color: var(--navbar-color) !important;
+    outline-color: var(--site-on-brand) !important;
 }
 
 .bi {
@@ -123,30 +129,123 @@
 
 /* HEADER NAVBAR */
 
-.site-navbar .navbar-toggler,
-.site-navbar .nav-link,
-.site-navbar #bd-theme {
-    color: var(--navbar-color);
+.site-navbar {
+    background-color: var(--site-surface);
 }
 
-.site-navbar .nav-link svg,
-.site-navbar #bd-theme svg {
-    height: 1.5rem;
+.site-navbar a {
+    color: var(--site-text);
+    text-decoration: none;
+}
+
+.site-navbar a:hover,
+.site-navbar-icon:hover {
+    color: var(--site-link);
+}
+
+.site-navbar-bar {
+    display: flex;
+    align-items: center;
+    height: var(--site-header-height);
+    padding: 0 .5rem;
+}
+
+.site-navbar-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex: none;
+    width: 44px;
+    height: 44px;
+    padding: 0;
+    border: 0;
+    background: none;
+    color: var(--site-text);
+}
+
+.site-navbar-icon svg {
     width: 1.5rem;
+    height: 1.5rem;
 }
 
-.site-navbar .navbar-toggler .bi {
-  width: 1.5rem;
-  height: 1.5rem;
+/* This icon has more empty space around it */
+.site-navbar-icon[aria-controls=site-menu] svg {
+    width: 2rem;
+    height: 2rem;
 }
 
-@media (max-width: 576px) {
-    .site-navbar .theme-switch #bd-theme.btn {
-        padding-left: 0px !important;
+.site-navbar-brand {
+    display: flex;
+    align-items: center;
+    gap: .5rem;
+    font-size: 1.25rem;
+    font-weight: 700;
+    line-height: 1.1;
+}
+
+.site-navbar-brand img {
+    width: auto;
+    height: 40px;
+}
+
+/* Mobile: menu, brand, then search and theme on the right */
+
+.site-navbar-left {
+    display: contents;
+}
+
+.site-navbar-left > :first-child {
+    order: -2;
+}
+
+.site-navbar-brand {
+    order: -1;
+    margin-right: auto;
+}
+
+.site-navbar-right {
+    display: none;
+}
+
+/* Desktop: icons on both sides, brand in the centre */
+
+@media (min-width: 992px) {
+    .site-navbar-bar {
+        display: grid;
+        grid-template-columns: 1fr auto 1fr;
+        padding: 0 1rem;
+    }
+
+    .site-navbar-left,
+    .site-navbar-right {
+        display: flex;
+        gap: .25rem;
+    }
+
+    .site-navbar-right {
+        justify-content: flex-end;
+    }
+
+    .site-navbar-brand {
+        order: 0;
+        margin: 0;
+        font-size: 1.75rem;
+    }
+
+    .site-navbar-brand img {
+        height: 52px;
     }
 }
-.site-navbar .theme-switch #bd-theme.btn {
-    font-weight: 700 !important;
+
+.site-menu {
+    --bs-offcanvas-bg: var(--site-surface);
+    --bs-offcanvas-width: 300px;
+}
+
+.site-menu li a {
+    display: flex;
+    align-items: center;
+    min-height: 44px;
 }
 
 /* HEADER BANNER */

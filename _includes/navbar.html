@@ -1,74 +1,75 @@
-<header class="navbar navbar-expand-md site-navbar bg-primary p-0 shadow">
-    <nav class="container-fluid px-3">
+<header class="site-navbar shadow">
+    <nav class="site-navbar-bar" aria-label="Main">
 
-        <!-- Left -->
-        <a class="navbar-brand ml-2 my-2" href="{{ site.baseurl }}/" rel="home">
-            <img style="height: 38px; width: auto;" src="{{ site.baseurl }}/assets/img/navbar-brand-70x.png" />
+        <!-- Left. On mobile, the brand moves between the menu and the search (see site.css) -->
+
+        <div class="site-navbar-left">
+            <button class="site-navbar-icon" type="button" data-bs-toggle="offcanvas" data-bs-target="#site-menu"
+                aria-controls="site-menu" aria-label="Menu">
+                {% include icons/hamburger.html %}
+            </button>
+            <a class="site-navbar-icon" href="{{ site.baseurl }}/search" aria-label="Search">
+                {% include icons/search.html %}
+            </a>
+            <button class="site-navbar-icon" type="button" id="bd-theme" aria-label="Toggle theme">
+                {% include icons/circle-half-16.html %}
+            </button>
+        </div>
+
+        <!-- Brand -->
+
+        <a class="site-navbar-brand" href="{{ site.baseurl }}/" rel="home">
+            <img src="{{ site.baseurl }}/assets/img/navbar-brand.png" width="64" height="67" alt="">
+            <span>{{ site.title }}</span>
         </a>
 
-        <!-- Right -->
+        <!-- Right: desktop only, these links are also in the menu -->
 
-        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarText"
-            aria-controls="navbarText" aria-expanded="false" aria-label="Toggle navigation">
-            {% include icons/hamburger.html %}
-        </button>
-
-        <!-- Menu -->
-
-        <div class="collapse navbar-collapse" id="navbarText">
-            <ul class="navbar-nav me-auto text-decoration-none">
-                <li class="nav-item ">
-                    <button class="nav-link w-100 text-start" type="button" id="bd-theme" aria-label="Toggle theme">
-                        {% include icons/circle-half-16.html %}
-                        <span class="d-lg-none ms-2" id="bd-theme-text">Theme</span>
-                    </button>
-                </li>
-            </ul>
-            <ul class="navbar-nav">
-                <li class="nav-item">
-                    <a class="nav-link" href="{{ site.baseurl }}/search" rel="home">
-                        {% include icons/search.html %} 
-                        <span class="d-lg-none ms-2" id="bd-theme-text">Search</span>
-                    </a>
-                </li>
-            </ul>
-            <ul class="navbar-nav fw-bold">
-                <li class="nav-item">
-                    <a class="nav-link px-md-3 fs-3" href="{{ site.baseurl }}/" rel="home">HOME</a>
-                </li>
-                <li class="nav-item">
-                    <a class="nav-link px-md-3 fs-3" href="{{ site.baseurl }}/dev">DEV</a>
-                </li>
-                <li class="nav-item">
-                    <a class="nav-link px-md-3 fs-3" href="{{ site.baseurl }}/games">GAMES</a>
-                </li>
-                <li class="nav-item">
-                    <a class="nav-link px-md-3 fs-3" href="{{ site.baseurl }}/about">ABOUT</a>
-                </li>
-            </ul>
-            <ul class="navbar-nav">
-                <li class="nav-item col-6 col-md-auto">
-                    <a class="nav-link p-2" href="https://www.linkedin.com/in/{{ site.linkedin_username }}/"
-                        target="_blank" rel="noopener">
-                        {% include icons/linkedin.html %}
-                        <span class="d-lg-none ms-2" id="bd-theme-text">LinkedIn</span>
-                    </a>
-                </li>
-                <li class="nav-item col-6 col-md-auto">
-                    <a class="nav-link p-2" href="https://github.com/{{ site.github_username }}" target="_blank"
-                        rel="noopener">
-                        {% include icons/github.html %}
-                        <span class="d-lg-none ms-2" id="bd-theme-text">GitHub</span>
-                    </a>
-                </li>
-                <li class="nav-item col-6 col-md-auto">
-                    <a class="nav-link p-2" href="https://x.com/{{ site.twitter_username }}"
-                        target="_blank" rel="noopener">
-                        {% include icons/x.html %}
-                        <span class="d-lg-none ms-2" id="bd-theme-text">X/Twitter</span>
-                    </a>
-                </li>
-            </ul>
+        <div class="site-navbar-right">
+            <a class="site-navbar-icon" href="https://www.linkedin.com/in/{{ site.linkedin_username }}/"
+                target="_blank" rel="noopener" aria-label="LinkedIn">
+                {% include icons/linkedin.html %}
+            </a>
+            <a class="site-navbar-icon" href="https://github.com/{{ site.github_username }}"
+                target="_blank" rel="noopener" aria-label="GitHub">
+                {% include icons/github.html %}
+            </a>
+            <a class="site-navbar-icon" href="https://x.com/{{ site.twitter_username }}"
+                target="_blank" rel="noopener" aria-label="X/Twitter">
+                {% include icons/x.html %}
+            </a>
         </div>
+
     </nav>
+
+    <!-- Menu -->
+
+    <div class="offcanvas offcanvas-start site-menu" tabindex="-1" id="site-menu" aria-labelledby="site-menu-title">
+        <div class="offcanvas-header">
+            <span class="offcanvas-title fs-5 fw-bold text-secondary" id="site-menu-title">Menu</span>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+        </div>
+        <nav class="offcanvas-body" aria-label="Menu">
+            <ul class="list-unstyled fs-4 fw-bold">
+                <li><a href="{{ site.baseurl }}/" rel="home">Home</a></li>
+                <li><a href="{{ site.baseurl }}/dev">Dev</a></li>
+                <li><a href="{{ site.baseurl }}/games">Games</a></li>
+                <li><a href="{{ site.baseurl }}/about">About</a></li>
+            </ul>
+            <ul class="list-unstyled border-top pt-3">
+                <li>
+                    <a href="https://www.linkedin.com/in/{{ site.linkedin_username }}/" target="_blank" rel="noopener">
+                        {% include icons/linkedin.html %} <span class="ms-2">LinkedIn</span></a>
+                </li>
+                <li>
+                    <a href="https://github.com/{{ site.github_username }}" target="_blank" rel="noopener">
+                        {% include icons/github.html %} <span class="ms-2">GitHub</span></a>
+                </li>
+                <li>
+                    <a href="https://x.com/{{ site.twitter_username }}" target="_blank" rel="noopener">
+                        {% include icons/x.html %} <span class="ms-2">X/Twitter</span></a>
+                </li>
+            </ul>
+        </nav>
+    </div>
 </header>
