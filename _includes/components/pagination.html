@@ -26,7 +26,7 @@
         {% for page in (1..paginator.total_pages) %}
             {% if page == paginator.page %}
         <li class="page-item active" aria-current="page">
-            <a class="page-link text-white bg-primary" href="#">{{ page }}</a>
+            <a class="page-link" href="#">{{ page }}</a>
         </li>
             {% elsif page == 1 %}
         <li class="page-item">

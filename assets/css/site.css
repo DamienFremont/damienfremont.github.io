@@ -3,10 +3,10 @@
 :root {
 
     /* SITE: same in both themes */
-    --site-brand: #712cf9;
+    --site-brand: #ff9a57;
     --site-footer-bg: #171d25;
 
-    --site-on-brand: #fff;
+    --site-on-brand: #111111;
     --site-header-height: 64px;
 
     /* CODE: always dark */
@@ -32,15 +32,15 @@
     --site-text: #111111;
     --site-text-muted: #595f69;
     --site-strapline: #b84a00;
-    --site-link: #5b1fd6;
+    --site-link: #b84a00;
     --site-shadow: #0000001a;
 
     /* Same colours as above: Bootstrap needs them as numbers */
     --bs-body-bg-rgb: 238, 238, 238;
     --bs-body-color-rgb: 17, 17, 17;
     --bs-tertiary-bg-rgb: 255, 255, 255;
-    --bs-link-color-rgb: 91, 31, 214;
-    --bs-link-hover-color-rgb: 91, 31, 214;
+    --bs-link-color-rgb: 184, 74, 0;
+    --bs-link-hover-color-rgb: 184, 74, 0;
 }
 
 [data-bs-theme=dark],
@@ -50,14 +50,14 @@
     --site-text: #ffffff;
     --site-text-muted: #b8c0ca;
     --site-strapline: #ff9a57;
-    --site-link: #b794ff;
+    --site-link: #ff9a57;
     --site-shadow: #00000033;
 
     --bs-body-bg-rgb: 30, 39, 49;
     --bs-body-color-rgb: 255, 255, 255;
     --bs-tertiary-bg-rgb: 46, 56, 68;
-    --bs-link-color-rgb: 183, 148, 255;
-    --bs-link-hover-color-rgb: 183, 148, 255;
+    --bs-link-color-rgb: 255, 154, 87;
+    --bs-link-hover-color-rgb: 255, 154, 87;
 }
 
 /* BOOTSTRAP */
@@ -90,6 +90,7 @@
 
 .pagination {
     --bs-pagination-bg: var(--site-surface);
+    --bs-pagination-active-color: var(--site-on-brand);
     --bs-pagination-active-bg: var(--site-brand);
     --bs-pagination-active-border-color: var(--site-brand);
 }
@@ -97,6 +98,7 @@
 .btn-primary {
     background-color: var(--bs-primary) !important;
     border-color: var(--bs-primary) !important;
+    color: var(--site-on-brand) !important;
 }
 
 .text-primary {
@@ -109,6 +111,7 @@
 
 .bg-primary {
     background-color: var(--bs-primary) !important;
+    color: var(--site-on-brand);
 }
 
 /* Bootstrap's blue focus ring does not show on our colours */
