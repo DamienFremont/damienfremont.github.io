@@ -1,20 +1,29 @@
-<header class="site-banner link-underline link-underline-opacity-0 shadow">
-    <div class="container">
+{% assign pages = "Posts,Dev,Games,About" | split: "," %}
+{% assign tags = "java,javascript,angularjs,bootstrap,unity3d,cucumber" | split: "," %}
 
-        <div class="nav-scroller py-1 mb-2">
-            <nav class="nav d-flex justify-content-between">
-                <a class="p-2 nav-link fw-bold" href="/posts/">Posts</a>
-                <a class="p-2 nav-link fw-bold" href="/tag/?query=java">#java</a>
-                <a class="p-2 nav-link fw-bold" href="/tag/?query=javascript">#javascript</a>
-                <a class="p-2 nav-link fw-bold" href="/tag/?query=cucumber">#cucumber</a>
-                <a class="p-2 nav-link fw-bold" href="/tag/?query=unity3d">#unity3D</a>
-                <a class="p-2 nav-link fw-bold" href="https://github.com/damienfremont" target="_blank"
-                    rel="noopener">@GitHub</a>
-                <a class="p-2 nav-link fw-bold" href="https://x.com/damien_fremont" target="_blank" rel="noopener">@Twitter</a>
-                <a class="p-2 nav-link fw-bold" href="https://linktr.ee/frimoussethecat" target="_blank"
-                    rel="noopener">@FrimousseTheCat</a>
-            </nav>
-        </div>
+<nav class="site-banner shadow" aria-label="Topics">
+    <ul>
+        {% for name in pages %}
+        {% assign url = name | downcase | prepend: "/" | append: "/" %}
+        <li><a href="{{ site.baseurl }}{{ url }}" {% if page.url contains url %}aria-current="page"{% endif %}>{{ name }}</a></li>
+        {% endfor %}
+        {% for tag in tags %}
+        <li><a href="{{ site.baseurl }}/tag/?query={{ tag }}" data-tag="{{ tag }}">#{{ tag }}</a></li>
+        {% endfor %}
+    </ul>
+</nav>
 
-    </div>
-</header>
+{% if page.url == "/tag/" %}
+<!-- The tag is in the query string, so only the browser knows which one is active -->
+<script>
+    (() => {
+        const tag = new URLSearchParams(location.search).get('query');
+        const link = [...document.querySelectorAll('.site-banner a')].find(a => a.dataset.tag === tag);
+        if (link) {
+            link.setAttribute('aria-current', 'page');
+            const list = link.closest('ul');
+            list.scrollLeft = link.offsetLeft - (list.clientWidth - link.offsetWidth) / 2;
+        }
+    })();
+</script>
+{% endif %}

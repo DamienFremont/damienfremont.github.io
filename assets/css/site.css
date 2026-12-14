@@ -248,10 +248,60 @@
     min-height: 44px;
 }
 
-/* HEADER BANNER */
+/* HEADER BANNER: one line that scrolls sideways when it does not fit */
+
+.site-banner {
+    background-color: var(--site-surface);
+    border-top: 1px solid var(--bs-border-color);
+}
+
+.site-banner ul {
+    position: relative;
+    display: flex;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    overflow-x: auto;
+    scrollbar-width: none;
+}
+
+.site-banner li {
+    flex: none;
+    padding: .625rem 0;
+}
+
+/* Centred when it fits, without cutting the first items when it does not */
+.site-banner li:first-child {
+    margin-left: auto;
+}
+
+.site-banner li:last-child {
+    margin-right: auto;
+}
 
 .site-banner a {
+    display: block;
+    padding: .25rem 1rem;
+    color: var(--site-text);
+    font-size: .875rem;
+    font-weight: 600;
+    text-decoration: none;
+    outline-offset: -2px;
+}
+
+.site-banner li + li a {
+    border-left: 1px solid var(--bs-border-color);
+}
+
+.site-banner a:hover,
+.site-banner a[aria-current] {
     color: var(--site-link);
+}
+
+.site-banner a[aria-current] {
+    text-decoration: underline;
+    text-decoration-thickness: 2px;
+    text-underline-offset: .375rem;
 }
 
 /* TYPOGRAPHY */
@@ -339,30 +389,4 @@ pre.highlight .err {
 
 ul#search-results li {
     list-style-type: none;
-}
-
-/* NAV SCROLLER */
-
-.nav-scroller {
-  position: relative;
-  z-index: 2;
-  height: 2.75rem;
-  overflow-y: hidden;
-}
-
-.nav-scroller .nav {
-  display: flex;
-  flex-wrap: nowrap;
-  padding-bottom: 1rem;
-  margin-top: -1px;
-  overflow-x: auto;
-  text-align: center;
-  white-space: nowrap;
-  -webkit-overflow-scrolling: touch;
-}
-
-.nav-scroller .nav-link {
-  padding-top: .75rem;
-  padding-bottom: .75rem;
-  font-size: .875rem;
 }
