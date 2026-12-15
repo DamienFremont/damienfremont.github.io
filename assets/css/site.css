@@ -449,6 +449,7 @@
     display: -webkit-box;
     -webkit-line-clamp: 1; /* number of lines to show */
     -webkit-box-orient: vertical;
+    word-break: break-all; /* cut a long word instead of hiding it */
 }
 
 .text-limit-line-2 {
@@ -466,8 +467,8 @@
 }
 
 .site-post-header {
-    max-width: var(--site-width);
     margin-bottom: 1.5rem;
+    overflow-wrap: anywhere;
 }
 
 .site-post-header h1 {
@@ -475,7 +476,6 @@
     font-size: 2rem;
     font-weight: 700;
     line-height: 1.1;
-    overflow-wrap: break-word;
 }
 
 .site-post-tags {
@@ -527,6 +527,41 @@
     .site-post-intro {
         font-size: 1.375rem;
     }
+}
+
+.post-content {
+    font-size: 1.125rem;
+    line-height: 1.6;
+    overflow-wrap: anywhere;
+}
+
+/* Some posts have an h1 in their text: same size as Bootstrap's h2 */
+.post-content h1 {
+    font-size: calc(1.325rem + .9vw);
+}
+
+@media (min-width: 1200px) {
+    .post-content h1 {
+        font-size: 2rem;
+    }
+}
+
+.post-content a {
+    text-decoration-style: dashed;
+    text-decoration-thickness: 1px;
+    text-underline-offset: .25em;
+}
+
+/* Wide content scrolls inside the column */
+
+.post-content table {
+    display: block;
+    overflow-x: auto;
+    overflow-wrap: normal;
+}
+
+.post-content pre.highlight {
+    font-size: .85rem;
 }
 
 img[alt=post-thumbnail], img[alt=post-image], .post-content img {
