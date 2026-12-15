@@ -5,7 +5,11 @@ title: Games
 description: "Games by Damien Fremont, including Fractal City, Cars 2048 and Zombies Must Die."
 ---
 
-<div class="p-0">
+<div class="site-container pt-4">
+    <h1 class="site-page-title">Games</h1>
+</div>
+
+<div>
 
     {% include components/game-item-container.html 
         url="https://store.steampowered.com/app/1920830/Fractal_City/"
@@ -38,17 +42,15 @@ description: "Games by Damien Fremont, including Fractal City, Cars 2048 and Zom
 
 </div>
 
-<div class="container py-3">
+<div class="site-container py-4">
 
-    <h2 class="fw-bold text-secondary"><strong>Press Kits</strong></h2>  
+    <h2 class="site-section-title-text">Press Kits</h2>
     <p>Want a quick to-go bag of these games, wallpapers, and logos? Download this handy zip file.</p>
-    <div class="d-flex flex-row bd-highlight mb-4 mt-4">
+    <div class="d-flex flex-wrap gap-2 my-4">
 
         <a class="btn btn-primary btn-lg fw-bold rounded-pill" 
             href="{{ site.baseurl }}/upload/presskits/damienfremont-cars2048-presskit.zip">Cars 2048 (presskit)</a>
 
-        &nbsp;
-        
         <a class="btn btn-primary btn-lg fw-bold rounded-pill" 
             href="{{ site.baseurl }}/upload/presskits/damienfremont-zombiesmustdie-presskit.zip">Zombies Must Dies (presskit)</a>
 

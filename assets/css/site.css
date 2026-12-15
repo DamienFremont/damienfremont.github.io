@@ -709,6 +709,75 @@ pre.highlight .err {
     border-bottom: 1px solid;
 }
 
+/* PAGES: Games, About, 404, legal */
+
+.site-reading {
+    max-width: 640px;
+    padding-top: 1.5rem;
+    overflow-wrap: anywhere;
+}
+
+.site-404 {
+    max-width: 600px;
+    padding: 1.5rem var(--site-gap) 3rem;
+    text-align: center;
+}
+
+.site-404 h1 {
+    margin: 1.5rem 0;
+    font-size: 4rem;
+    line-height: 1;
+}
+
+/* Picture darkened with the dark page colour, so the text stays readable */
+.site-game {
+    background: linear-gradient(color-mix(in srgb, var(--site-bg) 70%, transparent), color-mix(in srgb, var(--site-bg) 70%, transparent)),
+        var(--site-game-bg) center / cover, var(--site-bg);
+    color: var(--site-text);
+}
+
+.site-section-title-text {
+    color: var(--site-text-muted);
+    font-size: 1.5rem;
+    font-weight: 600;
+}
+
+.site-cv {
+    overflow: hidden;
+    border-radius: var(--site-radius);
+    background-color: var(--site-surface);
+    box-shadow: var(--bs-box-shadow);
+}
+
+.site-cv-side {
+    background-color: var(--site-bg);
+}
+
+.site-cv-side a:hover {
+    color: var(--site-link) !important;
+}
+
+.site-cv .accordion {
+    --bs-accordion-bg: var(--site-surface);
+    --bs-accordion-color: var(--site-text);
+    --bs-accordion-btn-bg: var(--site-surface);
+    --bs-accordion-btn-color: var(--site-text);
+    --bs-accordion-active-bg: var(--site-surface);
+    --bs-accordion-active-color: var(--site-text);
+    --bs-accordion-btn-focus-box-shadow: none;
+}
+
+.site-btn-outline {
+    --bs-btn-color: var(--site-link);
+    --bs-btn-border-color: var(--site-link);
+    --bs-btn-hover-color: var(--site-on-brand);
+    --bs-btn-hover-bg: var(--site-brand);
+    --bs-btn-hover-border-color: var(--site-brand);
+    --bs-btn-active-color: var(--site-on-brand);
+    --bs-btn-active-bg: var(--site-brand);
+    --bs-btn-active-border-color: var(--site-brand);
+}
+
 /* LISTS: page titles, search and tag results, pagination */
 
 .site-page-title {

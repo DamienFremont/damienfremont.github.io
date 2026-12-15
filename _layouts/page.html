@@ -2,8 +2,12 @@
 layout: default
 ---
 
-<div class="container">
+<div class="site-container pb-5">
 
+    {% if page.reading %}
+    <div class="site-reading">{{content}}</div>
+    {% else %}
     {{content}}
+    {% endif %}
 
 </div>

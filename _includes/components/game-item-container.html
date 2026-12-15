@@ -1,7 +1,8 @@
-<div class="py-5 bg-dark text-white"
-    style='background: url("{{ include.background }}") 0% 0% / cover;'>
-    
-    <div class="container">
+<!-- Always dark: the text sits on a darkened picture -->
+<section class="site-game py-5" data-bs-theme="dark"
+    style='--site-game-bg: url("{{ include.background }}");'>
+
+    <div class="site-container">
         <div class="row">
             <div class="col-md-6 col-lg-4 d-flex justify-content-center">
 
@@ -9,8 +10,8 @@
                 <a class="text-decoration-none text-reset" href="{{ include.url }}" target="_blank">
                 {% endif %}
                 
-                    <img class="card-img-top rounded shadow {{ img_css }}" style="height: 300px; width: 230px;"
-                        src="{{ site.baseurl }}{{ include.img }}" alt="thumbnail">
+                    <img class="card-img-top rounded shadow" style="height: 300px; width: 230px;"
+                        src="{{ site.baseurl }}{{ include.img }}" alt="{{ include.title }}">
 
                 {% if include.url %}
                 </a>
@@ -23,9 +24,7 @@
                 <a class="text-decoration-none text-reset" href="{{ include.url }}" target="_blank">
                 {% endif %}
 
-                    <h2 class="mt-3">
-                        <strong>{{ include.title }}</strong>
-                    </h2>
+                    <h2 class="mt-3 fw-bold">{{ include.title }}</h2>
 
                     <p class="">
                         <strong>{{ include.type }}</strong>
@@ -42,21 +41,21 @@
 
                 {% if include.url %}
 
-                    <h4>Available on</h4>
+                    <h3 class="h4">Available on</h3>
 
                     {% if include.steam_url %}
                     <a class="store-btn text-decoration-none" target="_blank" href="{{ include.steam_url }}">
-                        <img src="/assets/img/btn_steam.png" class="rounded" width="120" height="40">
+                        <img src="/assets/img/btn_steam.png" class="rounded" width="120" height="40" alt="Steam">
                     </a>
                     {% endif %}
                     {% if include.googleplay_url %}
                     <a class="store-btn text-decoration-none" target="_blank" href="{{ include.googleplay_url }}">
-                        <img src="/assets/img/btn-googleplay.png" class="rounded" width="120" height="40">
+                        <img src="/assets/img/btn-googleplay.png" class="rounded" width="120" height="40" alt="Google Play">
                     </a>
                     {% endif %}
                     {% if include.github_url %}
                     <a class="store-btn text-decoration-none" target="_blank" href="{{ include.github_url }}">
-                        <img src="/assets/img/btn-github.png" class="rounded" width="120" height="40">
+                        <img src="/assets/img/btn-github.png" class="rounded" width="120" height="40" alt="GitHub">
                     </a>
                     {% endif %}
 
@@ -65,4 +64,4 @@
             </div>
         </div>
     </div>
-</div>
+</section>
