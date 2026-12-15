@@ -7,29 +7,16 @@ permalink: /tag/
 
 <!-- REF: https://www.stephanmiller.com/static-site-search/ -->
 
-<div class="pt-3">
-  <p> </p>
-  <h2>Tag &#127991;</h2>
+<div class="pt-4">
+  <h1 class="site-page-title">Tag: <span id="search-term"></span></h1>
 
-  <div class="mb-3 row">
-    <div class="col-auto">
-      <input id="search-box" name="query" type="text" readonly
-        class="form-control-plaintext fw-bold bg-primary rounded px-3">
-    </div>
-  </div>
-
-  <ul id="search-results" class="p-0"></ul>
-
+  <ul id="search-results" class="site-results"></ul>
 </div>
 
-<!-- Import lunr.js from unpkg.com -->
 <script src="/assets/js/lunr-2.3.9.js?version={{ site.time | date: '%Y%m%d_%H%M%S' }}"></script>
-<!-- Custom search script which we will create below -->
-<script src="/assets/js/tag-search.js?version={{ site.time | date: '%Y%m%d_%H%M%S' }}"></script>
+<script src="/assets/js/site-search.js?version={{ site.time | date: '%Y%m%d_%H%M%S' }}"></script>
 
 <script>
-  var searchTerm = getQuery('query');
-  document.getElementById('search-box').setAttribute("value", searchTerm);
-
-  searchFromUrl("/api/search-index.json?version={{ site.time | date: '%Y%m%d_%H%M%S' }}");
+  // Tags only, plus the post's id, as before
+  searchFromUrl("/api/search-index.json?version={{ site.time | date: '%Y%m%d_%H%M%S' }}", ['id', 'tags']);
 </script>

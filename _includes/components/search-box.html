@@ -3,12 +3,12 @@
     <form class="header-search-form row g-1 p-0 m-0" action="/search/" method="get">
         <div class="col">
  
-            <input class="form-control text-black bg-white rounded-start-pill" id="search-box" type="text" name="query" placeholder="Search..." autofocus="autofocus">
+            <input class="form-control text-black bg-white rounded-start-pill" id="search-box" type="search" name="query" placeholder="Search..." aria-label="Search posts" autofocus="autofocus">
             <div class="form-text text-reset offset-1 text-limit-line-1">Examples: test, java, bdd, etc</div>
  
         </div>
         <div class="col-auto">
-            <button type="submit" class="btn btn-light fw-bold rounded-end-pill">
+            <button type="submit" class="btn btn-light fw-bold rounded-end-pill" aria-label="Search">
 
                 {% include icons/search.html %}
                 

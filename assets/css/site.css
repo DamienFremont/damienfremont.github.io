@@ -709,8 +709,76 @@ pre.highlight .err {
     border-bottom: 1px solid;
 }
 
-/* SEARCH */
+/* LISTS: page titles, search and tag results, pagination */
 
-ul#search-results li {
-    list-style-type: none;
+.site-page-title {
+    margin: 0 0 1rem;
+    font-size: 2rem;
+    font-weight: 700;
+    line-height: 1.1;
+    overflow-wrap: anywhere;
+}
+
+.site-results {
+    display: grid;
+    max-width: 640px;
+    gap: 1rem;
+    margin: 1.5rem 0;
+    padding: 0;
+    list-style: none;
+}
+
+.site-result,
+.site-result .col-3 {
+    height: 100px;
+}
+
+.site-result img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.site-results-empty {
+    padding: var(--site-gap);
+    border-radius: var(--site-radius);
+    background-color: var(--site-surface);
+}
+
+.site-pagination {
+    --bs-pagination-color: var(--site-text);
+    --bs-pagination-hover-color: var(--site-link);
+    --bs-pagination-hover-bg: var(--site-surface);
+    --bs-pagination-focus-color: var(--site-link);
+    --bs-pagination-focus-bg: var(--site-surface);
+    --bs-pagination-focus-box-shadow: none;
+    --bs-pagination-disabled-color: var(--site-text-muted);
+    --bs-pagination-disabled-bg: transparent;
+    --bs-pagination-border-width: 0;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: .25rem;
+    font-weight: 700;
+}
+
+.site-pagination .page-item .page-link {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 44px;
+    min-height: 44px;
+    margin: 0;
+    border-radius: var(--site-radius);
+}
+
+/* Seven pages fit on one line at 375 px */
+@media (max-width: 575.98px) {
+    .site-pagination {
+        gap: 2px;
+    }
+
+    .site-pagination .page-item .page-link {
+        min-width: 32px;
+        padding-inline: .25rem;
+    }
 }

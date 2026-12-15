@@ -10,12 +10,12 @@ redirect_from:
   - /devblog/
 ---
 
-<h3 class="pt-0 fw-bold">All Posts - Page {{ paginator.page }}</h3>
+<h1 class="site-page-title">All Posts <span class="text-secondary">- Page {{ paginator.page }}</span></h1>
 
 {% assign posts = paginator.posts %}
 {% assign limit = site.limit %}
 {% include components/post-list.html posts=posts limit=limit %}
 
-<p>
+<div class="my-4">
     {% include components/pagination.html %}
-</p>
+</div>

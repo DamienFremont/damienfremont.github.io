@@ -3,13 +3,17 @@ layout: none
 ---
 {
     {% for post in site.posts %}
-      "{{ post.url | slugify }}": {
-        "title": "{{ post.title | xml_escape }}",
-        "author": "{{ post.author | xml_escape }}",
-        "category": "{{ post.category | xml_escape }}",
-        "tags": "{{ post.tags | xml_escape | replace: "&quot;", "" | replace: "[", "" | replace: "]", "" }}",
+      {{ post.url | slugify | jsonify }}: {
+        "title": {{ post.title | jsonify }},
+        "strapline": {{ post.strapline | default: "" | jsonify }},
+        "date": {{ post.date | date: "%F" | jsonify }},
+        {% if post.thumbnail %}{% capture thumbnail %}/upload/512x{{ post.thumbnail | relative_url }}.512x.jpg{% endcapture %}{% else %}{% capture thumbnail %}{{ site.baseurl }}/assets/img/thumbnail-empty.png{% endcapture %}{% endif %}
+        "thumbnail": {{ thumbnail | jsonify }},
+        "author": {{ post.author | default: "" | jsonify }},
+        "category": {{ post.category | default: "" | jsonify }},
+        "tags": {{ post.tags | join: ", " | jsonify }},
         "content": {{ post.content | strip_html | normalize_whitespace | jsonify }},
-        "url": "{{ post.url | xml_escape }}"
+        "url": {{ post.url | relative_url | jsonify }}
       }{% unless forloop.last %},{% endunless %}
     {% endfor %}
 }
