@@ -1,0 +1,36 @@
+{% comment %}
+Three posts that share the current post's first tag, newest first,
+then the latest posts if the tag has fewer than three others.
+{% endcomment %}
+
+{% assign related_tag = page.tags | first %}
+{% assign related_urls = '' %}
+{% assign related_count = 0 %}
+
+<section class="site-related">
+
+    {% capture related_url %}/tag/?query={{ related_tag }}{% endcapture %}
+    {% include components/section-title.html title="Related Posts" url=related_url %}
+
+    <div class="site-related-list">
+
+        {% for post in site.tags[related_tag] %}
+        {% if related_count < 3 and post.url != page.url %}
+        {% include components/post-item-vertical.html post=post img-height="120px" %}
+        {% assign related_urls = related_urls | append: post.url | append: ' ' %}
+        {% assign related_count = related_count | plus: 1 %}
+        {% endif %}
+        {% endfor %}
+
+        {% for post in site.posts %}
+        {% if related_count >= 3 %}{% break %}{% endif %}
+        {% assign related_key = post.url | append: ' ' %}
+        {% unless post.url == page.url or related_urls contains related_key %}
+        {% include components/post-item-vertical.html post=post img-height="120px" %}
+        {% assign related_count = related_count | plus: 1 %}
+        {% endunless %}
+        {% endfor %}
+
+    </div>
+
+</section>

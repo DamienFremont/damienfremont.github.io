@@ -12,6 +12,7 @@
     --site-width: 1000px;
     --site-side-width: 300px;
     --site-font-serif: Georgia, serif;
+    --site-radius: 8px;
 
     /* CODE: always dark */
     --code-bg: rgb(70, 75, 85);
@@ -573,6 +574,93 @@ img[alt=post-thumbnail] {
     border-radius: 16px;
     border-bottom: 4px solid var(--shadow-bg);
     border-right: 4px solid var(--shadow-bg);
+}
+
+/* END OF POST */
+
+.site-related {
+    margin-top: 2rem;
+}
+
+.site-related-list {
+    display: grid;
+    gap: var(--site-gap);
+}
+
+/* Cards in a row get the same height */
+.site-related-list .card {
+    height: 100%;
+}
+
+@media (min-width: 576px) {
+    .site-related-list {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+}
+
+.site-author {
+    display: flex;
+    gap: var(--site-gap);
+    align-items: flex-start;
+    margin: 2rem 0;
+    padding: var(--site-gap);
+    border-radius: var(--site-radius);
+    background-color: var(--site-surface);
+    box-shadow: var(--bs-box-shadow);
+}
+
+.site-author img {
+    flex: none;
+    width: 72px;
+    height: 72px;
+}
+
+.site-author h2 {
+    margin: 0;
+    font-size: 1.25rem;
+    font-weight: 700;
+}
+
+.site-author h2 a {
+    color: inherit;
+}
+
+.site-author p {
+    margin: .5rem 0 0;
+}
+
+.site-author-role {
+    color: var(--site-text-muted);
+}
+
+.site-author-links {
+    display: flex;
+    gap: .25rem;
+}
+
+.site-author-links a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 44px;
+    height: 44px;
+    color: var(--site-text);
+}
+
+.site-author-links a:hover {
+    color: var(--site-link);
+}
+
+.site-author-links svg {
+    width: 1.25rem;
+    height: 1.25rem;
+}
+
+@media (min-width: 576px) {
+    .site-author img {
+        width: 96px;
+        height: 96px;
+    }
 }
 
 /* CODE */
