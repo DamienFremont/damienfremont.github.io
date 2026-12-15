@@ -27,11 +27,10 @@
     }
 }
 
-/* A fixed light or dark panel takes the palette of its own background, whatever the page theme. */
+/* THEMES. A part with data-bs-theme="dark" gets the dark palette in both themes. */
 
 :root,
-[data-bs-theme=light],
-.bg-light {
+[data-bs-theme=light] {
     --site-bg: #eeeeee;
     --site-surface: #ffffff;
     --site-text: #111111;
@@ -48,8 +47,7 @@
     --bs-link-hover-color-rgb: 184, 74, 0;
 }
 
-[data-bs-theme=dark],
-.bg-dark {
+[data-bs-theme=dark] {
     --site-bg: #1e2731;
     --site-surface: #2e3844;
     --site-text: #ffffff;
@@ -69,9 +67,7 @@
 
 :root,
 [data-bs-theme=light],
-[data-bs-theme=dark],
-.bg-light,
-.bg-dark {
+[data-bs-theme=dark] {
     --bs-primary: var(--site-brand);
     --bs-body-bg: var(--site-bg);
     --bs-body-color: var(--site-text);
@@ -104,10 +100,6 @@
     background-color: var(--bs-primary) !important;
     border-color: var(--bs-primary) !important;
     color: var(--site-on-brand) !important;
-}
-
-.text-primary {
-    color: var(--site-link) !important;
 }
 
 .text-secondary {
@@ -572,8 +564,6 @@ img[alt=post-thumbnail], img[alt=post-image], .post-content img {
 
 img[alt=post-thumbnail] {
     border-radius: 16px;
-    border-bottom: 4px solid var(--shadow-bg);
-    border-right: 4px solid var(--shadow-bg);
 }
 
 /* END OF POST */
