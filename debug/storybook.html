@@ -5,14 +5,14 @@ sitemap: false
 post:
     title: "Gamedev Trello For Project Management"
     url: "http://127.0.0.1:4000/"
-    thumbnail: "upload/debug/post-thumbnail.jpg"
+    thumbnail: "/upload/20260111-thumbnail.png"
     date: "2015-08-07"
     tags: "java"
 
 posts:
   - title: "Gamedev Trello For Project Management"
     url: "http://127.0.0.1:4000/"
-    thumbnail: "upload/debug/post-thumbnail.jpg"
+    thumbnail: "/upload/20260111-thumbnail.png"
     date: "2015-08-07"
     tags: "java"
   - title: "Gamedev Trello For Project Management"
@@ -20,7 +20,7 @@ posts:
     date: "2015-08-07"
     tags: "java"
 
-thumbnail: "upload/debug/post-thumbnail.jpg"
+thumbnail: "/upload/20260111-thumbnail.png"
 
 paginator:
     page: 1
@@ -35,6 +35,7 @@ paginator:
 <html lang="en" data-bs-theme="dark">
 
 <head>
+    {% include components/head-icon.html %}
     <link rel="stylesheet"
         href="{{ site.baseurl }}/assets/css/bootstrap.min.css?version={{ site.time | date: '%Y%m%d_%H%M%S' }}">
     <link rel="stylesheet"

@@ -56,6 +56,10 @@ Sitemap:
   - http://127.0.0.1:4000/privacy-policy/
   - http://127.0.0.1:4000/terms-and-conditions/
 
+# Content
+
+Featured posts on the home page: edit the post IDs in `_data/home.yml` (one lead, two secondary, one side feature). A wrong ID falls back to the latest post.
+
 # Release
 
 ````bash
@@ -79,6 +83,9 @@ https://www.damienfremont.com/
 |    template     | :heavy_check_mark: |
 |     navbar      | :heavy_check_mark: |
 |     palette     | :heavy_check_mark: |
+|   theme-toggle  | :heavy_check_mark: |
+|  category-strip | :heavy_check_mark: |
+|  featured-posts | :heavy_check_mark: |
 |      blog       | :heavy_check_mark: |
 |      tags       | :heavy_check_mark: |
 |   categories    | :heavy_check_mark: |
@@ -89,7 +96,8 @@ https://www.damienfremont.com/
 | latests-widget  |         :no_entry: |
 |       bio       |         :no_entry: |
 |     author      | :heavy_check_mark: |
-|  github-ribbon  | :heavy_check_mark: |
+|  related-posts  | :heavy_check_mark: |
+|   github-link   | :heavy_check_mark: |
 |  breadcrumb     |                :x: |
 |    analytic     | :heavy_check_mark: |
 |     search      | :heavy_check_mark: |
