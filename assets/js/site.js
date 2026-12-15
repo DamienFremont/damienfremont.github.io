@@ -51,6 +51,11 @@
   window.addEventListener('DOMContentLoaded', () => {
     showActiveTheme(getPreferredTheme())
 
+    // Markdown task lists have no label: name each checkbox with its item's text
+    document.querySelectorAll('.task-list-item-checkbox:not([aria-label])').forEach(box => {
+      box.setAttribute('aria-label', box.closest('li').textContent.trim())
+    })
+
     document.querySelector('#bd-theme').addEventListener('click', () => {
           const theme = (getPreferredTheme() == 'dark') ? 'light' : 'dark'
           setStoredTheme(theme)

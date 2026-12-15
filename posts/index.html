@@ -14,7 +14,7 @@ redirect_from:
 
 {% assign posts = paginator.posts %}
 {% assign limit = site.limit %}
-{% include components/post-list.html posts=posts limit=limit %}
+{% include components/post-list.html posts=posts limit=limit heading=2 %}
 
 <div class="my-4">
     {% include components/pagination.html %}

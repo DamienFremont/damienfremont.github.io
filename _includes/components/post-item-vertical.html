@@ -1,20 +1,21 @@
+<!-- parameter: heading, the level of the title (3 by default) -->
+{% assign card_heading = include.heading | default: 3 %}
+
 <a href="{{ include.post.url }}" class="text-decoration-none h-100">
 
     <div class="card shadow">
         <div class="card-img-top" style="height: {{ include.img-height }} !important;">
 
-            {% include components/post-thumbnail.html url=include.post.thumbnail class="rounded-top" %}
+            {% include components/post-thumbnail.html url=include.post.thumbnail class="rounded-top" priority=include.priority %}
 
         </div>
 
         <div class="card-body">
-            <h6 class="card-title 
-                    
-                               fw-bold text-limit-line-2">
+            <h{{ card_heading }} class="h6 card-title fw-bold text-limit-line-2">
                 <span class="site-strapline">{{ include.post.strapline }}</span>
                 {{ include.post.title }}
 
-            </h6>
+            </h{{ card_heading }}>
             <p class="card-text">
                 <small class="text-body-secondary">
 

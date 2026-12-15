@@ -2,6 +2,7 @@
     class="img-fluid {{ include.class }}" 
     style="height: 100%; object-fit: cover; width: 100%;" 
     alt="thumbnail"
+    {% if include.priority %}fetchpriority="high"{% endif %}
 
     {% if include.url %} 
         src="/upload/512x{{ include.url | relative_url }}.512x.jpg"
