@@ -392,6 +392,11 @@
     padding: .25rem 0;
 }
 
+/* /posts/: the list has no title, so its first card starts where a section title would */
+.site-columns > :first-child > div:first-child:not([class]) > .my-3:first-child {
+    margin-top: 1.5rem !important;
+}
+
 /* Projects: image on the left on mobile, on top from sm */
 
 .site-projects {

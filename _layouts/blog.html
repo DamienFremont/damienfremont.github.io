@@ -6,6 +6,8 @@ layout: default
 
     {% if page.layout == 'post' %}
     {% include post-header.html %}
+    {% else %}
+    <h1 class="site-page-title">{{ page.title }}{% if paginator.page %} <span class="text-secondary">- Page {{ paginator.page }}</span>{% endif %}</h1>
     {% endif %}
 
     <div class="site-columns">
