@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "How-to JUnit: Test Driven Development / TDD In Java (Step by step with Helloworld Examples)"
+title: "How-to JUnit: TDD In Java (Test Driven Development)"
 tags: java junit spring tdd test
 strapline: "Dev."
 categories: top top5 topjava
