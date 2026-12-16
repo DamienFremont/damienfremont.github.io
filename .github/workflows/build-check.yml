@@ -1,0 +1,55 @@
+# Build the site like GitHub Pages does, then check its links.
+name: Build and link check
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build-check:
+    runs-on: ubuntu-latest
+    env:
+      LANG: C.UTF-8
+      LC_ALL: C.UTF-8
+      BUNDLE_PATH: vendor/bundle
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: ruby/setup-ruby@v1
+        with:
+          ruby-version: "3.3"
+
+      # Gemfile.lock is made on Windows: add the Linux platform for this run only.
+      - name: Install gems
+        run: |
+          bundle lock --add-platform x86_64-linux
+          bundle install --jobs 4
+          gem install html-proofer --no-document
+
+      - name: Build site
+        run: bundle exec jekyll build
+
+      # Broken internal links, images and scripts fail the build.
+      - name: Check internal links
+        run: >
+          htmlproofer ./_site
+          --disable-external
+          --ignore-missing-alt
+          --allow-missing-href
+          --no-enforce-https
+
+      # External sites go down or block bots: report only, never fail.
+      - name: Check external links
+        continue-on-error: true
+        run: >
+          htmlproofer ./_site
+          --checks Links
+          --no-check-internal-hash
+          --ignore-status-codes "0,403,429,999"
+          --typhoeus '{"followlocation":true,"connecttimeout":10,"timeout":30}'
+          --hydra '{"max_concurrency":10}'
+          --no-enforce-https
