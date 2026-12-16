@@ -15,8 +15,8 @@ In this tutorial, you will see how to generate a website with your existing mark
  
 ## Example
  
-[http://damienfremont.github.io/blog/](http://damienfremont.github.io/blog/)
-http://damienfremont.github.io/blog/
+[https://damienfremont.github.io/blog/](https://damienfremont.github.io/blog/)
+https://damienfremont.github.io/blog/
  
 ![post-image](/upload/170607104420250.png)
  

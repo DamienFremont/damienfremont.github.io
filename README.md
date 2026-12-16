@@ -2,7 +2,7 @@ damienfremont.github.io
 =======================
 
 Official website (static) 
-- http://damienfremont.com
+- https://damienfremont.com
 
 
 ![img](./docs/README.md-screenshot.png)

@@ -218,7 +218,7 @@ https://github.com/DamienFremont/damienfremont.com-blog-labs/tree/master/2016011
 [http://www.bennadel.com/blog/2758-creating-a-pre-bootstrap-loading-screen-in-angularjs.htm](http://www.bennadel.com/blog/2758-creating-a-pre-bootstrap-loading-screen-in-angularjs.htm)
 http://www.bennadel.com/blog/2758-creating-a-pre-bootstrap-loading-screen-in-angularjs.htm
  
-[JavaEE AngularJS : Loading Screen](http://damienfremont.com/2016/01/18/javaee-angularjs-loading-screen/)
+[JavaEE AngularJS : Loading Screen](https://damienfremont.com/2016/01/18/javaee-angularjs-loading-screen/)
 JavaEE AngularJS : Loading Screen
  
  

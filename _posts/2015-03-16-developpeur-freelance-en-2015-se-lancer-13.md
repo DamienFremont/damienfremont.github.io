@@ -170,7 +170,7 @@ Exemple : j’ai pris le minimum, une mutuelle. On verra bien après si l’acti
  
 C’était la partie énervante du projet. La suite dans “Développeur freelance en 2015 : trouver une mission (2/3)”.
  
-[Développeur freelance en 2015 : la routine, les missions (2/3)](http://damienfremont.com/2015/12/03/developpeur-freelance-en-2015-la-routine-les-missions-23/)
+[Développeur freelance en 2015 : la routine, les missions (2/3)](https://damienfremont.com/2015/12/03/developpeur-freelance-en-2015-la-routine-les-missions-23/)
 La suite ici Développeur freelance en 2015 : la routine, les missions (2/3).
  
 # Références
