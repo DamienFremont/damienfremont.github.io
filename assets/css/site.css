@@ -392,6 +392,13 @@
     padding: .25rem 0;
 }
 
+/* Posts: the side column starts level with the post body */
+@media (min-width: 992px) {
+    .site-post-header + .site-columns > :last-child > .site-section-title:first-child {
+        margin-top: 0;
+    }
+}
+
 /* /posts/: the list has no title, so its first card starts where a section title would */
 .site-columns > :first-child > div:first-child:not([class]) > .my-3:first-child {
     margin-top: 1.5rem !important;
