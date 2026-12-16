@@ -9,7 +9,7 @@ description: "Ce tuto permet de tester une interface web de façon rapide et mai
 
 ![alt text](/upload/160523003159655.jpg)
  
-[Tester une webapp avec Selenium Java, PhantomJS et un webserver embarqué ?](http://damienfremont.com/2015/01/18/tester-une-webapp-avec-selenium-java-phantomjs-et-un-webserver-embarque/)
+[Tester une webapp avec Selenium Java, PhantomJS et un webserver embarqué ?](https://damienfremont.com/2015/01/18/tester-une-webapp-avec-selenium-java-phantomjs-et-un-webserver-embarque/)
 Ce tuto permet de tester une interface web de façon rapide et maintenable en utilisant Fluentlenium avec les classiques JUnit, Selenium et FestAssert. C’est une version améliorée du tuto Tester une webapp avec Selenium Java, PhantomJS et un webserver embarqué ?
  
 

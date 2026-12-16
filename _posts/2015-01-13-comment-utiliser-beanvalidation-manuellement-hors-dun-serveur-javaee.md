@@ -27,7 +27,7 @@ pom.xml
     <groupId>com.damienfremont.blog</groupId>
     <artifactId>20150113-javaee-beanvalidator</artifactId>
     <version>0.0.1-SNAPSHOT</version>
-    <url>http://damienfremont.com</url>
+    <url>https://damienfremont.com</url>
     <dependencies>
         <dependency>
             <groupId>junit</groupId>
