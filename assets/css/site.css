@@ -738,12 +738,6 @@ pre.highlight .err {
     color: var(--site-text);
 }
 
-.site-section-title-text {
-    color: var(--site-text-muted);
-    font-size: 1.5rem;
-    font-weight: 600;
-}
-
 .site-cv {
     overflow: hidden;
     border-radius: var(--site-radius);
