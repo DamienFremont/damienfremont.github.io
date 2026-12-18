@@ -10,6 +10,11 @@
 
         <p class="card-subtitle text-muted fw-bold">{{ include.type }}</p>
 
+        {% if include.button_url %}
+        <a class="d-inline-block mt-3" target="_blank" href="{{ include.button_url }}">
+            <img src="{{ site.baseurl }}/assets/img/btn-button.png" class="rounded" width="120" height="40" alt="Button">
+        </a>
+        {% endif %}
         {% if include.steam_url %}
         <a class="d-inline-block mt-3" target="_blank" href="{{ include.steam_url }}">
             <img src="{{ site.baseurl }}/assets/img/btn_steam.png" class="rounded" width="120" height="40" alt="Steam">

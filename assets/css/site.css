@@ -51,7 +51,7 @@
     --site-bg: #1e2731;
     --site-surface: #2e3844;
     --site-text: #ffffff;
-    --site-text-muted: #b8c0ca;
+    --site-text-muted: #ffffff;
     --site-strapline: #ff9a57;
     --site-link: #ff9a57;
     --site-shadow: #00000033;
@@ -372,12 +372,16 @@
 
 /* SECTIONS */
 
+.site-section-box {
+    background-color: var(--site-surface);
+}
+
 .site-section-title {
     display: flex;
     align-items: baseline;
     justify-content: space-between;
     gap: var(--site-gap);
-    margin: 1.5rem 0 1rem;
+    padding: 1.5rem 0 1rem;
 }
 
 .site-section-title h2 {
@@ -731,10 +735,9 @@ pre.highlight .err {
     line-height: 1;
 }
 
-/* Picture darkened with the dark page colour, so the text stays readable */
+/* Picture at full brightness */
 .site-game {
-    background: linear-gradient(color-mix(in srgb, var(--site-bg) 70%, transparent), color-mix(in srgb, var(--site-bg) 70%, transparent)),
-        var(--site-game-bg) center / cover, var(--site-bg);
+    background: var(--site-game-bg) center / cover, var(--site-bg);
     color: var(--site-text);
 }
 
@@ -745,9 +748,9 @@ pre.highlight .err {
 }
 
 /* Thin light line between two games */
-.site-game + .site-game {
+/* TODO .site-game + .site-game {
     border-top: 1px solid color-mix(in srgb, var(--site-text) 25%, transparent);
-}
+} */
 
 .site-cv {
     overflow: hidden;
