@@ -738,6 +738,11 @@ pre.highlight .err {
     color: var(--site-text);
 }
 
+/* Thin light line between two games */
+.site-game + .site-game {
+    border-top: 1px solid color-mix(in srgb, var(--site-text) 25%, transparent);
+}
+
 .site-cv {
     overflow: hidden;
     border-radius: var(--site-radius);
