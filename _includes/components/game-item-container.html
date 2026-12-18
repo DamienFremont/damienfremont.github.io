@@ -1,6 +1,6 @@
-<!-- Always dark: the text sits on a darkened picture -->
+<!-- Always dark: the text sits on a darkened picture. "color" (optional) colours the line above the store buttons -->
 <section class="site-game py-5" data-bs-theme="dark"
-    style='--site-game-bg: url("{{ include.background }}");'>
+    style='--site-game-bg: url("{{ include.background }}");{% if include.color %} --site-game-accent: {{ include.color }};{% endif %}'>
 
     <div class="site-container">
         <div class="row">
@@ -37,7 +37,7 @@
                 </a>
                 {% endif %}
 
-                <hr />
+                <hr class="site-game-rule" />
 
                 {% if include.url %}
 

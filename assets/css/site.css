@@ -738,6 +738,12 @@ pre.highlight .err {
     color: var(--site-text);
 }
 
+/* Thick line between a game's text and its store buttons, in the game's colour (include parameter "color") */
+.site-game-rule {
+    border-top: 5px solid var(--site-game-accent, var(--site-brand));
+    opacity: 1;
+}
+
 /* Thin light line between two games */
 .site-game + .site-game {
     border-top: 1px solid color-mix(in srgb, var(--site-text) 25%, transparent);
