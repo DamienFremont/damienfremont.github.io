@@ -1,5 +1,5 @@
 {% assign pages = "Posts,Dev,Games,About" | split: "," %}
-{% assign tags = "java,javascript,angularjs,bootstrap,unity3d,cucumber" | split: "," %}
+{% assign tags = "java,javascript,test" | split: "," %}
 
 <nav class="site-banner shadow" aria-label="Topics">
     <ul>
@@ -10,6 +10,8 @@
         {% for tag in tags %}
         <li><a href="{{ site.baseurl }}/tag/?query={{ tag }}" data-tag="{{ tag }}">#{{ tag }}</a></li>
         {% endfor %}
+        <li><a href="{{ site.baseurl }}/frimoussethecat/" data-tag="frimoussesocial" target="_blank">@Frimousse</a></li>
+        <li><a href="{{ site.baseurl }}/streetbooze/" data-tag="streetbooze" target="_blank">@Streetbooze</a></li>
     </ul>
 </nav>
 
