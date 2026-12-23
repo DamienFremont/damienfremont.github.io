@@ -102,6 +102,11 @@
     color: var(--site-on-brand) !important;
 }
 
+.btn-primary-link {
+    font-weight: 700;
+    padding-block: 0;
+}
+
 .text-secondary {
     color: var(--site-text-muted) !important;
 }
