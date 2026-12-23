@@ -102,11 +102,6 @@
     color: var(--site-on-brand) !important;
 }
 
-.btn-primary-link {
-    font-weight: 700;
-    padding-block: 0;
-}
-
 .text-secondary {
     color: var(--site-text-muted) !important;
 }
@@ -114,6 +109,11 @@
 .bg-primary {
     background-color: var(--bs-primary) !important;
     color: var(--site-on-brand);
+}
+
+.text-bg-primary {
+    background-color: var(--bs-primary) !important;
+    color: var(--site-on-brand) !important;
 }
 
 /* Bootstrap's blue focus ring does not show on our colours */
