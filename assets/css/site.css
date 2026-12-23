@@ -776,17 +776,6 @@ pre.highlight .err {
     --bs-accordion-btn-focus-box-shadow: none;
 }
 
-.site-btn-outline {
-    --bs-btn-color: var(--site-link);
-    --bs-btn-border-color: var(--site-link);
-    --bs-btn-hover-color: var(--site-on-brand);
-    --bs-btn-hover-bg: var(--site-brand);
-    --bs-btn-hover-border-color: var(--site-brand);
-    --bs-btn-active-color: var(--site-on-brand);
-    --bs-btn-active-bg: var(--site-brand);
-    --bs-btn-active-border-color: var(--site-brand);
-}
-
 /* LISTS: page titles, search and tag results, pagination */
 
 .site-page-title {
