@@ -1,18 +1,10 @@
 <!-- SOURCE: https://www.stephanmiller.com/static-site-search/ -->
-<div class="header-search-form border rounded-4 bg-primary g-3 px-3 pt-3 pb-1 m-0 col-sm-12 col-md-8">
-    <form class="header-search-form row g-1 p-0 m-0" action="/search/" method="get">
-        <div class="col">
- 
-            <input class="form-control text-black bg-white rounded-start-pill" id="search-box" type="search" name="query" placeholder="Search..." aria-label="Search posts" autofocus="autofocus">
-            <div class="form-text text-reset offset-1 text-limit-line-1">Examples: test, java, bdd, etc</div>
- 
-        </div>
-        <div class="col-auto">
-            <button type="submit" class="btn btn-light fw-bold rounded-end-pill" aria-label="Search">
-
-                {% include icons/search.html %}
-                
-            </button>
-        </div>
-    </form>
-</div>
+<form class="site-search" action="/search/" method="get">
+    <div class="input-group input-group-lg rounded-pill">
+        <input class="form-control bg-body-tertiary rounded-start-pill" id="search-box" type="search" name="query" placeholder="Search..." aria-label="Search posts" aria-describedby="search-help" autofocus="autofocus">
+        <button type="submit" class="btn btn-primary d-flex align-items-center rounded-end-pill px-4" aria-label="Search">
+            {% include icons/search.html %}
+        </button>
+    </div>
+    <div class="form-text ps-3" id="search-help">Examples: test, java, bdd, etc</div>
+</form>

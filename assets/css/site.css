@@ -791,6 +791,23 @@ pre.highlight .err {
     overflow-wrap: anywhere;
 }
 
+/* Same width as the results */
+.site-search {
+    max-width: 640px;
+}
+
+/* One focus ring around the input and the button */
+.site-search .input-group:has(input:focus-visible) {
+    outline: 2px solid var(--site-link);
+    outline-offset: 2px;
+}
+
+.site-search input:focus-visible {
+    border-color: var(--bs-border-color);
+    outline: 0 !important;
+    box-shadow: none;
+}
+
 .site-results {
     display: grid;
     max-width: 640px;
