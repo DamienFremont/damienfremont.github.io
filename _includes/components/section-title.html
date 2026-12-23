@@ -1,6 +1,6 @@
 <div class="site-section-title">
     <h2>{{ include.title }}</h2>
     {% if include.url %}
-    <a href="{{ site.baseurl }}{{ include.url }}">See all<span class="visually-hidden">: {{ include.title }}</span></a>
+    <a class="btn btn-sm rounded-pill site-btn-outline" href="{{ site.baseurl }}{{ include.url }}">See all<span class="visually-hidden">: {{ include.title }}</span></a>
     {% endif %}
 </div>
