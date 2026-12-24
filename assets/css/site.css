@@ -813,6 +813,12 @@ pre.highlight .err {
     --bs-accordion-btn-focus-box-shadow: none;
 }
 
+/* "Expand all" while a job is closed, "Collapse all" once they are all open */
+.site-cv:has([id^="exp_"]:not(.show)) .site-cv-toggle span:last-child,
+.site-cv:not(:has([id^="exp_"]:not(.show))) .site-cv-toggle span:first-child {
+    display: none;
+}
+
 /* LISTS: page titles, search and tag results, pagination */
 
 .site-page-title {

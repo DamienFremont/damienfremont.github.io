@@ -131,7 +131,16 @@ redirect_from:
 
         <div class="col-md-8">
 
-            <h2>Experience</h2>
+            <div class="d-flex justify-content-between align-items-center">
+                <h2 class="mb-0">Experience</h2>
+                <!-- Targets the closed jobs, or every job once they are all open -->
+                <button class="site-cv-toggle badge rounded-pill text-bg-primary border-0" type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="[id^='exp_']:not(.show), .accordion:not(:has([id^='exp_']:not(.show))) [id^='exp_']">
+                    <span>Expand all</span>
+                    <span>Collapse all</span>
+                </button>
+            </div>
             <hr />
 
             <div class="accordion accordion-flush" id="accordionExample">
