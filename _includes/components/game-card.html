@@ -1,35 +1,29 @@
-<div class="card shadow site-project">
+<div class="site-project">
 
-    <a href="{{ include.url }}" target="_blank">
-        <img src="{{ site.baseurl }}{{ include.img }}" alt="{{ include.title }}" loading="lazy">
+    <a class="site-project-cover" href="{{ include.url }}" target="_blank">
+        <img class="shadow" src="{{ site.baseurl }}{{ include.img }}" alt="{{ include.title }}" loading="lazy">
     </a>
 
-    <div class="card-body">
+    <div>
 
-        <h3 class="h5 card-title fw-bold">{{ include.title }}</h3>
+        <h3 class="h5 mb-1 fw-bold">{{ include.title }}</h3>
 
-        <p class="card-subtitle text-muted fw-bold">{{ include.type }}</p>
+        <p class="site-project-type">{{ include.type }}</p>
 
-        {% if include.button_url %}
-        <a class="d-inline-block mt-3" target="_blank" href="{{ include.button_url }}">
-            <img src="{{ site.baseurl }}/assets/img/btn-button.png" class="rounded" width="120" height="40" alt="Button">
-        </a>
-        {% endif %}
-        {% if include.steam_url %}
-        <a class="d-inline-block mt-3" target="_blank" href="{{ include.steam_url }}">
-            <img src="{{ site.baseurl }}/assets/img/btn_steam.png" class="rounded" width="120" height="40" alt="Steam">
-        </a>
-        {% endif %}
-        {% if include.googleplay_url %}
-        <a class="d-inline-block mt-3" target="_blank" href="{{ include.googleplay_url }}">
-            <img src="{{ site.baseurl }}/assets/img/btn-googleplay.png" class="rounded" width="120" height="40" alt="Google Play">
-        </a>
-        {% endif %}
-        {% if include.github_url %}
-        <a class="d-inline-block mt-3" target="_blank" href="{{ include.github_url }}">
-            <img src="{{ site.baseurl }}/assets/img/btn-github.png" class="rounded" width="120" height="40" alt="GitHub">
-        </a>
-        {% endif %}
+        <div class="site-project-links">
+            {% if include.website_url %}
+            <a target="_blank" href="{{ include.website_url }}" aria-label="{{ include.title }} website">{% include icons/globe.html %}</a>
+            {% endif %}
+            {% if include.steam_url %}
+            <a target="_blank" href="{{ include.steam_url }}" aria-label="{{ include.title }} on Steam">{% include icons/steam.html %}</a>
+            {% endif %}
+            {% if include.googleplay_url %}
+            <a target="_blank" href="{{ include.googleplay_url }}" aria-label="{{ include.title }} on Google Play">{% include icons/googleplay.html %}</a>
+            {% endif %}
+            {% if include.github_url %}
+            <a target="_blank" href="{{ include.github_url }}" aria-label="{{ include.title }} on GitHub">{% include icons/github.html %}</a>
+            {% endif %}
+        </div>
 
     </div>
 
