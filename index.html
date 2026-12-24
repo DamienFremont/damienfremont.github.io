@@ -4,82 +4,73 @@ layout: default
 
 {% include home-data-loader.html %}
 
-<section class="site-game pt-lg-4"
-    style='--site-game-bg: url("/assets/img/bg/curves-1920.webp"); --site-game-accent: #c9a66b;'>
-    <div class="site-container site-section-box">
-        {% include components/section-title.html title="Featured" %}
-        <div class="site-lead">
-            <div class="site-lead-main">
-                {% include components/post-item-vertical.html post=lead img-height="280px" priority=true %}
-            </div>
-            <!-- Horizontal cards, then vertical ones from lg -->
-            <div class="site-lead-more d-lg-none">
-                {% include components/post-item-horizontal.html post=second %}
-                {% include components/post-item-horizontal.html post=third %}
-                {% include components/post-item-horizontal.html post=side %}
-            </div>
-            <div class="site-lead-more d-none d-lg-grid">
-                {% include components/post-item-vertical.html post=second img-height="0px" %}
-                {% include components/post-item-vertical.html post=third img-height="133px" %}
-            </div>
-            <div class="d-none d-lg-block">
-                {% include components/post-item-vertical.html post=side img-height="200px" %}
+<section class="site-container">
+    {% include components/section-title.html title="Featured" %}
+    <div class="site-lead">
+        <div class="site-lead-main">
+            {% include components/post-item-vertical.html post=lead img-height="280px" priority=true %}
+        </div>
+        <!-- Horizontal cards, then vertical ones from lg -->
+        <div class="site-lead-more d-lg-none">
+            {% include components/post-item-horizontal.html post=second %}
+            {% include components/post-item-horizontal.html post=third %}
+            {% include components/post-item-horizontal.html post=side %}
+        </div>
+        <div class="site-lead-more d-none d-lg-grid">
+            {% include components/post-item-vertical.html post=second img-height="0px" %}
+            {% include components/post-item-vertical.html post=third img-height="133px" %}
+        </div>
+        <div class="d-none d-lg-block">
+            {% include components/post-item-vertical.html post=side img-height="200px" %}
+        </div>
+    </div>
+</section>
+
+<section class="site-container">
+    <div class="site-columns">
+        <div>
+            {% include components/section-title.html title="Projects" url="/games/" %}
+            <div class="site-projects">
+                {% include components/game-card.html
+                    url="https://store.steampowered.com/app/1920830/Fractal_City/"
+                    title="Fractal City (WIP)"
+                    type="PLATEFORMER"
+                    img="/assets/img/site-games-fractalcity-card.jpg.512x.jpg"
+                    steam_url="https://store.steampowered.com/app/1920830/Fractal_City/"
+                %}
+                {% include components/game-card.html
+                    url="https://play.google.com/store/apps/details?id=com.atalantoo.game20483dcars"
+                    title="Cars 2048"
+                    type="PUZZLE"
+                    img="/assets/img/site-games-cars20482-card.jpg.512x.jpg"
+                    googleplay_url="https://play.google.com/store/apps/details?id=com.atalantoo.game20483dcars"
+                %}
+                {% include components/game-card.html
+                    url="https://www.damienfremont.com/frimoussethecat/"
+                    title="Frimousse - Cat"
+                    type="SOCIAL APP"
+                    img="/assets/img/site-projects-frimoussesocial-card.512x.jpg"
+                    button_url="https://www.damienfremont.com/frimoussethecat/"
+                %}
             </div>
         </div>
     </div>
 </section>
 
-<section class="site-game"
-    style='--site-game-bg: url("/assets/img/bg/sunset-1920.webp"); --site-game-accent: #c9a66b;'>
-    <div class="site-container site-section-box">
-        <div class="site-columns">
-            <div>
-                {% include components/section-title.html title="Projects" url="/games/" %}
-                <div class="site-projects">
-                    {% include components/game-card.html
-                        url="https://store.steampowered.com/app/1920830/Fractal_City/"
-                        title="Fractal City (WIP)"
-                        type="PLATEFORMER"
-                        img="/assets/img/site-games-fractalcity-card.jpg.512x.jpg"
-                        steam_url="https://store.steampowered.com/app/1920830/Fractal_City/"
-                    %}
-                    {% include components/game-card.html
-                        url="https://play.google.com/store/apps/details?id=com.atalantoo.game20483dcars"
-                        title="Cars 2048"
-                        type="PUZZLE"
-                        img="/assets/img/site-games-cars20482-card.jpg.512x.jpg"
-                        googleplay_url="https://play.google.com/store/apps/details?id=com.atalantoo.game20483dcars"
-                    %}
-                    {% include components/game-card.html
-                        url="https://www.damienfremont.com/frimoussethecat/"
-                        title="Frimousse - Cat"
-                        type="SOCIAL APP"
-                        img="/assets/img/site-projects-frimoussesocial-card.512x.jpg"
-                        button_url="https://www.damienfremont.com/frimoussethecat/"
-                    %}
-                </div>
-            </div>
+<section class="site-container">
+    <div class="site-columns">
+        <div>
+            {% include post-top-section.html %}
+            {% include components/section-title.html title="Latest Posts" url="/posts/" %}
+            {% include author.html %}
         </div>
-    </div>
-</section>
-
-<section class="site-game"
-    style='--site-game-bg: url("/assets/img/bg/curves-1920.webp"); --site-game-accent: #c9a66b;'>
-    <div class="site-container site-section-box">
-        <div class="site-columns">
-            <div>
-                {% include post-top-section.html %}
-                {% include components/section-title.html title="Latest Posts" url="/posts/" %}
-                {% include author.html %}
-            </div>
-            <div>
-                {% assign posts = site.categories['top5'] %}
-                {% include components/post-list-top.html posts=posts %}
-                <br />
-                {% include follow.html %}
-                <br />
-                {% include funding.html %}
-            </div>
+        <div>
+            {% assign posts = site.categories['top5'] %}
+            {% include components/post-list-top.html posts=posts %}
+            <br />
+            {% include follow.html %}
+            <br />
+            {% include funding.html %}
         </div>
     </div>
 </section>

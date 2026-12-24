@@ -377,10 +377,6 @@
 
 /* SECTIONS */
 
-.site-section-box {
-    background-color: var(--site-surface);
-}
-
 .site-section-title {
     display: flex;
     align-items: baseline;
