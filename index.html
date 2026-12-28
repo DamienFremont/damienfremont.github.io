@@ -63,6 +63,17 @@ layout: default
         <div>
             {% include post-top-section.html %}
             {% include components/section-title.html title="Latest Posts" url="/posts/" %}
+
+            {% comment %} The latest posts, without the featured ones: "ids" comes from home-data-loader.html {% endcomment %}
+            {% assign posts = "" | split: "" %}
+            {% for candidate in site.posts %}
+                {% unless ids contains candidate.id %}
+                    {% assign posts = posts | push: candidate %}
+                {% endunless %}
+            {% endfor %}
+            {% assign limit = 9 %}
+            {% include components/post-list.html posts=posts limit=limit %}
+
             {% include author.html %}
         </div>
         <div>
