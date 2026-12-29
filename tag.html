@@ -13,10 +13,8 @@ permalink: /tag/
   <ul id="search-results" class="site-results"></ul>
 </div>
 
-<script src="/assets/js/lunr-2.3.9.js?version={{ site.time | date: '%Y%m%d_%H%M%S' }}"></script>
 <script src="/assets/js/site-search.js?version={{ site.time | date: '%Y%m%d_%H%M%S' }}"></script>
 
 <script>
-  // Tags only, plus the post's id, as before
-  searchFromUrl("/api/search-index.json?version={{ site.time | date: '%Y%m%d_%H%M%S' }}", ['id', 'tags']);
+  findByTag("/api/search-index.json?version={{ site.time | date: '%Y%m%d_%H%M%S' }}");
 </script>

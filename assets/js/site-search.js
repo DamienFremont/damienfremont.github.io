@@ -1,7 +1,50 @@
 // REF: https://www.stephanmiller.com/static-site-search/
-// Used by /search/ and /tag/. Text from the index is set with textContent, never parsed as HTML.
+// /search/ calls findByText(), /tag/ calls findByTag(). Text from the index is set with textContent, never parsed as HTML.
 
-var SEARCH_FIELDS = ['id', 'title', 'author', 'category', 'tags', 'content'];
+/* PUBLIC ******************************** */
+
+// Search page: posts that contain the words, best match first. Needs lunr
+function findByText(url) {
+  var searchTerm = getQuery('query');
+  if (!searchTerm) return;
+  document.getElementById('search-box').value = searchTerm;
+
+  loadPosts(url, posts => {
+    var index = lunr(function () {
+      this.field('id');
+      this.field('title', { boost: 10 }); // The title counts more
+      this.field('author');
+      this.field('category');
+      this.field('tags');
+      this.field('content');
+
+      for (var key in posts) {
+        this.add(Object.assign({ 'id': key }, posts[key]));
+      }
+    });
+
+    var keys = [];
+    try {
+      keys = index.search(searchTerm).map(result => result.ref);
+    } catch (error) { // Lunr rejects some characters, such as a lone ":"
+    }
+    showResults(keys, posts, searchTerm);
+  });
+}
+
+// Tag page: posts with exactly this tag, newest first. Without lunr, which ignores common words such as "other"
+function findByTag(url) {
+  var tag = getQuery('query');
+  if (!tag) return;
+  document.getElementById('search-term').textContent = tag;
+
+  loadPosts(url, posts => {
+    var keys = Object.keys(posts).filter(key => posts[key].tags.split(', ').includes(tag.trim().toLowerCase()));
+    showResults(keys, posts, tag);
+  });
+}
+
+/* PRIVATE: SEARCH ******************************** */
 
 function getQuery(variable) {
   var query = window.location.search.substring(1);
@@ -61,14 +104,15 @@ function resultCard(item) {
   return link;
 }
 
-function showResults(results, store, searchTerm) {
+// "keys" are the posts to show, in order
+function showResults(keys, store, searchTerm) {
   var searchResults = document.getElementById('search-results');
   searchResults.replaceChildren();
 
-  if (results.length) {
-    for (var i = 0; i < results.length; i++) {
+  if (keys.length) {
+    for (var i = 0; i < keys.length; i++) {
       var item = createElement('li');
-      item.append(resultCard(store[results[i].ref]));
+      item.append(resultCard(store[keys[i]]));
       searchResults.append(item);
     }
   } else {
@@ -77,38 +121,9 @@ function showResults(results, store, searchTerm) {
   }
 }
 
-function searchResult(json, searchTerm, fields) {
-  // The title field is given more weight with the "boost" parameter
-  var idx = lunr(function () {
-    for (var i = 0; i < fields.length; i++) {
-      this.field(fields[i], fields[i] === 'title' ? { boost: 10 } : undefined);
-    }
-
-    for (var key in json) {
-      this.add(Object.assign({ 'id': key }, json[key]));
-    }
-  });
-
-  var results;
-  try {
-    results = idx.search(searchTerm);
-  } catch (error) { // Lunr rejects some characters, such as a lone ":"
-    results = [];
-  }
-  showResults(results, json, searchTerm);
-}
-
-function searchFromUrl(url, fields) {
-  var searchTerm = getQuery('query');
-  if (searchTerm) {
-    var searchBox = document.getElementById('search-box');
-    if (searchBox) searchBox.value = searchTerm;
-    var searchLabel = document.getElementById('search-term');
-    if (searchLabel) searchLabel.textContent = searchTerm;
-
-    fetch(url)
-      .then(response => response.json())
-      .then(json => searchResult(json, searchTerm, fields || SEARCH_FIELDS))
-      .catch(error => console.log(error));
-  }
+function loadPosts(url, callback) {
+  fetch(url)
+    .then(response => response.json())
+    .then(callback)
+    .catch(error => console.log(error));
 }
