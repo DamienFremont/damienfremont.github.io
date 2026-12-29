@@ -15,7 +15,7 @@ It covers multiple stages, from project creation to basic scripting.
  
 
  
-# Step 1 : Prepare Environnement
+## Step 1 : Prepare Environnement
  
 You’ll need Unity3d. Get the free version here :
  
@@ -26,7 +26,7 @@ https://unity3d.com/get-unity/
  
 
  
-# Step 2 : Create Project
+## Step 2 : Create Project
  
 So create a new project.
  
@@ -40,7 +40,7 @@ Choose a name for it.
  
 
  
-# Step 3 : Create Main Scene and Game Object
+## Step 3 : Create Main Scene and Game Object
  
 Unity3d needs at least one scene and a game object, to attach scripts on. And because it’s binary file, this can only be made only by using Unity3d SDK.
  
@@ -56,7 +56,7 @@ So create an empty game object.
  
 
  
-# Step 4 : Link Script to Scene
+## Step 4 : Link Script to Scene
  
 JavaScript file needs to be attached to a game object.
  
@@ -96,7 +96,7 @@ Here is a new script ! When script is selected, the Inspector view display scrip
  
 
  
-# Step 5 : Start Scripting
+## Step 5 : Start Scripting
  
 Right click on the script file in the Asset view. Choose Open.
  
@@ -164,7 +164,7 @@ Save your Javascript file.
  
 Save your Script
  
-# Demo
+## Demo
  
 Open your Unity3d SDK and click on Play button.
  
@@ -198,18 +198,18 @@ Then the demo print “Hello world” to the console.
  
 
  
-# Conclusion
+## Conclusion
  
 From there, you can start to script an entire project, without even open Unity3d (only for building). It’s an easier way for building game were programming is a core aspect of the project. Like with procedural generation level or reusable components. Or for those who are not familiar with a 3d software like Unity3d IDE.
  
 Tips : for a full scripting, remove default camera and light from the scene, and add them by scripting.
  
-# Sources
+## Sources
  
 [https://github.com/DamienFremont/damienfremont.com-blog-labs/tree/master/20150624-unity3d-start_scripting](https://github.com/DamienFremont/damienfremont.com-blog-labs/tree/master/20150624-unity3d-start_scripting)
 https://github.com/DamienFremont/damienfremont.com-blog-labs/tree/master/20150624-unity3d-start_scripting
  
-# References
+## References
  
 [http://docs.unity3d.com/Manual/CreatingAndUsingScripts.html](http://docs.unity3d.com/Manual/CreatingAndUsingScripts.html)
 http://docs.unity3d.com/Manual/CreatingAndUsingScripts.html

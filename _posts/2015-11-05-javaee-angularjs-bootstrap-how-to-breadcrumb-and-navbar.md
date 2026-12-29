@@ -12,7 +12,7 @@ A navigation feature: simple responsive navbar, with breadcrumb and home view. U
  
 
  
-# Demo
+## Demo
  
 [http://localhost:8080/20151105-javaee-angularjs-bootstrap-breadcrumb/](http://localhost:8080/20151105-javaee-angularjs-bootstrap-breadcrumb/)
 http://localhost:8080/20151105-javaee-angularjs-bootstrap-breadcrumb/
@@ -67,7 +67,7 @@ All breadcrumb items are clickable (here ‘home’).
  
 
  
-# Source
+## Source
  
 ![alt text](/upload/160523003605857.png)
  
@@ -391,12 +391,12 @@ web.xml
 </web-app>
 ```
  
-# Project
+## Project
  
 [https://github.com/DamienFremont/damienfremont.com-blog-labs/tree/master/20151105-javaee-angularjs-bootstrap-breadcrumb](https://github.com/DamienFremont/damienfremont.com-blog-labs/tree/master/20151105-javaee-angularjs-bootstrap-breadcrumb)
 https://github.com/DamienFremont/damienfremont.com-blog-labs/tree/master/20151105-javaee-angularjs-bootstrap-breadcrumb
  
-# References
+## References
  
 [http://getbootstrap.com/components/#breadcrumbs](http://getbootstrap.com/components/#breadcrumbs)
 http://getbootstrap.com/components/#breadcrumbs

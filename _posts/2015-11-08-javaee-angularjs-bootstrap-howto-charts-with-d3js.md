@@ -12,7 +12,7 @@ Here simple use cases: a static Bar chart and a dynamic Line chart. It’s build
  
 Note: for more advanced use cases, you’ll need to create your own angularjs directive working directly with d3js.
  
-# Demo
+## Demo
  
 [http://localhost:8080/20151108-javaee-angularjs-bootstrap-charts_d3js/](http://localhost:8080/20151108-javaee-angularjs-bootstrap-charts_d3js/)
 http://localhost:8080/20151108-javaee-angularjs-bootstrap-charts_d3js/
@@ -50,7 +50,7 @@ Java Data back-end response (build with Jersey JAX-RS impl).
  
 
  
-# Source
+## Source
  
 ![alt text](/upload/160523003627906.png)
  
@@ -331,12 +331,12 @@ index.html
 </html>
 ```
  
-# Project
+## Project
  
 [https://github.com/DamienFremont/damienfremont.com-blog-labs/tree/master/20151108-javaee-angularjs-bootstrap-charts_d3js](https://github.com/DamienFremont/damienfremont.com-blog-labs/tree/master/20151108-javaee-angularjs-bootstrap-charts_d3js)
 https://github.com/DamienFremont/damienfremont.com-blog-labs/tree/master/20151108-javaee-angularjs-bootstrap-charts_d3js
  
-# References
+## References
  
 [http://cmaurer.github.io/angularjs-nvd3-directives/](http://cmaurer.github.io/angularjs-nvd3-directives/)
 http://cmaurer.github.io/angularjs-nvd3-directives/

@@ -12,7 +12,7 @@ WebJars is a useful tool. It’s a client-side web libraries (e.g. jQuery & Boot
  
 
  
-# How?
+## How?
  
 By using Maven filtering to provide a dynamic jar version value.
  
@@ -152,7 +152,7 @@ Eclipse Java Maven Project Structure
  
  
  
-# Demo
+## Demo
  
 Run this project on your webapp server (Tomcat for example), and test on:
  
@@ -171,7 +171,7 @@ http://localhost:8080/20151008-javaee-webjars-versions/
  
 
  
-# Conclusion
+## Conclusion
  
 A more productive way to maintain your project (no more static lib url).
  
@@ -184,12 +184,12 @@ Cons:
  
 * unstable filtering (conflict on tags ${} pattern between Maven and other third party tools like AngularJs)
  
-# Sources
+## Sources
  
 [https://github.com/DamienFremont/damienfremont.com-blog-labs/tree/master/20151008-javaee-webjars-versions](https://github.com/DamienFremont/damienfremont.com-blog-labs/tree/master/20151008-javaee-webjars-versions)
 https://github.com/DamienFremont/damienfremont.com-blog-labs/tree/master/20151008-javaee-webjars-versions
  
-# References
+## References
  
 [http://www.webjars.org/](http://www.webjars.org/)
 http://www.webjars.org/

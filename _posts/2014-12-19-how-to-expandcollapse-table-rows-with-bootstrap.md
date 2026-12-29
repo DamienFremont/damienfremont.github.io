@@ -15,7 +15,7 @@ How to do accordions effect on table rows with Bootstrap? We will see that using
  
 
  
-# Goal
+## Goal
  
 Make a table where each row is clickable to show a hidden sub-content (left side) and / or to navigate with clickable buttons (right).
  
@@ -27,7 +27,7 @@ Make a table where each row is clickable to show a hidden sub-content (left side
 [stylish buttons](http://getbootstrap.com/2.3.2/base-css.html#buttons)
 We must therefore integrate bootstrap collapse component and stylish buttons.
  
-# Bad Idea with table
+## Bad Idea with table
  
 ## Step 1 : table
  
@@ -117,7 +117,7 @@ It works BUT JavaScript lags on expanding/collapsing when there are dozens of ro
  
 
  
-# Better Idea with div
+## Better Idea with div
  
 ## Step 1 : div
  
@@ -178,7 +178,7 @@ Problem: Adding buttons also add conflicts with the collapse/expand effect.
  
 Solution: remove the button form the DIV toggler.
  
-# Solution
+## Solution
  
 ```xml
 <div class="row-fluid" >
@@ -204,7 +204,7 @@ Solution: remove the button form the DIV toggler.
  
 # 
  
-# Conclusion
+## Conclusion
  
 I currently use the DIV version. With TABLE, fhe final page was not reactive enough, the source code was duplicated, and there were a lot of bugs/maintenance and technical solution TABLE was not always understandable, even with the doc bootstrap support.
  
@@ -218,12 +218,12 @@ COLLAPSABLE  DIV
 * Pro : responsive, fast, reliable
 * Con : custom style for cursor and TABLE
  
-# Sources
+## Sources
  
 [http://github.com/damienfremont/blog/tree/master/20141216-bootstrap-collapsable_table](http://github.com/damienfremont/blog/tree/master/20141216-bootstrap-collapsable_table)
 http://github.com/damienfremont/blog/tree/master/20141216-bootstrap-collapsable_table
  
-# References
+## References
  
 [http://getbootstrap.com/2.3.2/](http://getbootstrap.com/2.3.2/)
 http://getbootstrap.com/2.3.2/

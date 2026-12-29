@@ -12,7 +12,7 @@ Ce tutorial explique comment écrire et coder des tests BDD (Behavior Driven Dev
  
 
  
-# Environnement
+## Environnement
  
 Cucumber Java, c’est quoi ? C’est un outil qui permet de tester. Il automatise les tests d’acceptation par un formalise axé sur le style de développement BDD et sur un vocabulaire précis (Given, When, Then …Etant donnée, Quand, Alors …Arrange, Act, Assert).
  
@@ -98,7 +98,7 @@ http://cukes.info/cucumber-eclipse/
  
 
  
-# Code
+## Code
  
 Les tests vont porter sur un entrepôt de donnée (une simple DAO) autour de l’entité Personne.
  
@@ -496,7 +496,7 @@ public class PersonRepository {
  
 (idem)
  
-# Conclusion
+## Conclusion
  
 Cucumber est un outils puissant, voir indispensable pour garantir une approche agile sur vos projet et leur bonne maintenance. Mais il faut garder à l’esprit que l’intérêt de ce genre de techno n’est clairement pas du coté des développeurs, mais des MOA. On n’écharpera pas aux commentaires du genre “c’est pas plus rapide à coder”, “ça me limite”.
  
@@ -543,7 +543,7 @@ end
  
 Attention, ce genre de test n’est pas fait pour des tests unitaires de briques logiciels. A privilégier plutôt pour des suites de tests fonctionnels, à rédiger en binôme avec vos responsables fonctionnels / MOA / PO.
  
-# Pour aller plus loin
+## Pour aller plus loin
  
 Il faudrait ajouter du reporting plus propre pour la MOA avec Maven Surefire Report Plugin ou une page de rapport de server de build type Bamboo ou Jenkins.
  
@@ -556,12 +556,12 @@ Et un éditeur tel que Gherkin ou sa version collaborative pour permettre à des
 [https://github.com/cucumber/gherkin-editor](https://github.com/cucumber/gherkin-editor)
 https://github.com/cucumber/gherkin-editor
  
-# Source
+## Source
  
 [https://github.com/DamienFremont/damienfremont.com-blog-labs/tree/master/20150129-test-cucumber_java](https://github.com/DamienFremont/damienfremont.com-blog-labs/tree/master/20150129-test-cucumber_java)
 https://github.com/DamienFremont/damienfremont.com-blog-labs/tree/master/20150129-test-cucumber_java
  
-# References
+## References
  
 [http://cukes.info/](http://cukes.info/)
 http://cukes.info/

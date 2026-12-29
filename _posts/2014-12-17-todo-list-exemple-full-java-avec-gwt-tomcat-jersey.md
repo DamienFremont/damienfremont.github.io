@@ -13,7 +13,7 @@ description: "Ce tutoriel est la suite de todoapp js, mais en java cette fois-ci
 
 Ce tutoriel est la suite de todoapp js, mais en java cette fois-ci. C’est le dev d’une simple TODO list de type client-serveur (front-end + back-end). Le but est d’utiliser une stack technique complète en Java pour comparer avec d’autres technologies.
  
-# Environnement
+## Environnement
  
 [eclipse](https://www.eclipse.org/downloads/)
 [Maven](http://maven.apache.org/download.cgi)
@@ -38,7 +38,7 @@ La structure (classique) est composé d’un MVC coté front et d’un service R
 * Front Model View Controler
 * Back Service Repository
  
-# Code
+## Code
  
 [github source](https://github.com/DamienFremont/damienfremont.com-blog-labs/tree/master/20141215-todoapp-java)
 Récupérer le code à partir de github source puis builder le projet.
@@ -267,7 +267,7 @@ web.xml
  
 Coté client, c’est du GWT (classique …et compliqué pour rien. Voir le source sur github ou todomvc.
  
-# Demo
+## Demo
  
 Lancer le serveur.
  
@@ -293,12 +293,12 @@ Jouer avec l’application.
  
 Le client doit envoyer des requetes PUT et GET au serveur. Serveur qui trace tout dans la console.
  
-# Sources
+## Sources
  
 [http://github.com/damienfremont/blog/tree/master/20141215-todoapp-java](http://github.com/damienfremont/blog/tree/master/20141215-todoapp-java)
 http://github.com/damienfremont/blog/tree/master/20141215-todoapp-java
  
-# References
+## References
  
 [http://www.vogella.com/articles/REST/article.html](http://www.vogella.com/articles/REST/article.html)
 http://www.vogella.com/articles/REST/article.html

@@ -11,7 +11,7 @@ description: "How to make Cucumber quit after the first failed scenario, with Ru
  
 
  
-# Ruby Example
+## Ruby Example
  
 ```ruby
 After do |s|
@@ -20,7 +20,7 @@ After do |s|
 end
 ```
  
-# Java Example
+## Java Example
  
 ```java
 @After
@@ -31,7 +31,7 @@ public void after(Scenario s) throws Exception {
 ```
 
  
-# Example 1: Wants ot Quit
+## Example 1: Wants ot Quit
  
 ## Before
  
@@ -43,7 +43,7 @@ public void after(Scenario s) throws Exception {
  
 
  
-# Example 2: Quit After Tagged Scenario fails
+## Example 2: Quit After Tagged Scenario fails
  
 ## Before
  
@@ -53,7 +53,7 @@ public void after(Scenario s) throws Exception {
  
 ![alt text](/upload/160523003508648.png)
  
-# Source
+## Source
  
 ![alt text](/upload/160523003508674.png)
  
@@ -251,17 +251,17 @@ public class RunTest {
 }
 ```
  
-# Conclusion
+## Conclusion
  
 Now, you have faster feedback:
  
 * small execution time when all your tests fail (good for Continuous Integration).
 * much readable results with multiple failures, instead of semi-skipped/failed state for each scenario (reporting)
  
-# Project
+## Project
  
 [https://github.com/DamienFremont/damienfremont.com-blog-labs/tree/master/20151027-test-cucumber-wants_to_quit](https://github.com/DamienFremont/damienfremont.com-blog-labs/tree/master/20151027-test-cucumber-wants_to_quit)
-# References
+## References
  
 [https://github.com/cucumber/cucumber/wiki/Hooks](https://github.com/cucumber/cucumber/wiki/Hooks)
 [https://github.com/cucumber/cucumber-java-skeleton](https://github.com/cucumber/cucumber-java-skeleton)

@@ -14,7 +14,7 @@ Ce tuto permet de tester une interface web de façon rapide et maintenable en ut
  
 
  
-# Environnement
+## Environnement
  
 “FluentLenium is a framework that helps you to write Selenium tests. FluentLenium provides you afluent interface to the Selenium Web Driver. FluentLenium lets you use the assertion framework you like, either jUnit assertions, Hamcrest or AssertJ” source : https://github.com/FluentLenium/FluentLenium
  
@@ -22,7 +22,7 @@ Ce tuto permet de tester une interface web de façon rapide et maintenable en ut
  
 
  
-# Code
+## Code
  
 Un test s’écrit très facilement. Le formalisme se prête même au TDD.
  
@@ -316,7 +316,7 @@ pom.xml config Maven
 </project>
 ```
  
-# Demo
+## Demo
  
 Comme pour des tests unitaires, il suffit de lancer les tests du projet ou de la classe WebUITest.java.
  
@@ -335,7 +335,7 @@ Le comportement est également le même qu’un test unitaire, avec son rapport.
  
 
  
-# Conclusion
+## Conclusion
  
 FluentLenium aide beaucoup pour la réalisation de tests UI/IHM :
  
@@ -345,12 +345,12 @@ FluentLenium aide beaucoup pour la réalisation de tests UI/IHM :
  
 Pour aller plus loin, il est possible d’industrialiser l’initialisation des classes de test (avec un super objet contenant webdriver, init du server, une politique de login, du processus contenant le browser)
  
-# Source code
+## Source code
  
 [https://github.com/DamienFremont/damienfremont.com-blog-labs/tree/master/20150125-test-fluentlenium](https://github.com/DamienFremont/damienfremont.com-blog-labs/tree/master/20150125-test-fluentlenium)
 https://github.com/DamienFremont/damienfremont.com-blog-labs/tree/master/20150125-test-fluentlenium
  
-# References
+## References
  
 [https://github.com/FluentLenium/FluentLenium](https://github.com/FluentLenium/FluentLenium)
 https://github.com/FluentLenium/FluentLenium

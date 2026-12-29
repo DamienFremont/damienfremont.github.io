@@ -13,7 +13,7 @@ A simple picture upload with preview with alert messages for avatar and a multip
  
 
  
-# Demo
+## Demo
  
 [http://localhost:8080/20151019-javaee-angularjs-bootstrap-upload_file/](http://localhost:8080/20151019-javaee-angularjs-bootstrap-upload_file/)
 http://localhost:8080/20151019-javaee-angularjs-bootstrap-upload_file/
@@ -70,7 +70,7 @@ Here is multiple files upload.
  
 
  
-# Source
+## Source
  
 ![alt text](/upload/160523003456668.png)
  
@@ -353,12 +353,12 @@ styles.css
 }
 ```
  
-# Project
+## Project
  
 [https://github.com/DamienFremont/damienfremont.com-blog-labs/tree/master/20151019-javaee-angularjs-bootstrap-upload_file](https://github.com/DamienFremont/damienfremont.com-blog-labs/tree/master/20151019-javaee-angularjs-bootstrap-upload_file)
 https://github.com/DamienFremont/damienfremont.com-blog-labs/tree/master/20151019-javaee-angularjs-bootstrap-upload_file
  
-# References
+## References
  
 [https://github.com/danialfarid/ng-file-upload](https://github.com/danialfarid/ng-file-upload)
 https://github.com/danialfarid/ng-file-upload

@@ -21,7 +21,7 @@ Warning : This tutorial is not useful if you own the Pro Edition of Unity3d, wic
 [http://docs.unity3d.com/Manual/BuildPlayerPipeline.html](http://docs.unity3d.com/Manual/BuildPlayerPipeline.html)
 http://docs.unity3d.com/Manual/BuildPlayerPipeline.html
  
-# Step 1 : Create Project
+## Step 1 : Create Project
  
 So create a new project.
  
@@ -39,7 +39,7 @@ Save your project !
  
 
  
-# Step 2 : Close Unity3d !
+## Step 2 : Close Unity3d !
  
 This an important step because Unity3d only allows a single running instance of Unity3d.
  
@@ -81,7 +81,7 @@ build the gameproject for windows plateforme :
 -buildWindowsPlayer "builds\build.exe"
 ```
  
-# Demo
+## Demo
  
 Launch build.bat via command line for console output result, or just click on build.bat.
  
@@ -139,24 +139,24 @@ Build console output is in stdout.log file, next to build.bat file.
  
 
  
-# Error (first use only)
+## Error (first use only)
  
 Unity3d needs to link your project folder.
  
 Then you need to open your project with Unity3d a first time before building it by command line. For duplicate or moved project folder, you’ll need to reopen the folder with unity3d.
  
-# Conclusion
+## Conclusion
  
 This approach is more developper friendly than the unity3d IDE. You can use your own text editor like SublimeText and build with an automatic task.
  
 Unity3d web site is poorly documented on this usage.
  
-# Sources
+## Sources
  
 [https://github.com/DamienFremont/damienfremont.com-blog-labs/tree/master/20150625-unity3d-build_command](https://github.com/DamienFremont/damienfremont.com-blog-labs/tree/master/20150625-unity3d-build_command)
 https://github.com/DamienFremont/damienfremont.com-blog-labs/tree/master/20150625-unity3d-build_command
  
-# References
+## References
  
 [http://docs.unity3d.com/Manual/CommandLineArguments.html](http://docs.unity3d.com/Manual/CommandLineArguments.html)
 http://docs.unity3d.com/Manual/CommandLineArguments.html

@@ -12,11 +12,11 @@ description: "This tutorial is a basic integration of AngularJS, Bootstrap3, Jav
 
 This tutorial is a basic integration of AngularJS, Bootstrap3, JavaEE JAX-RS, Maven and WebJars. Usefull for replacing your old JSF or GWT application from intranet.
  
-# Why?
+## Why?
  
 Because AngularJs is not a web framework anymore and tends to replace GWT in intranet web applications. And because most of these team have a Java legacy, it’s sometimes more productive to build on top of a well known Java Server instead of jumping in a new system like NodeJs in addition to migrating to a new MVC framework (like from JSF to AngularJs).
  
-# How?
+## How?
  
 By using:
  
@@ -465,7 +465,7 @@ And you’ll have a simple project like this:
  
 # 
  
-# Demo
+## Demo
  
 Run this project on your webapp server (Tomcat for example), and test on:
  
@@ -510,7 +510,7 @@ http://localhost:8080/20151013-javaee-angularjs-bootstrap/api/status/details
  
 
  
-# Conclusion
+## Conclusion
  
 It’s a step by step approach. Maybe later you will have some NodeJS backend and a team full of webdeveloper.
  
@@ -518,12 +518,12 @@ Pros: simple approach for Java developer (productivity)
  
 Cons: not so shiny from a web developer point of view (legacy, performance)
  
-# Sources
+## Sources
  
 [https://github.com/DamienFremont/damienfremont.com-blog-labs/tree/master/20151013-javaee-angularjs-bootstrap](https://github.com/DamienFremont/damienfremont.com-blog-labs/tree/master/20151013-javaee-angularjs-bootstrap)
 https://github.com/DamienFremont/damienfremont.com-blog-labs/tree/master/20151013-javaee-angularjs-bootstrap
  
-# References
+## References
  
 [http://www.webjars.org/](http://www.webjars.org/)
 http://www.webjars.org/

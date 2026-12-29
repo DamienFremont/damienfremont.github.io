@@ -17,7 +17,7 @@ A paginated data-table with a back-end inspired by Spring-Data Repository patter
 
 Note: there are two famous ng-modules. Ng-Table and SmartTable. Ng-table has a lot of stars on ngmodules.org but I choose Smart-Table instead because it’s latest version is in maven repositories (183 vs 35 stars on ngmodules.org, but 2014 jar vs 2015 on mvnrepository.com).
  
-# Demo
+## Demo
  
 [http://localhost:8080/20151102-javaee-angularjs-bootstrap-pagination/](http://localhost:8080/20151102-javaee-angularjs-bootstrap-pagination/)
 http://localhost:8080/20151102-javaee-angularjs-bootstrap-pagination/
@@ -46,7 +46,7 @@ It’s also possible to jump to First or Last page.
  
 
  
-# Source
+## Source
  
 ![alt text](/upload/160523003532015.png)
  
@@ -483,12 +483,12 @@ pom.xml
 </project>
 ```
  
-# Project
+## Project
  
 [https://github.com/DamienFremont/damienfremont.com-blog-labs/tree/master/20151102-javaee-angularjs-bootstrap-pagination](https://github.com/DamienFremont/damienfremont.com-blog-labs/tree/master/20151102-javaee-angularjs-bootstrap-pagination)
 https://github.com/DamienFremont/damienfremont.com-blog-labs/tree/master/20151102-javaee-angularjs-bootstrap-pagination
  
-# References
+## References
  
 [http://projects.spring.io/spring-data/](http://projects.spring.io/spring-data/)
 http://projects.spring.io/spring-data/

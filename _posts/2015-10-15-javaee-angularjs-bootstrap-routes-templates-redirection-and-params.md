@@ -13,7 +13,7 @@ A simple example about navigation inside a web application, using native Angular
  
 
  
-# Why ?
+## Why ?
  
 Using Templates provides a more reusable View and less duplicate code.
  
@@ -23,7 +23,7 @@ Using Redirection inside Controller allows View to not contains compelx logic, b
  
 Using Animation to Enhance User Experience with more transitions.
  
-# How to ?
+## How to ?
  
 By using AngularJs’ rout, location and animation components.
  
@@ -248,7 +248,7 @@ main.css
  
  
  
-# Demo
+## Demo
  
 Deploy on your local Tomcat and test at:
  
@@ -304,16 +304,16 @@ http://localhost:8080/20151015-javaee-angularjs-bootstrap-route-template/#/testp
  
 
  
-# Conclusion
+## Conclusion
  
 Never put a raw url in your html for the sake of maintenability. It’s controllers’ job!
  
-# Sources
+## Sources
  
 [https://github.com/DamienFremont/damienfremont.com-blog-labs/tree/master/20151015-javaee-angularjs-bootstrap-route-template](https://github.com/DamienFremont/damienfremont.com-blog-labs/tree/master/20151015-javaee-angularjs-bootstrap-route-template)
 https://github.com/DamienFremont/damienfremont.com-blog-labs/tree/master/20151015-javaee-angularjs-bootstrap-route-template
  
-# References
+## References
  
 [https://docs.angularjs.org/api/ngRoute/service/$route](https://docs.angularjs.org/api/ngRoute/service/$route)
 https://docs.angularjs.org/api/ngRoute/service/$route

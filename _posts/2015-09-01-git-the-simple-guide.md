@@ -233,7 +233,7 @@ git add -i
 * Git User Mailing List
 * #git on irc.freenode.net
  
-# References
+## References
  
 [http://rogerdudler.github.io/git-guide/](http://rogerdudler.github.io/git-guide/)
 http://rogerdudler.github.io/git-guide/

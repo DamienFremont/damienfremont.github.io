@@ -175,7 +175,7 @@ Acheter hors TVA sur LDLC Pro avec la facture contenant le numéro de SIRET.
  
 Acheter sur Amazon ou autre avec le nom qui colle si vous êtes en EI ou EIRL (le numéro de SIRET n’est pas obligatoire car le patrimoine de la personne et la société est fusionné).
  
-# Conclusion
+## Conclusion
  
 Un peu de paperasse tous les mois, compter 1h en tout.
  
@@ -183,7 +183,7 @@ Mais plus de libertés qu’en étant salarié, et une prise de risque minime da
  
 Le plus gros reste à venir avec la compta, les impôts et la “communication” avec les autres entités de secu/retraite/allocations (URSAFF, RSI, CIPAV, RAM, etc).
  
-# Références
+## Références
  
 [http://tarifs.freelance-info.fr/developpeur/](http://tarifs.freelance-info.fr/developpeur/)
 http://tarifs.freelance-info.fr/developpeur/

@@ -11,7 +11,7 @@ description: "Ce tutoriel est le dev d’une simple TODO list de type client-ser
  
 Ce tutoriel est le dev d’une simple TODO list de type client-serveur (front-end + back-end). Le but est d’utiliser une stack technique complète en JavaScript pour comparer avec d’autres technologies.
  
-# Environnement
+## Environnement
  
 [eclipse](https://www.eclipse.org/downloads/)
 [nodeclipse](http://www.nodeclipse.org/)
@@ -26,7 +26,7 @@ La structure (classique) est composé d’un MVC coté front et d’un service R
 * Front Model View Controler
 * Back Service Repository
  
-# Code
+## Code
  
 [github ici](https://github.com/DamienFremont/damienfremont.com-blog-labs/tree/master/20141214-todoapp-javascript)
 
@@ -117,7 +117,7 @@ exports.save = function(req, res) {
 };
 ```
  
-# Demo
+## Demo
  
 ![alt text](/upload/160523003052525.jpg)
  
@@ -157,12 +157,12 @@ npm install -g express
  
 
  
-# Sources
+## Sources
  
 [https://github.com/DamienFremont/damienfremont.com-blog-labs/tree/master/20141214-todoapp-javascript](https://github.com/DamienFremont/damienfremont.com-blog-labs/tree/master/20141214-todoapp-javascript)
 https://github.com/DamienFremont/damienfremont.com-blog-labs/tree/master/20141214-todoapp-javascript
  
-# References
+## References
  
 [http://todomvc.com/architecture-examples/angularjs](http://todomvc.com/architecture-examples/angularjs)
 http://todomvc.com/architecture-examples/angularjs

@@ -14,7 +14,7 @@ Ceci est mon retour d’expérience du passage de salarié en SSII vers dévelop
  
 
  
-# Etapes
+## Etapes
  
 ## 1. Avant de se lancer
  
@@ -166,14 +166,14 @@ Et oui, vous n’avez pas d’arrêt maladie donc en cas de pépin
  
 Exemple : j’ai pris le minimum, une mutuelle. On verra bien après si l’activité persiste pour prendre la prévoyance retraite (si mon activité persiste et si je choisis de ne pas la faire par capitalisation)
  
-# Conclusion
+## Conclusion
  
 C’était la partie énervante du projet. La suite dans “Développeur freelance en 2015 : trouver une mission (2/3)”.
  
 [Développeur freelance en 2015 : la routine, les missions (2/3)](https://damienfremont.com/2015/12/03/developpeur-freelance-en-2015-la-routine-les-missions-23/)
 La suite ici Développeur freelance en 2015 : la routine, les missions (2/3).
  
-# Références
+## Références
  
 [Didier Giovanetti](http://www.viadeo.com/fr/profile/didier.giovanetti)
 Merci à Didier Giovanetti pour ses conseils (dev freelance également).

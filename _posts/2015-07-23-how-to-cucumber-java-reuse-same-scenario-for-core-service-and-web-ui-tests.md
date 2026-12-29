@@ -242,7 +242,7 @@ public class StepDefinitions implements En {
 }
 ```
  
-# Demo
+## Demo
  
 ## Test Core Layer
  
@@ -386,12 +386,12 @@ And launching all tests with Maven:
  
 
  
-# Source
+## Source
  
 [https://github.com/DamienFremont/damienfremont.com-blog-labs/tree/master/20150722-test-cucumber_scenario_reuse](https://github.com/DamienFremont/damienfremont.com-blog-labs/tree/master/20150722-test-cucumber_scenario_reuse)
 https://github.com/DamienFremont/damienfremont.com-blog-labs/tree/master/20150722-test-cucumber_scenario_reuse
  
-# References
+## References
  
 [http://jlunaquiroga.blogspot.fr/2014/01/restful-web-services-with-jetty-and.html](http://jlunaquiroga.blogspot.fr/2014/01/restful-web-services-with-jetty-and.html)
 http://jlunaquiroga.blogspot.fr/2014/01/restful-web-services-with-jetty-and.html

@@ -17,7 +17,7 @@ Ce tutorial explique comment écrire et coder des tests BDD (Behavior Driven Dev
 [Tests BDD avec Cucumber Java](https://damienfremont.com/2015/01/29/tests-bdd-avec-cucumber-java/)
 Suite et reprise du post Tests BDD avec Cucumber Java.
  
-# Environnement
+## Environnement
  
 ![alt text](/upload/160523003218801.jpg)
  
@@ -35,7 +35,7 @@ public class RunBDDTest {
  
 C’est lui qui va inspecter StepDefinitions.java.
  
-# Code Java 8 (lambda)
+## Code Java 8 (lambda)
  
 StepDefinitions.java
  
@@ -112,7 +112,7 @@ public class StepDefinitions implements En {
 }
 ```
  
-# Code Java 7 (methods, matchers)
+## Code Java 7 (methods, matchers)
  
 StepDefinitions.java
  
@@ -232,7 +232,7 @@ public class StepDefinitions {
 }
 ```
  
-# Dependency (Maven)
+## Dependency (Maven)
  
 Il faut penser à passer à Cucumber-Java8 et AssertJ 3 pour bénéficier des apports de Java8.
  
@@ -293,7 +293,7 @@ pom.xml
 </project>
 ```
  
-# Conclusion
+## Conclusion
  
 Cucumber devient enfin utilisable et productif en Java.
  
@@ -301,12 +301,12 @@ En Java7, chaque Step devait être une méthode annotée de @Given(…), @When(�
  
 En Java8, l’écriture se rapproche de Groovy par exemple grâce aux lambda. La syntaxe est plus légère et robuste.
  
-# Source
+## Source
  
 [https://github.com/DamienFremont/damienfremont.com-blog-labs/tree/master/20150419-test-cucumber_java8_lambda](https://github.com/DamienFremont/damienfremont.com-blog-labs/tree/master/20150419-test-cucumber_java8_lambda)
 https://github.com/DamienFremont/damienfremont.com-blog-labs/tree/master/20150419-test-cucumber_java8_lambda
  
-# References
+## References
  
 [https://cukes.info/docs/reference/jvm](https://cukes.info/docs/reference/jvm)
 https://cukes.info/docs/reference/jvm

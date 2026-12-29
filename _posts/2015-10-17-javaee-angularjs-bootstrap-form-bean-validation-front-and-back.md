@@ -13,7 +13,7 @@ Dual Validation, on Web side and Server side (UI and API), using AngularJs Valid
  
 
  
-# Demo
+## Demo
  
 A simple User form, with REST HTTP Get then Post.
  
@@ -67,7 +67,7 @@ and Response from Java Server (Bad Request).
  
 
  
-# Source
+## Source
  
 [http://localhost:8080/20151017-javaee-angularjs-bootstrap-form-bean_validation/#/person](http://localhost:8080/20151017-javaee-angularjs-bootstrap-form-bean_validation/#/person)
 http://localhost:8080/20151017-javaee-angularjs-bootstrap-form-bean_validation/#/person
@@ -442,12 +442,12 @@ pom.xml
 </project>
 ```
  
-# Project
+## Project
  
 [https://github.com/DamienFremont/damienfremont.com-blog-labs/tree/master/20151017-javaee-angularjs-bootstrap-validation](https://github.com/DamienFremont/damienfremont.com-blog-labs/tree/master/20151017-javaee-angularjs-bootstrap-validation)
 https://github.com/DamienFremont/damienfremont.com-blog-labs/tree/master/20151017-javaee-angularjs-bootstrap-validation
  
-# References
+## References
  
 [http://blog.xebia.fr/2010/07/15/bean-validation/](http://blog.xebia.fr/2010/07/15/bean-validation/)
 http://blog.xebia.fr/2010/07/15/bean-validation/

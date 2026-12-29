@@ -12,7 +12,7 @@ description: "Here is a sortable data-table. Using Twitter Bootstrap,  ng-module
  
 Here is a sortable data-table. Using Twitter Bootstrap,  ng-module SmartTable for front-end. And Spring-Data, Jersey JAXRS for backend.
  
-# Demo
+## Demo
  
 Start with Tomcat:
  
@@ -43,7 +43,7 @@ It work with both String and Nubmer type (see Java code).
  
 
  
-# Source
+## Source
  
 ![alt text](/upload/160523003539776.png)
  
@@ -364,12 +364,12 @@ style.css
 }
 ```
  
-# Project
+## Project
  
 [https://github.com/DamienFremont/damienfremont.com-blog-labs/tree/master/20151103-javaee-angularjs-bootstrap-sort](https://github.com/DamienFremont/damienfremont.com-blog-labs/tree/master/20151103-javaee-angularjs-bootstrap-sort)
 https://github.com/DamienFremont/damienfremont.com-blog-labs/tree/master/20151103-javaee-angularjs-bootstrap-sort
  
-# References
+## References
  
 [http://projects.spring.io/spring-data/](http://projects.spring.io/spring-data/)
 http://projects.spring.io/spring-data/

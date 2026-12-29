@@ -148,12 +148,12 @@ Alternatives : [RunKeeper](https://play.google.com/store/apps/details?id=com.fit
 ![ScreenShot035](/upload/20150313-screenshot035.png?w=170&h=300)
 
 Conclusion
-==========
+----------
 
 L’an prochain, qui sait, ce sera peut-être un FireFox OS, Ubuntu (ou Windows Phone).
 
 References
-==========
+----------
 
 [http://www.engadget.com/2014/02/13/best-google-alternative-android-apps/](http://www.engadget.com/2014/02/13/best-google-alternative-android-apps/)
 

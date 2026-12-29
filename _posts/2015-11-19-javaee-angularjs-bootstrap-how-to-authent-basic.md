@@ -22,7 +22,7 @@ https://github.com/sahat/satellizer/tree/master/examples/client
 [https://github.com/sahat/satellizer/tree/master/examples/server/java](https://github.com/sahat/satellizer/tree/master/examples/server/java)
 https://github.com/sahat/satellizer/tree/master/examples/server/java
  
-# Demo
+## Demo
  
 Start Tomcat and open your Internet Browser at :
  
@@ -75,7 +75,7 @@ It’s no longer possible to access #/datas page (route url is also secured).
  
 
  
-# Source
+## Source
  
 ![alt text](/upload/160523003644475.png)
  
@@ -801,12 +801,12 @@ web.xml
 </web-app>
 ```
  
-# Project
+## Project
  
 [https://github.com/DamienFremont/damienfremont.com-blog-labs/tree/master/20151119-javaee-angularjs-bootstrap-auth_basic](https://github.com/DamienFremont/damienfremont.com-blog-labs/tree/master/20151119-javaee-angularjs-bootstrap-auth_basic)
 https://github.com/DamienFremont/damienfremont.com-blog-labs/tree/master/20151119-javaee-angularjs-bootstrap-auth_basic
  
-# References
+## References
  
 [https://github.com/sahat/satellizer](https://github.com/sahat/satellizer)
 https://github.com/sahat/satellizer

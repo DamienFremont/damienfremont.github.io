@@ -12,7 +12,7 @@ This tutorial is intended for developers who want to start developing in C on Wi
  
 
  
-# How to
+## How to
  
 Download MinGW for Windows at:
  
@@ -197,7 +197,7 @@ Then create a shortcut of msys.bat to your desktop or set it in your Windows pat
  
 Your environnement is ready!
  
-# Demo
+## Demo
  
 Create a c source code file in your user folder with your text editor
  
@@ -263,7 +263,7 @@ a.exe
  
 
  
-# Conclusion
+## Conclusion
  
 MinGW is a simple and friendly tool for those who seek to program on a Linux like shell on Windows.
  
@@ -271,12 +271,12 @@ MinGW is a simple and friendly tool for those who seek to program on a Linux lik
  
 It’s not a turnkey solution, but it does the job.
  
-# Source
+## Source
  
 [https://github.com/DamienFremont/damienfremont.com-blog-labs/tree/master/20150625-c_compiler_win_shell](https://github.com/DamienFremont/damienfremont.com-blog-labs/tree/master/20150625-c_compiler_win_shell)
 https://github.com/DamienFremont/damienfremont.com-blog-labs/tree/master/20150625-c_compiler_win_shell
  
-# References
+## References
  
 [https://assos.centrale-marseille.fr/ginfo/tutoriels/ma%C3%AEtrisez-la-compilation-cc-sous-windows](https://assos.centrale-marseille.fr/ginfo/tutoriels/ma%C3%AEtrisez-la-compilation-cc-sous-windows)
 https://assos.centrale-marseille.fr/ginfo/tutoriels/ma%C3%AEtrisez-la-compilation-cc-sous-windows

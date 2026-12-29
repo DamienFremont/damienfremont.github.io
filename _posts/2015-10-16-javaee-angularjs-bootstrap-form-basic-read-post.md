@@ -13,7 +13,7 @@ A tutorial about form with AngularJS and a rest server. Featuring most current u
  
 
  
-# How to?
+## How to?
  
 By using:
  
@@ -24,7 +24,7 @@ AngularUIBootstrap for Bootstrap Javascript support in AngularJS
  
  
  
-# Demo
+## Demo
  
 Run this project on your webapp server (Tomcat for example), and test on:
  
@@ -69,7 +69,7 @@ It’s responsive too!
  
  
  
-# Sources
+## Sources
  
 ## The Config Part
  
@@ -528,12 +528,12 @@ animation.css
  
 
  
-# Project
+## Project
  
 [https://github.com/DamienFremont/damienfremont.com-blog-labs/tree/master/20151016-javaee-angularjs-bootstrap-form-basic](https://github.com/DamienFremont/damienfremont.com-blog-labs/tree/master/20151016-javaee-angularjs-bootstrap-form-basic)
 https://github.com/DamienFremont/damienfremont.com-blog-labs/tree/master/20151016-javaee-angularjs-bootstrap-form-basic
  
-# References
+## References
  
 [http://getbootstrap.com/css/](http://getbootstrap.com/css/)
 http://getbootstrap.com/css/

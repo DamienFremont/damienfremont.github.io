@@ -12,7 +12,7 @@ Vous avez besoin de tester en permanence votre webapp ? Mais ne disposez pas d�
  
 
  
-# Environnement
+## Environnement
  
 Les outils utilisés sont JUnit, Selenium et un environnement de base navigateur (Phantomjs) / server web (Tomcat).
  
@@ -52,7 +52,7 @@ Page 2 (une 404, pour tester une erreur)
  
 
  
-# Code
+## Code
  
 ![alt text](/upload/160523003141697.jpg)
  
@@ -377,7 +377,7 @@ class PhantomJsDownloader {
 [http://grepcode.com/file/repo1.maven.org/maven2/net.code-story/simplelenium/1.21/net/codestory/simplelenium/driver/PhantomJsDownloader.java](http://grepcode.com/file/repo1.maven.org/maven2/net.code-story/simplelenium/1.21/net/codestory/simplelenium/driver/PhantomJsDownloader.java)
 http://grepcode.com/file/repo1.maven.org/maven2/net.code-story/simplelenium/1.21/net/codestory/simplelenium/driver/PhantomJsDownloader.java
  
-# Demo
+## Demo
  
 Il y a 2 façons de procéder selon le besoin.
  
@@ -439,7 +439,7 @@ Dans les 2 cas, c’est la suite JUnit qui montrera le résultat.
  
 
  
-# Conclusion
+## Conclusion
  
 Ce type de test est très utile, voir indispensables pour la non régression et la productivité. Ils permettent même de concevoir votre UI en TDD.
  
@@ -451,12 +451,12 @@ Mais ils sont difficiles à comprendre et à maintenir. La faute au besoin de ce
  
 Des solution à base de refactoring du code (Page pattern par exemple) ou carrément l’utilisation de frameworks plus haut niveau tel que FluentLenium améliorent beaucoup la productivité et la maintenance sur ce type de tests.
  
-# Source code
+## Source code
  
 [https://github.com/DamienFremont/damienfremont.com-blog-labs/tree/master/20150118-test-selenium](https://github.com/DamienFremont/damienfremont.com-blog-labs/tree/master/20150118-test-selenium)
 https://github.com/DamienFremont/damienfremont.com-blog-labs/tree/master/20150118-test-selenium
  
-# References
+## References
  
 [http://atatorus.developpez.com/tutoriels/java/test-application-web-avec-selenium/](http://atatorus.developpez.com/tutoriels/java/test-application-web-avec-selenium/)
 http://atatorus.developpez.com/tutoriels/java/test-application-web-avec-selenium/

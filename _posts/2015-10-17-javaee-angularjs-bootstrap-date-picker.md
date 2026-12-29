@@ -12,7 +12,7 @@ Build a DatePicker with AngularUI Widget from Bootstrap and post it to a REST Ja
  
 
  
-# Demo
+## Demo
  
 [http://localhost:8080/20151018-javaee-angularjs-bootstrap-datepicker/](http://localhost:8080/20151018-javaee-angularjs-bootstrap-datepicker/)
 http://localhost:8080/20151018-javaee-angularjs-bootstrap-datepicker/
@@ -57,7 +57,7 @@ And back end validation on futur Date.
  
 
  
-# Source
+## Source
  
 ![alt text](/upload/160523003447842.png)
  
@@ -429,7 +429,7 @@ pom.xml
 </project>
 ```
  
-# BUG: DatePicker Button Height
+## BUG: DatePicker Button Height
  
 Don’t forget <!DOCTYPE html> or there will be .btn CLass height bugs!
  
@@ -440,12 +440,12 @@ https://github.com/twbs/bootstrap/issues/10482
  
 
  
-# Project
+## Project
  
 [https://github.com/DamienFremont/damienfremont.com-blog-labs/tree/master/20151018-javaee-angularjs-bootstrap-datepicker](https://github.com/DamienFremont/damienfremont.com-blog-labs/tree/master/20151018-javaee-angularjs-bootstrap-datepicker)
 https://github.com/DamienFremont/damienfremont.com-blog-labs/tree/master/20151018-javaee-angularjs-bootstrap-datepicker
  
-# References
+## References
  
 [https://angular-ui.github.io/bootstrap/](https://angular-ui.github.io/bootstrap/)
 https://angular-ui.github.io/bootstrap/

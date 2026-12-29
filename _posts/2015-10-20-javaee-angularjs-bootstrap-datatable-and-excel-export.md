@@ -10,7 +10,7 @@ description: "This is a read-only table with a CSV export button, then an editab
  
 This is a read-only table with a CSV export button, then an editable table form like Excel tab (DataTable) with add, remove, undo and update buttons. There is also a default focus on last editable row.
  
-# Demo
+## Demo
  
 [http://localhost:8080/20151020-javaee-angularjs-bootstrap-table_export/](http://localhost:8080/20151020-javaee-angularjs-bootstrap-table_export/)
 http://localhost:8080/20151020-javaee-angularjs-bootstrap-table_export/
@@ -57,7 +57,7 @@ And send to REST API @POST /person/all.
  
 
  
-# Source
+## Source
  
 ![alt text](/upload/160523003505101.png)
  
@@ -440,12 +440,12 @@ index.jsp
 </html>
 ```
  
-# Project
+## Project
  
 [https://github.com/DamienFremont/damienfremont.com-blog-labs/tree/master/20151020-javaee-angularjs-bootstrap-table_export](https://github.com/DamienFremont/damienfremont.com-blog-labs/tree/master/20151020-javaee-angularjs-bootstrap-table_export)
 https://github.com/DamienFremont/damienfremont.com-blog-labs/tree/master/20151020-javaee-angularjs-bootstrap-table_export
  
-# References
+## References
  
 [https://docs.angularjs.org/api/ng/directive/ngRepeat](https://docs.angularjs.org/api/ng/directive/ngRepeat)
 https://docs.angularjs.org/api/ng/directive/ngRepeat

@@ -13,11 +13,11 @@ Ce tutoriel couvre l’implémentation d’un server HTTP REST exposant du CRUD 
  
 
  
-# Environnement
+## Environnement
  
 Eclipse, Jersey-Server, Tomcat et RestAssured. RestAssured propose un formalise BDD (Behavior Driven Development), plus proche de l’écriture d’un cas d’utilisation que d’un test unitaire. Ce choix rend le code plus maintenable et évite les solution “maison” qui dérivent trop.
  
-# Source code
+## Source code
  
 ![alt text](/upload/160523003128486.jpg)
  
@@ -209,7 +209,7 @@ pom.xml
 </project>
 ```
  
-# Source code du service (version simple)
+## Source code du service (version simple)
  
 Voici une version simple du service: on laisse faire jersey-server. La gestion précise des codes d’erreur et la validation des données viendra plus tard.
  
@@ -256,7 +256,7 @@ public class PersonService1 {
 }
 ```
  
-# Demo / Test
+## Demo / Test
  
 Les tests pourront s’exécuter au choix vers un serveur Tomcat local ou embarqué dans le test (c’est plus rapide et moins répétitif).
  
@@ -431,7 +431,7 @@ public class PersonService1Test {
   
 C’est quand même plus simple pour tous les jours !
  
-# Source code du service (version avancée)
+## Source code du service (version avancée)
  
 Voici une version avancée du service : on implémente certains comportements (validations, codes http).
  
@@ -530,7 +530,7 @@ public class PersonService2 {
 }
 ```
  
-# Demo / Test
+## Demo / Test
  
 PersonService2Test .java
  
@@ -592,7 +592,7 @@ public class PersonService2Test {
  
 
  
-# Conclusion
+## Conclusion
  
 Jersey-server reste pratique pour développer rapidement comme pour aller plus loin. RestAssured permet de tester encore plus facilement, tout en auto-documentant le code avec une approche BDD. Et Tomcat Embedded simplifie la maintenance en s’intégrant facilement avec JUnit.
  
@@ -602,7 +602,7 @@ Pour aller plus loin, il y a la possibilité de :
 * remplacer le Repository par un mock (mockito) qui permettrait de : isoler le code simuler des pannes (test erreurs 500) vérifier les appels effectués aux couches basses de l’application
 * mettre en place une injection de dépendance
  
-# Troubleshooting
+## Troubleshooting
  
 “Caused by: com.sun.jersey.api.MessageException: A message body writer for Java class …, and Java type class…, and MIME media type application/json was not found”
  
@@ -616,12 +616,12 @@ La dépendance à jersey-json est manquante. Ajouter au pom.xml
 </dependency>
 ```
  
-# Sources
+## Sources
  
 [https://github.com/DamienFremont/damienfremont.com-blog-labs/tree/master/20150114-javaee-jersey_server](https://github.com/DamienFremont/damienfremont.com-blog-labs/tree/master/20150114-javaee-jersey_server)
 https://github.com/DamienFremont/damienfremont.com-blog-labs/tree/master/20150114-javaee-jersey_server
  
-# References
+## References
  
 [https://jersey.java.net/](https://jersey.java.net/)
 https://jersey.java.net/

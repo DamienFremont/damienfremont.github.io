@@ -15,11 +15,11 @@ No more /src/main/webapp/vendor/jquery.min.js, or /styles/bootstrap.css! Just a 
  
 
  
-# Why?
+## Why?
  
 Maven is great on managing jars, but not so good for static web dependencies like CSS or JS files packaged in a zip. With Webjars you can have AngularJS or Bootstrap in your pom.xml, like you did with Bower on a web project.
  
-# How?
+## How?
  
 maven pom.xml (manage web dependencies)
  
@@ -89,7 +89,7 @@ Only pom.xml and web.xml are required to manage web depencies. And you’ll see 
  
 
  
-# Demo
+## Demo
  
 Run this project on your webapp server (Tomcat for example), and test on:
  
@@ -108,7 +108,7 @@ http://localhost:8080/20151007-javaee-webjars/
  
 
  
-# Conclusion
+## Conclusion
  
 A good tool, and a big maven repository behind it (org.webjars).
  
@@ -128,12 +128,12 @@ You will find a lot more libs at mvnrepository or webjars.org !
  
 
  
-# Sources
+## Sources
  
 [https://github.com/DamienFremont/damienfremont.com-blog-labs/tree/master/20151007-javaee-webjars](https://github.com/DamienFremont/damienfremont.com-blog-labs/tree/master/20151007-javaee-webjars)
 https://github.com/DamienFremont/damienfremont.com-blog-labs/tree/master/20151007-javaee-webjars
  
-# References
+## References
  
 [http://www.webjars.org/](http://www.webjars.org/)
 http://www.webjars.org/

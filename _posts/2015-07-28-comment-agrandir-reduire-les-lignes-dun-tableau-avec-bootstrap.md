@@ -10,7 +10,7 @@ description: "Comment faire des accordéons dans des lignes de tableau en Twitte
  
 Comment faire des accordéons dans des lignes de tableau en Twitter Bootstrap ? Nous verrons qu’utiliser une table pour faire un tableau …n’est pas une si bonne idée !
  
-# Objectif
+## Objectif
  
 Faire un tableau dont chaque ligne est cliquable pour afficher un sous-contenu masqué (partie gauche) et/ou pour naviguer avec des boutons cliquables (partie droite).
  
@@ -22,7 +22,7 @@ Faire un tableau dont chaque ligne est cliquable pour afficher un sous-contenu m
 [boutons stylés](http://getbootstrap.com/2.3.2/base-css.html#buttons)
 Il faut donc intégrer le composant collapse de bootstrap  et des boutons stylés.
  
-# Approche 1 avec table
+## Approche 1 avec table
  
 ## Etape 1 : table
  
@@ -112,7 +112,7 @@ Solution : il faut empêcher l’expand/collapse de se déclencher en cas d’ap
  
 
  
-# Approche 2 avec div
+## Approche 2 avec div
  
 ## Etape 1 : div
  
@@ -144,7 +144,7 @@ Problème : le curseur ne change pas de forme lors du survole de la ligne cliqua
  
 Solution : (facultatif) utiliser un style perso ou re-utiliser la class accordion-toggle sur la div collapsable.
  
-# Solution
+## Solution
  
 ```xml
 <div class="row-fluid" data-toggle="collapse" data-target="#collapseTwo">
@@ -199,7 +199,7 @@ Solution : sortir le bouton de la div toggler.
  
 # 
  
-# Conclusion
+## Conclusion
  
 J’utilise actuellement la version avec DIV après avoir utilisé TABLE. Au final la page n’était plus assez réactive, le code dupliqué était source de bugs/maintenance et la solution technique avec TABLE n’était pas toujours compréhensible, même avec la doc de bootstrap à coté.
  
@@ -213,12 +213,12 @@ COLLAPSABLE  DIV
 * Pro : responsive, performant
 * Con : styles curseur et tableau à redéfinir
  
-# Sources
+## Sources
  
 [http://github.com/damienfremont/blog/tree/master/20141216-bootstrap-collapsable_table](http://github.com/damienfremont/blog/tree/master/20141216-bootstrap-collapsable_table)
 http://github.com/damienfremont/blog/tree/master/20141216-bootstrap-collapsable_table
  
-# References
+## References
  
 [http://getbootstrap.com/2.3.2/](http://getbootstrap.com/2.3.2/)
 http://getbootstrap.com/2.3.2/

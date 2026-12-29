@@ -18,7 +18,7 @@ This tutorial will cover 3 reports plugins : JSON, HTML Pretty and Cucumber Repo
  
 
  
-# Native JSON Result
+## Native JSON Result
  
 ![alt text](/upload/160523003729133.png)
  
@@ -113,7 +113,7 @@ The result is at /target/cucumber.json
  
 
  
-# Native HTML Plugin
+## Native HTML Plugin
  
 ![alt text](/upload/160523003729208.png)
  
@@ -153,7 +153,7 @@ The result is at /target/site/cucumber-pretty/index.html
  
 
  
-# Cucumber-Reports HTML Plugin
+## Cucumber-Reports HTML Plugin
  
 ![alt text](/upload/160523003729271.png)
  
@@ -275,7 +275,7 @@ The result is at /target/site/cucumber-reports/feature-overview.html
  
 
  
-# Conclusion
+## Conclusion
  
 JSON is OK for integration with other tools (jenkins plugin, reports, etc).
  
@@ -283,7 +283,7 @@ Pretty HTML is OK during development phase (like a JUnit or Surefire report for 
  
 Cucumber-Reports is good for reporting outside of the dev team (like managers).
  
-# Source
+## Source
  
 [https://damienfremont.com/2016/05/09/how-to-cucumber-test-report-plugin-2-with-maven-and-java](https://damienfremont.com/2016/05/09/how-to-cucumber-test-report-plugin-2-with-maven-and-java)
 https://damienfremont.com/2016/05/09/how-to-cucumber-test-report-plugin-2-with-maven-and-java
@@ -291,7 +291,7 @@ https://damienfremont.com/2016/05/09/how-to-cucumber-test-report-plugin-2-with-m
 [https://github.com/DamienFremont/damienfremont.com-blog-labs/tree/master/20160509-test-cucumber_plugin_reporting_2](https://github.com/DamienFremont/damienfremont.com-blog-labs/tree/master/20160509-test-cucumber_plugin_reporting_2)
 https://github.com/DamienFremont/damienfremont.com-blog-labs/tree/master/20160509-test-cucumber_plugin_reporting_2
  
-# References
+## References
  
 [https://cucumber.io/docs/reference/jvm](https://cucumber.io/docs/reference/jvm)
 https://cucumber.io/docs/reference/jvm

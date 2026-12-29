@@ -22,7 +22,7 @@ with this behaviour:
  
 # 
  
-# Default Buttons
+## Default Buttons
  
 The default buttons Text is not responsive. On smaller device, it will break the layout because of the buttons size.
  
@@ -57,7 +57,7 @@ html
 </div>
 ```
  
-# Responsive Buttons
+## Responsive Buttons
  
 Responsive buttons needs to repond the same way as the grid. On smaller device, text is expected to disappeared on targeted buttons. Button icon must stay the same.
  
@@ -206,7 +206,7 @@ css
  
 # 
  
-# Conclusion
+## Conclusion
  
 Default Buttons:
  
@@ -220,12 +220,12 @@ Responsive Buttons
  
 
  
-# Source
+## Source
  
 [https://github.com/DamienFremont/damienfremont.com-blog-labs/tree/master/20150731-bootstrap-responsive_button](https://github.com/DamienFremont/damienfremont.com-blog-labs/tree/master/20150731-bootstrap-responsive_button)
 https://github.com/DamienFremont/damienfremont.com-blog-labs/tree/master/20150731-bootstrap-responsive_button
  
-# References
+## References
  
 [http://getbootstrap.com/css/#buttons](http://getbootstrap.com/css/#buttons)
 http://getbootstrap.com/css/#buttons

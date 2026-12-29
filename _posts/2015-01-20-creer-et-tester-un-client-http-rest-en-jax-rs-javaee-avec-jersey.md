@@ -13,11 +13,11 @@ Voici comment créer un client HTTP REST en Java appelant un simple service CRUD
  
 
  
-# Environnement
+## Environnement
  
 Le client va appeler un service REST dont l’API est la suivante :
  
-# Source
+## Source
  
 ![alt text](/upload/160523003150476.jpg)
  
@@ -183,7 +183,7 @@ public interface PersonService {
 }
 ```
  
-# Demo
+## Demo
  
 Pour commencer, voici un test de connexion de notre client vers l’API en émulant un server HTTP REST avec Jadler.
  
@@ -313,7 +313,7 @@ public class PersonClientTest {
  
 C’est donc un test d’intégration du client que l’on peut lancer comme un simple test JUnit.
  
-# Amélioration
+## Amélioration
  
 Il est recommandé de configurer les TimeOuts sur votre client JAX-RS, pour éviter de bloquer votre application (ou un de vos threads si c’est un server).
  
@@ -404,7 +404,7 @@ public class ExecutorTest {
  
 
  
-# Conclusion
+## Conclusion
  
 Pour une fois, pas de réelle contre-partie :
  
@@ -413,12 +413,12 @@ Pour une fois, pas de réelle contre-partie :
  
 Le plus intéressant étant que la maintenance en est grandement simplifié …le source ne contenant que du code “métier” (pas de code boilerplate) et le comportement est testé.
  
-# Source code
+## Source code
  
 [https://github.com/DamienFremont/damienfremont.com-blog-labs/tree/master/20150120-javaee-jersey_client](https://github.com/DamienFremont/damienfremont.com-blog-labs/tree/master/20150120-javaee-jersey_client)
 https://github.com/DamienFremont/damienfremont.com-blog-labs/tree/master/20150120-javaee-jersey_client
  
-# References
+## References
  
 [http://www.mkyong.com/tutorials/jax-rs-tutorials/](http://www.mkyong.com/tutorials/jax-rs-tutorials/)
 http://www.mkyong.com/tutorials/jax-rs-tutorials/

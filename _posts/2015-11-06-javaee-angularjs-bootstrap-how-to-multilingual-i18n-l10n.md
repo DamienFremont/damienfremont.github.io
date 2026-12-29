@@ -13,7 +13,7 @@ This is about dynamic Internationalization (i18n*), Localization (L10n*) , Globa
  
 
  
-# Demo
+## Demo
  
 [http://localhost:8080/20151106-javaee-angularjs-bootstrap-multilingual-i18n-l10n/](http://localhost:8080/20151106-javaee-angularjs-bootstrap-multilingual-i18n-l10n/)
 http://localhost:8080/20151106-javaee-angularjs-bootstrap-multilingual-i18n-l10n/
@@ -77,7 +77,7 @@ Because this app use browser locale, cookie and fallback language, there are thr
  
 
  
-# Source
+## Source
  
 ![alt text](/upload/160523003620060.png)
  
@@ -400,12 +400,12 @@ pom.xml
 </project>
 ```
  
-# Project
+## Project
  
 [https://github.com/DamienFremont/damienfremont.com-blog-labs/tree/master/20151106-javaee-angularjs-bootstrap-multilingual-i18n-l10n](https://github.com/DamienFremont/damienfremont.com-blog-labs/tree/master/20151106-javaee-angularjs-bootstrap-multilingual-i18n-l10n)
 https://github.com/DamienFremont/damienfremont.com-blog-labs/tree/master/20151106-javaee-angularjs-bootstrap-multilingual-i18n-l10n
  
-# References
+## References
  
 [https://docs.angularjs.org/guide/i18n](https://docs.angularjs.org/guide/i18n)
 https://docs.angularjs.org/guide/i18n

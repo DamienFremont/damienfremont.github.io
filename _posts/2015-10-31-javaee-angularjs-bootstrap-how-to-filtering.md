@@ -11,7 +11,7 @@ description: "This tutorial is about a simple field that will filter datas. Usin
 
 This tutorial is about a simple field that will filter datas. Using Bootstrap’s Data-Table and AngularJS ng-change event.
  
-# Demo
+## Demo
  
 [http://localhost:8080/20151031-javaee-angularjs-bootstrap-filter/](http://localhost:8080/20151031-javaee-angularjs-bootstrap-filter/)
 http://localhost:8080/20151031-javaee-angularjs-bootstrap-filter/
@@ -40,7 +40,7 @@ You can also reset the search filed with the clear button.
  
 
  
-# Source
+## Source
  
 ![alt text](/upload/160523003519657.png)
  
@@ -390,12 +390,12 @@ pom.xml
 </project>
 ```
  
-# Project
+## Project
  
 [https://github.com/DamienFremont/damienfremont.com-blog-labs/tree/master/20151031-javaee-angularjs-bootstrap-filter](https://github.com/DamienFremont/damienfremont.com-blog-labs/tree/master/20151031-javaee-angularjs-bootstrap-filter)
 https://github.com/DamienFremont/damienfremont.com-blog-labs/tree/master/20151031-javaee-angularjs-bootstrap-filter
  
-# References
+## References
  
 [http://ng-table.com/#/](http://ng-table.com/#/)
 http://ng-table.com/#/

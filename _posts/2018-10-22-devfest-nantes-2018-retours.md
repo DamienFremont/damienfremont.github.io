@@ -15,7 +15,7 @@ Pour rappel, DevFest est un événement présent dans plusieurs pays et villes, 
 - [-> Le site](https://devfest.gdgnantes.com/)
 
 
-# JEUDI 18 OCTOBRE - 1ER JOUR
+## JEUDI 18 OCTOBRE - 1ER JOUR
 
 Les moments forts: la keynote, les talks, les codelabs et quelques speakers de renom (ex: les GDE 'Google Developer Expert', David Gageot, etc).
 
@@ -142,13 +142,13 @@ Bilan: petit plaisir coupable, mon équipe (en violet ci-dessous) s'en est bien 
 
 Et enfin quelques 'quickies' pour finir (talks courts et moins poussés). 
 
-# BILAN
+## BILAN
 
 Une conférence sympa, du choix entre les sujets (web, IoT, mobile, etc), pour tous les niveaux et dans tous les formats (talk, codelab). Mais, des salles un peu surchargées et quelques soucis pour la retransmission des talks dans les salles annexes.
 
 - [-> Retrouver tout les moments forts sur le twitter du DevFest Nantes](https://twitter.com/devfestnantes)
 
-# PRESENTATION
+## PRESENTATION
 
 ```
 Justine POEZEVARA

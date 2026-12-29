@@ -12,7 +12,7 @@ description: "A simple infinite scroll like Twitter or Facebook’s timelines. Y
  
 A simple infinite scroll like Twitter or Facebook’s timelines. You’ll never reach the footer!
  
-# Demo
+## Demo
  
 Start with Tomcat:
  
@@ -41,7 +41,7 @@ You can do infinite scroll now.
  
 
  
-# Source
+## Source
  
 ![alt text](/upload/160523003551908.png)
  
@@ -439,12 +439,12 @@ pom.xml
 </project>
 ```
  
-# Project
+## Project
  
 [https://github.com/DamienFremont/damienfremont.com-blog-labs/tree/master/20151104-javaee-angularjs-bootstrap-infinite_scroll](https://github.com/DamienFremont/damienfremont.com-blog-labs/tree/master/20151104-javaee-angularjs-bootstrap-infinite_scroll)
 https://github.com/DamienFremont/damienfremont.com-blog-labs/tree/master/20151104-javaee-angularjs-bootstrap-infinite_scroll
  
-# References
+## References
  
 [https://github.com/sroze/ngInfiniteScroll](https://github.com/sroze/ngInfiniteScroll)
 https://github.com/sroze/ngInfiniteScroll

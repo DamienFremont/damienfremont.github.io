@@ -14,7 +14,7 @@ Ce tuto décrit comment valider un modèle de données manuellement avec JavaEE 
  
 
  
-# Environnement
+## Environnement
  
 Il faut Java 1.6, un IDE Eclipse et Maven.
  
@@ -73,7 +73,7 @@ pom.xml
 </project>
 ```
  
-# Source code
+## Source code
  
 La même Entité / Bean est utilisé pour tout le tuto. C’est un POJO autour de la personne, il contient ses 3 données de base : nom, prénom, date de naissance. Il en porte également la validation au travers des annotations JavaEE qui vont bien.
  
@@ -122,7 +122,7 @@ public class PersonModel {
  
 @Past : Vérifier que la date soit dans le passé (antérieure à la date courante)
  
-# Demo
+## Demo
  
 PersonModelTest.java
  
@@ -210,7 +210,7 @@ public class PersonModelTest {
 }
 ```
  
-# Gestion des Exceptions
+## Gestion des Exceptions
  
 Il est facile de décliner cette solution pour créer des Exceptions, pour un back-end par exemple.
  
@@ -316,7 +316,7 @@ public class ValidationByExceptionHandlerTest {
  
  
  
-# Gestion des Responses
+## Gestion des Responses
  
 Voici un exemple de gestion plus spécifique, pour un back-end HTTP.
  
@@ -441,7 +441,7 @@ public class ValidationByResponseHandlerTest {
 }
 ```
  
-# Conclusion
+## Conclusion
  
 Ce genre de solution permet de rester proche des standards JavaEE. Elle permet donc de faciliter la maintenance et la compréhension entre développeur par rapport à une solution custom parfois instable (<If> dans tous les sens). Elle arrive aussi avec ses outils préfabriqués qui accélèrent le dev. Tel que les validations de base, les annotations, l’inspection de toutes les contraintes (analyse au delà de la première erreur) et la génération des messages d’erreurs.
  
@@ -477,12 +477,12 @@ public class SignUpController {
 [http://www.mkyong.com/spring-mvc/spring-3-mvc-and-jsr303-valid-example/](http://www.mkyong.com/spring-mvc/spring-3-mvc-and-jsr303-valid-example/)
 http://www.mkyong.com/spring-mvc/spring-3-mvc-and-jsr303-valid-example/
  
-# Sources
+## Sources
  
 [https://github.com/DamienFremont/damienfremont.com-blog-labs/tree/master/20150113-javaee-beanvalidator](https://github.com/DamienFremont/damienfremont.com-blog-labs/tree/master/20150113-javaee-beanvalidator)
 https://github.com/DamienFremont/damienfremont.com-blog-labs/tree/master/20150113-javaee-beanvalidator
  
-# References
+## References
  
 [http://beanvalidation.org/](http://beanvalidation.org/)
 http://beanvalidation.org/
