@@ -77,7 +77,7 @@ function resultCard(item) {
   var imageColumn = createElement('div', 'col-3');
   var image = createElement('img', 'img-fluid rounded-start');
   image.src = item.thumbnail;
-  image.alt = 'thumbnail';
+  image.alt = '';
   image.loading = 'lazy';
   imageColumn.append(image);
 
