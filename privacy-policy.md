@@ -3,12 +3,20 @@ layout: page
 reading: true
 permalink: /privacy-policy/
 title: Privacy Policy
-description: "Privacy policy for Damien Fremont's games and applications."
+description: "Privacy policy for damienfremont.com and Damien Fremont's games and applications."
 ---
 
 # PRIVACY POLICY
 
 DAMIEN FREMONT is dedicated to protecting the privacy rights of our users (“users” or “you”). This Privacy Policy (“Privacy Policy”) has been crafted to inform you as to the ways we collect, store, use, manage, and share the information you provide in connection with any DAMIEN FREMONT’s game or application (“Service”). Please note that the scope of this Privacy Policy is limited to only information collected from DAMIEN FREMONT through use of the Service. By using the Service, you agree to the collection and use of your personal information as outlined in this Privacy Policy. We may amend the Privacy Policy from time to time, and we encourage you to consult the Privacy Policy regularly for changes.
+
+## This Website
+
+This section covers the website damienfremont.com. The other sections cover our games and applications.
+
+The website uses Google Analytics, a service provided by Google, to understand how many people visit it and which articles they read. When you visit a page, Google Analytics sends Google information such as the page you view, the page you came from, your browser and device type, and your approximate location. It also places cookies on your device (their names start with “_ga”) to tell visitors apart. They last up to two years.
+
+You can delete or block these cookies in your browser’s settings, and the website will still work. You can also install the [Google Analytics opt-out add-on](https://tools.google.com/dlpage/gaoptout). To learn more, read [how Google uses information from sites that use its services](https://policies.google.com/technologies/partner-sites).
 
 ## Information We Collect and Use
 
