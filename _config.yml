@@ -32,7 +32,7 @@ plugins:
   - jekyll-paginate
   - jekyll-redirect-from
   
-permalink: /:year/:month/:day/:title
+permalink: /:year/:month/:day/:title/
 # https://jekyllrb.com/docs/pagination/
 paginate: 15
 paginate_path: "/posts/page:num/"
