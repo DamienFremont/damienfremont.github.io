@@ -326,5 +326,5 @@ https://github.com/DamienFremont/damienfremont.com-blog-labs/tree/master/2017120
  
  
 ## Post on Wordpress
-[https://damienfremont.com/2017/12/07/howto-js-node-express-rest-api/](https://damienfremont.com/2017/12/07/howto-js-node-express-rest-api/)
+[https://www.damienfremont.com/2017/12/07/js-node-express-rest-api](https://www.damienfremont.com/2017/12/07/js-node-express-rest-api)
  
