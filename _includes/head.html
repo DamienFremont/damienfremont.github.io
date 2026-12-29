@@ -10,6 +10,16 @@
         {% if page.title %} {{ page.title }} &middot; {{ site.title }} {% else %} {{ site.title }} &middot; {{ site.description }} {% endif %}
     </title>
 
+    <script>
+        // avoid dark flash on each page for light theme users
+        function applySavedTheme() {
+            if (localStorage.getItem('theme') === 'light') {
+                document.documentElement.setAttribute('data-bs-theme', 'light');
+            }
+        }
+        applySavedTheme();
+    </script>
+
     <!-- Style -->
     {% include components/head-icon.html %}
     <meta name="theme-color" content="{{ site.browsercolor }}" />
