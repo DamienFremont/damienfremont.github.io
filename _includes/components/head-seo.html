@@ -5,7 +5,7 @@
 {% if page.thumbnail %}
 {% assign meta_image = page.thumbnail | prepend: "/upload/512x" | append: ".512x.jpg" | absolute_url %}
 {% else %}
-{% assign meta_image = "/assets/img/avatar-damien.jpg" | absolute_url %}
+{% assign meta_image = "/assets/img/avatar-damien.256x.webp" | absolute_url %}
 {% endif %}
 <meta name="description" content="{{ meta_description }}">
 <meta name="robots" content="max-image-preview:large">
