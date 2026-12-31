@@ -3,10 +3,11 @@
     - dark theme: the tint (multiply). The band is never lighter than it: white text needs 4.5:1 on it.
     - light theme: the tint mixed with white (multiply), over a softened picture (screen, grey) so dark text stays readable.
     Black in screen changes nothing. "color" (optional): line above the store buttons.
+    All the text gets a halo (text-shadow) in the page colour: it follows the theme.
 -->
 {% capture game_bg %}{% if include.tint %}{% assign stop = "max(50% + 20rem, 48rem), transparent" %}linear-gradient(90deg, light-dark(color-mix(in srgb, {{ include.tint }}, var(--bs-white) 60%), {{ include.tint }}) {{ stop }}), linear-gradient(90deg, light-dark(var(--bs-gray-400), var(--bs-black)) {{ stop }}), linear-gradient(var(--bs-gray-500), var(--bs-gray-500)), {% endif %}url("{{ include.background }}"){% endcapture %}
 <section class="site-game py-5"{% unless include.tint %} data-bs-theme="dark"{% endunless %}
-    style='--site-game-bg: {{ game_bg }};{% if include.tint %} background-blend-mode: multiply, screen, color-dodge, normal;{% endif %}{% if include.color %} --site-game-accent: {{ include.color }};{% endif %}'>
+    style='--site-game-bg: {{ game_bg }};{% if include.tint %} background-blend-mode: multiply, screen, color-dodge, normal;{% endif %}{% if include.color %} --site-game-accent: {{ include.color }};{% endif %} text-shadow: 0 0 .5rem var(--bs-body-bg), 0 0 .125rem var(--bs-body-bg);'>
 
     <div class="site-container">
         <div class="row">
@@ -24,7 +25,7 @@
                 {% endif %}
 
             </div>
-            <div class="col-md-6 col-lg-6 justify-content-start">
+            <div class="col-md-6 col-lg-5 justify-content-start">
 
                 {% if include.url %}
                 <a class="text-decoration-none text-reset" href="{{ include.url }}" target="_blank">
@@ -36,7 +37,7 @@
                         <strong>{{ include.type }}</strong>
                     </p>
 
-                    <p>
+                    <p class="fs-5">
                         {{ include.description }}
                     </p>
                 {% if include.url %}
