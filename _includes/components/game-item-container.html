@@ -1,6 +1,11 @@
-<!-- Always dark: the text sits on a darkened picture. "color" (optional) colours the line above the store buttons -->
+<!--
+    Always dark: the text sits on a tinted picture. The pictures are dark: the grey layer brightens them (color-dodge).
+    "tint" (optional): band colour behind the text, fading to the right. White text needs 4.5:1 on it.
+    "color" (optional): line above the store buttons.
+-->
+{% capture game_bg %}{% if include.tint %}linear-gradient(90deg, {{ include.tint }} max(50% + 20rem, 48rem), transparent), linear-gradient(var(--bs-gray-500), var(--bs-gray-500)), {% endif %}url("{{ include.background }}"){% endcapture %}
 <section class="site-game py-5" data-bs-theme="dark"
-    style='--site-game-bg: url("{{ include.background }}");{% if include.color %} --site-game-accent: {{ include.color }};{% endif %}'>
+    style='--site-game-bg: {{ game_bg }};{% if include.tint %} background-blend-mode: multiply, color-dodge, normal;{% endif %}{% if include.color %} --site-game-accent: {{ include.color }};{% endif %}'>
 
     <div class="site-container">
         <div class="row">
