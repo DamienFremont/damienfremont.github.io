@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="utf-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
@@ -21,20 +22,24 @@
     <meta name="author" content="Damien FREMONT" />
     <meta name="keywords" content="pet,cat,tabby,photo,cute" />
 
-    <style>
-        @media (min-width: 1200px) {
-            .container {
-                max-width: 935px;
-            }
-        }
-    </style>
-
+    <link rel="stylesheet" href="./assets/css/my-app.css" />
 </head>
 
-<body lang="en" data-bs-theme="dark">
+<body lang="en" data-bs-theme="my-app">
+
+    <!-- Header -->
+    <nav class="navbar border-bottom mb-1" data-bs-theme="my-app" aria-label="Main navigation">
+        <div class="container">
+            <a class="navbar-brand" href="#">
+                <i class="bi bi-slash-square-fill"></i>
+                <strong style="font-size:1em;">DADA</strong>
+                <span style="font-size:0.5em;">SOCIAL</span>
+            </a>
+        </div>
+    </nav>
 
     <!-- Navigation -->
-    <nav class="navbar" data-bs-theme="dark" aria-label="Main navigation">
+    <nav class="navbar" data-bs-theme="my-app" aria-label="Main navigation">
         <div class="container">
             <div class="d-flex">
                 <div class="col-4">
@@ -42,16 +47,25 @@
                         <i class="bi bi-arrow-left"></i>
                     </a>
                 </div>
-                <div class="col-8 d-flex align-items-center justify-content-center">
-                    <strong style="font-size:1em;">POST</strong>
-                </div>
             </div>
         </div>
     </nav>
 
-    <!-- Posts -->
-    <div class="container p-0">
-        <img id="post-img" src="./assets/img/img-blank.jpg" class="img-fluid border border-2" style="width: 100%" alt="...">
+    <!-- Post Section -->
+    <div class="container py-0">
+
+        <!-- Name -->
+        <div class="py-2">
+            <strong style="font-size:1em;">Frimousse</strong>
+        </div>
+
+        <!-- Picture -->
+        <img id="post-img" src="./assets/img/img-blank.jpg" class="img-fluid rounded" style="width: 100%" alt="...">
+
+        <!-- Description -->
+        <div class="py-2">
+            <strong style="font-size:1em;">POST</strong>
+        </div>
     </div>
 
 </body>

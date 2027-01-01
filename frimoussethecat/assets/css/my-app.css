@@ -4,15 +4,28 @@
     }
 }
 
-[data-bs-theme="violet"] {
-    --bs-body-color: var(--bs-white);
-    --bs-body-color-rgb: #{to-rgb($white)};
-    --bs-body-bg: #5347ed;
-    /* --bs-body-bg:  var(#5347ed); */
-    --bs-body-bg-rgb: #{to-rgb(#5347ed)};
-    --bs-tertiary-bg: #{$blue-600};
+/* https://mdbootstrap.com/docs/standard/content-styles/hover-effects/ */
+.hover-overlay img {
+    opacity: 1;
+}
+
+.hover-overlay img:hover {
+    --mdb-image-hover-transition: all 0.1s ease-in-out;
+    transition: var(--mdb-image-hover-transition);
+    opacity: 0.5;
+}
+
+[data-bs-theme="my-app"] {
+    --bs-body-color: #bebfc0;
+    --bs-body-color-rgb: #{to-rgb(#bebfc0)};
+    --bs-body-bg: #0c1014;
+    --bs-body-bg-rgb: #{to-rgb(#0c1014)};
 
     .fs-post img.border {
         border-color: var(--bs-body-bg) !important;
+    }
+
+    a {
+        color: var(--bs-body-color);
     }
 }

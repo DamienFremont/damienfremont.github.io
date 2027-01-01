@@ -21,45 +21,13 @@
     <meta name="author" content="Damien FREMONT" />
     <meta name="keywords" content="pet,cat,tabby,photo,cute" />
 
-    <style>
-        @media (min-width: 1200px) {
-            .container {
-                max-width: 935px;
-            }
-        }
-
-        [data-bs-theme="violet"] {
-            --bs-body-color: var(--bs-white);
-            --bs-body-color-rgb: #{to-rgb($white)};
-            --bs-body-bg: #5347ed;
-            /* --bs-body-bg:  var(#5347ed); */
-            --bs-body-bg-rgb: #{to-rgb(#5347ed)};
-            --bs-tertiary-bg: #{$blue-600};
-
-            .fs-post img.border {
-                border-color: var(--bs-body-bg) !important;
-            }
-        }
-
-        /* https://mdbootstrap.com/docs/standard/content-styles/hover-effects/ */
-
-        .hover-overlay img {
-            opacity: 1;
-        }
-
-        .hover-overlay img:hover {
-            --mdb-image-hover-transition: all 0.1s ease-in-out;
-            transition: var(--mdb-image-hover-transition);
-            opacity: 0.5;
-        }
-    </style>
-
+    <link rel="stylesheet" href="./assets/css/my-app.css" />
 </head>
 
-<body lang="en" data-bs-theme="dark">
+<body lang="en" data-bs-theme="my-app">
 
-    <!-- Navigation -->
-    <nav class="navbar" data-bs-theme="dark" aria-label="Main navigation">
+    <!-- Header -->
+    <nav class="navbar border-bottom mb-5" data-bs-theme="my-app" aria-label="Main navigation">
         <div class="container">
             <a class="navbar-brand" href="#">
                 <i class="bi bi-slash-square-fill"></i>
@@ -67,13 +35,13 @@
                 <span style="font-size:0.5em;">SOCIAL</span>
             </a>
         </div>
-      </nav>
+    </nav>
     
     <!-- Hero section -->
-    <div class="fs-social container p-0">
+    <div class="fs-social container p-0 px-lg-5">
         <div class="d-flex p-0 m-0">
             <div class="">
-                <img id="test0" src="./content/avatar-64.jpg" alt="Logo" width="128" class="rounded-circle border border-4">
+                <img id="test0" src="./content/avatar-64.jpg" alt="Logo" width="128" class="rounded-circle">
             </div>
             <div class="px-4">
                 <h2><strong style="font-size:1em;">Frimousse the cat</strong></h2>
@@ -82,6 +50,7 @@
                     From unexpected derpy moments to heartwarming naps and playful adventures.
                 </p>
                 <p>
+                    <svg aria-label="Link icon" class="x1lliihq x1n2onr6 x7l2uk3" fill="currentColor" height="12" role="img" viewBox="0 0 24 24" width="12"><title>Link icon</title><path d="m9.726 5.123 1.228-1.228a6.47 6.47 0 0 1 9.15 9.152l-1.227 1.227m-4.603 4.603-1.228 1.228a6.47 6.47 0 0 1-9.15-9.152l1.227-1.227" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path><line fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" x1="8.471" x2="15.529" y1="15.529" y2="8.471"></line></svg>
                     <a class="text-decoration-none" href="https://linktr.ee/frimoussethecat" target="_blank">linktr.ee/frimoussethecat</a>
                 </p>
             </div>
@@ -91,7 +60,7 @@
     <!-- Social links -->
     <div class="fs-social container py-2">
         <div class="row p-1 m-0">
-            <div class="col p-0 m-0">
+            <div class="col p-0 m-0 text-center">
                 <a class="btn" href="https://www.instagram.com/frimousse_the_cat/" target="_blank">
                     <i class="bi bi-instagram"></i></a>
                 <a class="btn" href="https://twitter.com/frimoussethecat" target="_blank">
