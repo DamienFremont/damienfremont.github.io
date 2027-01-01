@@ -24,7 +24,7 @@
     <link rel="stylesheet" href="./assets/css/my-app.css" />
 </head>
 
-<body lang="en" data-bs-theme="my-app">
+<body lang="en" data-bs-theme="my-app" style="background-color: #0c1014;">
 
     <!-- Header (desktop) -->
     <nav class="navbar border-bottom mb-1 d-none d-lg-flex" data-bs-theme="my-app" aria-label="Main navigation">
@@ -39,21 +39,17 @@
     
     <!-- Hero section -->
     <div class="fs-social container p-2 px-lg-5 mt-lg-5">
-        <div class="d-flex p-0 m-0">
-            <div class="">
-                <img id="test0" src="./content/avatar-64.jpg" alt="Logo" width="128" class="rounded-circle">
-            </div>
-            <div class="px-4">
-                <h2><strong style="font-size:1em;">Frimousse the cat</strong></h2>
-                <p>
-                    Step into the quirky and adorable life of my tabby cat! 
-                    From unexpected derpy moments to heartwarming naps and playful adventures.
-                </p>
-                <p>
-                    <svg aria-label="Link icon" class="x1lliihq x1n2onr6 x7l2uk3" fill="currentColor" height="12" role="img" viewBox="0 0 24 24" width="12"><title>Link icon</title><path d="m9.726 5.123 1.228-1.228a6.47 6.47 0 0 1 9.15 9.152l-1.227 1.227m-4.603 4.603-1.228 1.228a6.47 6.47 0 0 1-9.15-9.152l1.227-1.227" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path><line fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" x1="8.471" x2="15.529" y1="15.529" y2="8.471"></line></svg>
-                    <a class="text-decoration-none" href="https://linktr.ee/frimoussethecat" target="_blank">linktr.ee/frimoussethecat</a>
-                </p>
-            </div>
+        <div class="hero">
+            <img id="avatarImg" src="./content/avatar.x64.webp" alt="Logo" width="128" class="hero-avatar rounded-circle">
+            <h2 class="px-4"><strong style="font-size:1em;">Frimousse the cat</strong></h2>
+            <p class="hero-text px-3 px-lg-4 mt-3 mt-lg-0">
+                Step into the quirky and adorable life of my tabby cat! 
+                From unexpected derpy moments to heartwarming naps and playful adventures.
+            </p>
+            <p class="hero-text px-3 px-lg-4">
+                <svg aria-label="Link icon" class="x1lliihq x1n2onr6 x7l2uk3" fill="currentColor" height="12" role="img" viewBox="0 0 24 24" width="12"><title>Link icon</title><path d="m9.726 5.123 1.228-1.228a6.47 6.47 0 0 1 9.15 9.152l-1.227 1.227m-4.603 4.603-1.228 1.228a6.47 6.47 0 0 1-9.15-9.152l1.227-1.227" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path><line fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" x1="8.471" x2="15.529" y1="15.529" y2="8.471"></line></svg>
+                <a class="text-decoration-none" href="https://linktr.ee/frimoussethecat" target="_blank">linktr.ee/frimoussethecat</a>
+            </p>
         </div>
     </div>
   
@@ -82,91 +78,25 @@
     <!-- Posts -->
     <div class="fs-posts fs-posts container p-0">
 
-        <div class="row p-0 m-0">
-            <div class="fs-post col p-0 m-0 hover-overlay">
-                <a href="./post.html?post=20220212_005832-compressed">
-                    <img src="./content/thumbnails/20220212_005832-compressed.64.jpg" class="img-fluid border border-2" style="width: 100%" alt="...">
+        <div id="posts" class="row p-0 m-0"></div>
+        <div id="posts-end"></div>
+
+        <!-- One post, filled by initIndexPage() with api/posts-index.json -->
+        <template id="post-template">
+            <div class="fs-post col-4 p-0 m-0 hover-overlay">
+                <a>
+                    <img src="./assets/img/img-blank.jpg" alt="Photo"
+                        class="img-fluid border border-2" style="width: 100%; background-color: #414141;">
                 </a>
             </div>
-            <div class="fs-post col p-0 m-0 hover-overlay">
-                <a href="./post.html?post=20220211_202422-compressed">
-                    <img src="./content/thumbnails/20220211_202422-compressed.64.jpg" class="img-fluid border border-2" style="width: 100%" alt="...">
-                </a>
-            </div>
-            <div class="fs-post col p-0 m-0 hover-overlay">
-                <a href="./post.html?post=20220124_143123-compressed">
-                    <img src="./content/thumbnails/20220124_143123-compressed.64.jpg" class="img-fluid border border-2" style="width: 100%" alt="...">
-                </a>
-            </div>
-        </div>
-
-        <div class="row p-0 m-0">
-            <div class="fs-post col p-0 m-0">
-                <img src="./content/thumbnails/20220114_112300-compressed.64.jpg" class="img-fluid border border-2" style="width: 100%" alt="...">
-            </div>
-            <div class="fs-post col p-0 m-0">
-                <img src="./content/thumbnails/20220113_225728-compressed.64.jpg" class="img-fluid border border-2" style="width: 100%" alt="...">
-            </div>
-            <div class="fs-post col p-0 m-0">
-                <img src="./content/thumbnails/20220112_194449-compressed.64.jpg" class="img-fluid border border-2" style="width: 100%" alt="...">
-            </div>
-        </div>
-
-        <div class="row p-0 m-0">
-            <div class="fs-post col p-0 m-0">
-                <img src="./content/thumbnails/20220103_213529-compressed.64.jpg" class="img-fluid border border-2" style="width: 100%" alt="...">
-            </div>
-            <div class="fs-post col p-0 m-0">
-                <img src="./content/thumbnails/20211231_999999-compressed.64.jpg" class="img-fluid border border-2" style="width: 100%" alt="...">
-            </div>
-            <div class="fs-post col p-0 m-0">
-                <img src="./content/thumbnails/20211230_234721-compressed.64.jpg" class="img-fluid border border-2" style="width: 100%" alt="...">
-            </div>
-        </div>
-
-        <div class="row p-0 m-0">
-            <div class="fs-post col p-0 m-0">
-                <img src="./content/thumbnails/20211228_201130-compressed.64.jpg" class="img-fluid border border-2" style="width: 100%" alt="...">
-            </div>
-            <div class="fs-post col p-0 m-0">
-                <img src="./content/thumbnails/20211227_200000-compressed.64.jpg" class="img-fluid border border-2" style="width: 100%" alt="...">
-            </div>
-            <div class="fs-post col p-0 m-0">
-                <img src="./content/thumbnails/20211224_014415-compressed.64.jpg" class="img-fluid border border-2" style="width: 100%" alt="...">
-            </div>
-        </div>
-
-        <div class="row p-0 m-0">
-            <div class="fs-post col p-0 m-0">
-                <img src="./content/thumbnails/20211222_230428-compressed.64.jpg" class="img-fluid border border-2" style="width: 100%" alt="...">
-            </div>
-            <div class="fs-post col p-0 m-0">
-                <img src="./content/thumbnails/20211222_004219-compressed.64.jpg" class="img-fluid border border-2" style="width: 100%" alt="...">
-            </div>
-            <div class="fs-post col p-0 m-0">
-                <img src="./content/thumbnails/20211221_174212-compressed.64.jpg" class="img-fluid border border-2" style="width: 100%" alt="...">
-            </div>
-        </div>
-
-        <div class="row p-0 m-0">
-            <div class="fs-post col p-0 m-0">
-                <img src="./content/thumbnails/20211221_173613-compressed.64.jpg" class="img-fluid border border-2" style="width: 100%" alt="...">
-            </div>
-            <div class="fs-post col p-0 m-0">
-                <img src="./content/thumbnails/20211216_035032-compressed.64.jpg" class="img-fluid border border-2" style="width: 100%" alt="...">
-            </div>
-            <div class="fs-post col p-0 m-0">
-                <img src="./content/thumbnails/20211112_075603-compressed.64.jpg" class="img-fluid border border-2" style="width: 100%" alt="...">
-            </div>
-        </div>
+        </template
 
     </div>
 
     <script src="./assets/js/bootstrap.min.js"></script>
-    <script src="./assets/js/jquery-3.7.1.slim.min.js"></script>
     <script src="./assets/js/my-app.js"></script>
     <script>
-        $(document).ready(function () {
+        document.addEventListener('DOMContentLoaded', () => {
             initIndexPage();
         });
     </script>

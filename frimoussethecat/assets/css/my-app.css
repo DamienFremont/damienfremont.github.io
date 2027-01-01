@@ -46,3 +46,34 @@
         border-radius: 0 var(--bs-border-radius-xl) var(--bs-border-radius-xl) 0;
     }
 }
+
+/* index.html, posts: keep the place of a photo before it is loaded */
+.fs-post img {
+    width: 100%;
+    aspect-ratio: 1;
+}
+
+/* index.html, hero: name next to the avatar, text below it (mobile) or under the name (desktop) */
+.hero {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    align-items: center;
+}
+
+.hero-text {
+    grid-column: 1 / -1;
+}
+
+@media (min-width: 992px) {
+    .hero {
+        align-items: start;
+    }
+
+    .hero-avatar {
+        grid-row: 1 / span 3;
+    }
+
+    .hero-text {
+        grid-column: 2;
+    }
+}

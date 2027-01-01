@@ -1,14 +1,15 @@
 ---
 layout: none
 ---
-{% assign files = site.static_files | where_exp: "f", "f.path contains '/frimoussethecat/content/posts/'" %}
+{% assign folders = site.static_files | group_by_exp: "f", "f.path | remove: f.name" %}
+{%- assign folder = folders | where: "name", "/frimoussethecat/content/posts/" | first -%}
 {
     "posts": [
-        {%- for file in files %}
+        {%- for file in folder.items %}
             {
-                "title": "{{ file.basename }}",
-                "filename": "{{ file.name }}",
-                "filepath": "{{ file.path }}"
+                "name": "{{ file.basename }}",
+                "filepath": "{{ file.path }}",
+                "thumbnailpath": "{{ folder.name }}x256/{{ file.basename }}.x256{{ file.extname }}"
             }
             {%- unless forloop.last %}
             ,
