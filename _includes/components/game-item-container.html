@@ -1,13 +1,6 @@
-<!--
-    The pictures are dark: the grey layer brightens them (color-dodge). "tint" (optional, main colour of "img") then colours the band, fading to the right:
-    - dark theme: the tint (multiply). The band is never lighter than it: white text needs 4.5:1 on it.
-    - light theme: the tint mixed with white (multiply), over a softened picture (screen, grey) so dark text stays readable.
-    Black in screen changes nothing. "color" (optional): line above the store buttons.
-    All the text gets a halo (text-shadow) in the page colour: it follows the theme.
--->
-{% capture game_bg %}{% if include.tint %}{% assign stop = "max(50% + 20rem, 48rem), transparent" %}linear-gradient(90deg, light-dark(color-mix(in srgb, {{ include.tint }}, var(--bs-white) 60%), {{ include.tint }}) {{ stop }}), linear-gradient(90deg, light-dark(var(--bs-gray-400), var(--bs-black)) {{ stop }}), linear-gradient(var(--bs-gray-500), var(--bs-gray-500)), {% endif %}url("{{ include.background }}"){% endcapture %}
-<section class="site-game py-5"{% unless include.tint %} data-bs-theme="dark"{% endunless %}
-    style='--site-game-bg: {{ game_bg }};{% if include.tint %} background-blend-mode: multiply, screen, color-dodge, normal;{% endif %}{% if include.color %} --site-game-accent: {{ include.color }};{% endif %} text-shadow: 0 0 .5rem var(--bs-body-bg), 0 0 .125rem var(--bs-body-bg);'>
+{% capture game_tint %}color-mix(in srgb, color-mix(in srgb, {{ include.tint | default: "var(--bs-body-bg)" }} 10%, var(--bs-body-bg)) 65%, transparent){% endcapture %}
+<section class="site-game py-5"
+    style='--site-game-bg: linear-gradient({{ game_tint }}, {{ game_tint }}), url("{{ include.background }}");{% if include.color %} --site-game-accent: {{ include.color }};{% endif %} text-shadow: 0 0 .5rem var(--bs-body-bg), 0 0 .125rem var(--bs-body-bg);'>
 
     <div class="site-container">
         <div class="row">
