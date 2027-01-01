@@ -52,11 +52,18 @@
             <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
         </div>
         <nav class="offcanvas-body" aria-label="Menu">
-            <ul class="list-unstyled fs-4 fw-bold">
+            <ul class="list-unstyled border-top fs-4 fw-bold">
                 <li><a href="{{ site.baseurl }}/" rel="home">Home</a></li>
                 <li><a href="{{ site.baseurl }}/dev">Dev</a></li>
                 <li><a href="{{ site.baseurl }}/games">Games</a></li>
                 <li><a href="{{ site.baseurl }}/about">About</a></li>
+            </ul>
+            <ul class="list-unstyled border-top pt-3 fw-bold">
+                <li><a href="{{ site.baseurl }}/frimoussethecat/" data-tag="frimoussesocial" target="_blank">{% include icons/mobile-screen.html %} <span class="ms-2">Frimousse</span></a></li>
+                <li><a href="{{ site.baseurl }}/streetbooze/" data-tag="streetbooze" target="_blank">{% include icons/mobile-screen.html %} <span class="ms-2">Streetbooze</span></a></li>
+            </ul>
+            <ul class="list-unstyled border-top pt-3 fw-bold">
+                <li><a href="https://www.youtube.com/@DadaTheGameDev" data-tag="youtube" target="_blank">{% include icons/circle-play.html %} <span class="ms-2">Videos</span></a></li>
             </ul>
             <ul class="list-unstyled border-top pt-3">
                 <li>

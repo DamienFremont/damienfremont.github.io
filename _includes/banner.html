@@ -1,4 +1,4 @@
-{% assign pages = "Posts,Dev,Games,About" | split: "," %}
+{% assign pages = "Dev,Games,About, Posts" | split: "," %}
 {% assign tags = "java,javascript,test" | split: "," %}
 
 <nav class="site-banner shadow" aria-label="Topics">
@@ -10,8 +10,9 @@
         {% for tag in tags %}
         <li><a href="{{ site.baseurl }}/tag/?query={{ tag }}" data-tag="{{ tag }}">#{{ tag }}</a></li>
         {% endfor %}
-        <li><a href="{{ site.baseurl }}/frimoussethecat/" data-tag="frimoussesocial" target="_blank">@Frimousse</a></li>
-        <li><a href="{{ site.baseurl }}/streetbooze/" data-tag="streetbooze" target="_blank">@Streetbooze</a></li>
+        <li><a class="d-flex align-items-center" href="{{ site.baseurl }}/frimoussethecat/" data-tag="frimoussesocial" target="_blank">{% include icons/mobile-screen.html %} <span class="ms-2">Frimousse</span></a></li>
+        <li><a class="d-flex align-items-center" href="{{ site.baseurl }}/streetbooze/" data-tag="streetbooze" target="_blank">{% include icons/mobile-screen.html %} <span class="ms-2">Streetbooze</span></a></li>
+        <li><a class="d-flex align-items-center" href="https://www.youtube.com/@DadaTheGameDev" data-tag="youtube" target="_blank">{% include icons/circle-play.html %} <span class="ms-2">Videos</span></a></li>
     </ul>
 </nav>
 
