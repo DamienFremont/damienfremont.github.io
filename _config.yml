@@ -37,6 +37,11 @@ permalink: /:year/:month/:day/:title/
 paginate: 15
 paginate_path: "/posts/page:num/"
 
+# HACK: No Liquid syntax warnings in the build log (AngularJS code in 2015 posts).
+# Applies to the whole site: Jekyll 3 has no setting for _posts only.
+liquid:
+  error_mode: lax
+
 browsercolor: "#2e3844" # --site-surface, dark theme
 copyright: © 2012-2026 Damien Fremont, All Rights Reserved
 
