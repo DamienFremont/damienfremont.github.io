@@ -1,9 +1,15 @@
 <!-- Global site tag (gtag.js) - Google Analytics -->
-<script async src="https://www.googletagmanager.com/gtag/js?id={{ site.google_analytics_id }}"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
   gtag('js', new Date());
 
   gtag('config', '{{ site.google_analytics_id }}');
+
+  // Load the library after the page: it is bigger than all the other scripts and styles together
+  window.addEventListener('load', () => {
+    const script = document.createElement('script');
+    script.src = 'https://www.googletagmanager.com/gtag/js?id={{ site.google_analytics_id }}';
+    document.head.append(script);
+  });
 </script>
