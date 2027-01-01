@@ -7,7 +7,7 @@ layout: none
         "title": {{ post.title | jsonify }},
         "strapline": {{ post.strapline | default: "" | jsonify }},
         "date": {{ post.date | date: "%F" | jsonify }},
-        {% if post.thumbnail %}{% capture thumbnail %}/upload/512x{{ post.thumbnail | relative_url }}.512x.jpg{% endcapture %}{% else %}{% capture thumbnail %}{{ site.baseurl }}/assets/img/thumbnail-empty.png{% endcapture %}{% endif %}
+        {% if post.thumbnail %}{% capture thumbnail %}/upload/512x{{ post.thumbnail | relative_url }}.512x.webp{% endcapture %}{% else %}{% capture thumbnail %}{{ site.baseurl }}/assets/img/thumbnail-empty.png{% endcapture %}{% endif %}
         "thumbnail": {{ thumbnail | jsonify }},
         "author": {{ post.author | default: "" | jsonify }},
         "category": {{ post.category | default: "" | jsonify }},

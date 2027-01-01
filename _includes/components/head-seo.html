@@ -3,7 +3,7 @@
 {% assign meta_description = page.description | default: site.description | normalize_whitespace | escape_once %}
 {% assign meta_url = page.url | remove: "index.html" | absolute_url %}
 {% if page.thumbnail %}
-{% assign meta_image = page.thumbnail | prepend: "/upload/512x" | append: ".512x.jpg" | absolute_url %}
+{% assign meta_image = page.thumbnail | prepend: "/upload/512x" | append: ".512x.webp" | absolute_url %}
 {% else %}
 {% assign meta_image = "/assets/img/avatar-damien.256x.webp" | absolute_url %}
 {% endif %}

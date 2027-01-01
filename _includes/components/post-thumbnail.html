@@ -5,7 +5,7 @@
     {% if include.priority %}fetchpriority="high"{% endif %}
 
     {% if include.url %} 
-        src="{{ include.url | prepend: "/upload/512x" | append: ".512x.jpg" | relative_url }}"
+        src="{{ include.url | prepend: "/upload/512x" | append: ".512x.webp" | relative_url }}"
     {% else %}
         src="{{ site.baseurl }}/assets/img/thumbnail-empty.png"
     {% endif %}
