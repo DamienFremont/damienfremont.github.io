@@ -26,10 +26,10 @@
 
 <body lang="en" data-bs-theme="my-app">
 
-    <!-- Header -->
-    <nav class="navbar border-bottom mb-5" data-bs-theme="my-app" aria-label="Main navigation">
+    <!-- Header (desktop) -->
+    <nav class="navbar border-bottom mb-1 d-none d-lg-flex" data-bs-theme="my-app" aria-label="Main navigation">
         <div class="container">
-            <a class="navbar-brand" href="#">
+            <a class="navbar-brand" href="./">
                 <i class="bi bi-slash-square-fill"></i>
                 <strong style="font-size:1em;">DADA</strong>
                 <span style="font-size:0.5em;">SOCIAL</span>
@@ -38,7 +38,7 @@
     </nav>
     
     <!-- Hero section -->
-    <div class="fs-social container p-0 px-lg-5">
+    <div class="fs-social container p-2 px-lg-5 mt-lg-5">
         <div class="d-flex p-0 m-0">
             <div class="">
                 <img id="test0" src="./content/avatar-64.jpg" alt="Logo" width="128" class="rounded-circle">
@@ -164,21 +164,10 @@
 
     <script src="./assets/js/bootstrap.min.js"></script>
     <script src="./assets/js/jquery-3.7.1.slim.min.js"></script>
+    <script src="./assets/js/my-app.js"></script>
     <script>
         $(document).ready(function () {
-            
-            $('img#test0').each(function () {
-                $(this).attr('src', './content/avatar-512.jpg');
-            });
-
-            $('.fs-posts .fs-post img').each(function () {
-                let oldSrc = $(this).attr('src')
-                let newSrc = oldSrc
-                    .replace('.64.jpg','.jpg')
-                    .replace('/content/thumbnails/','/content/posts/');
-                $(this).attr('src', newSrc);
-            });
-
+            initIndexPage();
         });
     </script>
 </body>

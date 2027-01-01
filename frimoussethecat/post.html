@@ -27,10 +27,10 @@
 
 <body lang="en" data-bs-theme="my-app">
 
-    <!-- Header -->
-    <nav class="navbar border-bottom mb-1" data-bs-theme="my-app" aria-label="Main navigation">
+    <!-- Header (desktop) -->
+    <nav class="navbar border-bottom mb-1 d-none d-lg-flex" data-bs-theme="my-app" aria-label="Main navigation">
         <div class="container">
-            <a class="navbar-brand" href="#">
+            <a class="navbar-brand" href="./">
                 <i class="bi bi-slash-square-fill"></i>
                 <strong style="font-size:1em;">DADA</strong>
                 <span style="font-size:0.5em;">SOCIAL</span>
@@ -38,42 +38,56 @@
         </div>
     </nav>
 
-    <!-- Navigation -->
-    <nav class="navbar" data-bs-theme="my-app" aria-label="Main navigation">
-        <div class="container">
-            <div class="d-flex">
-                <div class="col-4">
-                    <a class="navbar-brand" href="./">
-                        <i class="bi bi-arrow-left"></i>
-                    </a>
-                </div>
-            </div>
+    <!-- Header (mobile) -->
+    <nav class="navbar d-lg-none" data-bs-theme="my-app" aria-label="Back navigation">
+        <div class="container justify-content-start">
+            <a class="navbar-brand" href="./" aria-label="Back">
+                <i class="bi bi-arrow-left"></i>
+            </a>
         </div>
     </nav>
 
-    <!-- Post Section -->
-    <div class="container py-0">
+    <!-- Post section -->
+    <main>
+        <div class="container p-0 px-lg-5 px-xl-0 mt-lg-5">
+            <div class="row g-0 rounded position-relative">
 
-        <!-- Name -->
-        <div class="py-2">
-            <strong style="font-size:1em;">Frimousse</strong>
+                <!-- Author (mobile) -->
+                <div class="d-flex d-lg-none align-items-center p-2">
+                    <img src="./content/avatar-64.jpg" alt="" width="32" class="rounded-circle">
+                    <strong class="fs-5 ps-3 text-white">Frimousse the cat</strong>
+                </div>
+
+                <!-- Picture -->
+                <div class="col-lg-8">
+                    <img id="post-img" src="./assets/img/img-blank.jpg" class="d-block w-100" alt="Frimousse the cat">
+                </div>
+
+                <!-- Side panel (desktop), description (mobile) -->
+                <div class="col-lg-4 p-3 post-panel">
+                    <div class="d-none d-lg-flex align-items-center pb-3">
+                        <img src="./content/avatar-64.jpg" alt="" width="32" class="rounded-circle">
+                        <strong class="fs-5 ps-3 text-white">Frimousse the cat</strong>
+                    </div>
+                    <p id="post-title" class="m-0 ps-lg-5 text-white"></p>
+                </div>
+
+                <!-- Close (desktop) -->
+                <a class="d-none d-lg-block position-absolute top-0 start-100 w-auto px-2 pt-2 ms-xl-4 fs-2 lh-1 text-white" href="./" aria-label="Close">
+                    <i class="bi bi-x-lg"></i>
+                </a>
+
+            </div>
         </div>
+    </main>
 
-        <!-- Picture -->
-        <img id="post-img" src="./assets/img/img-blank.jpg" class="img-fluid rounded" style="width: 100%" alt="...">
-
-        <!-- Description -->
-        <div class="py-2">
-            <strong style="font-size:1em;">POST</strong>
-        </div>
-    </div>
-
+    <script src="./assets/js/jquery-3.7.1.slim.min.js"></script>
+    <script src="./assets/js/my-app.js"></script>
+    <script>
+        $(document).ready(function () {
+            initPostPage();
+        });
+    </script>
 </body>
-
-<script type="text/javascript">
-    const urlObject = new URL(window.location);
-    const paramValue = urlObject.searchParams.get('post');
-    document.getElementById('post-img').src = `./content/posts/${paramValue}.jpg`;
-</script>
 
 </html>

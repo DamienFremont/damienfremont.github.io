@@ -20,6 +20,7 @@
     --bs-body-color-rgb: #{to-rgb(#bebfc0)};
     --bs-body-bg: #0c1014;
     --bs-body-bg-rgb: #{to-rgb(#0c1014)};
+    --bs-tertiary-bg: #2b2b2b;
 
     .fs-post img.border {
         border-color: var(--bs-body-bg) !important;
@@ -27,5 +28,21 @@
 
     a {
         color: var(--bs-body-color);
+    }
+
+    .navbar-brand:hover {
+        color: var(--bs-body-color);
+    }
+}
+
+/* post.html, desktop only: grey side panel next to the picture, round outer corners */
+@media (min-width: 992px) {
+    #post-img {
+        border-radius: var(--bs-border-radius-xl) 0 0 var(--bs-border-radius-xl);
+    }
+
+    .post-panel {
+        background-color: var(--bs-tertiary-bg);
+        border-radius: 0 var(--bs-border-radius-xl) var(--bs-border-radius-xl) 0;
     }
 }
