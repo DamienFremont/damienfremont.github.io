@@ -14,9 +14,9 @@ Hi everyone,
 This is the complete source code for my game Cars2048 (Android, 2017, Unity3D)
 
 Check it out here :
-- [Unity project on GitHub](https://github.com/FremontGames/Cars2048)
+- [Unity project on GitHub](https://github.com/DamienFremont/cars2048-mobile-game)
 
-- [Photoshop and Blender assets on GitHub](https://github.com/FremontGames/Cars2048-assets)
+- [Photoshop and Blender assets on GitHub](https://github.com/DamienFremont/cars2048-mobile-game-assets)
 
 The primary intent of this release is for entertainment and educational purposes.
 
