@@ -44,6 +44,7 @@
             <a class="navbar-brand text-secondary" href="./" aria-label="Back">
                 <i class="bi bi-arrow-left icon-bold display-5 lh-1"></i>
             </a>
+            <h1 class="fs-2 text-secondary">Posts</h1>
         </div>
     </nav>
 
@@ -65,23 +66,23 @@
                 </div>
 
                 <!-- Side panel (desktop), description (mobile) -->
-                <div class="col-lg-4 p-3 post-panel">
+                <div class="col-lg-4 p-3 pb-3 pb-lg-3 post-panel">
                     <div class="d-none d-lg-flex align-items-center pb-3">
                         <img src="./content/avatar.x64.webp" alt="Photo" class="rounded-circle"
                         width="32" style="background-color: #2b2b2b;" >
-                        <strong class="fs-5 ps-3 text-white">Frimousse the cat</strong>
+                        <strong class="fs-5 ps-3 text-white">Frimousse the Cat</strong>
                     </div>
-                    <!-- Newer and older pictures, shown by initPostPage() when there is one -->
-                    <div class="post-nav-row d-flex d-lg-block mb-3 mb-lg-0">
+                    <!-- Newer and older pictures (desktop), shown by initPostPage() when there is one -->
+                    <div class="d-none d-lg-block">
                         <a id="post-newer" class="btn btn-outline-secondary rounded-circle text-secondary post-nav post-nav-newer" aria-label="Newer picture" hidden>
                             <i class="bi bi-caret-left-fill"></i>
                         </a>
-                        <a id="post-older" class="btn btn-outline-secondary rounded-circle text-secondary post-nav post-nav-older ms-auto" aria-label="Older picture" hidden>
+                        <a id="post-older" class="btn btn-outline-secondary rounded-circle text-secondary post-nav post-nav-older" aria-label="Older picture" hidden>
                             <i class="bi bi-caret-right-fill"></i>
                         </a>
                     </div>
                     <!-- Description-->
-                    <p id="post-title" class="pt-3 pt-lg-1 m-0 ps-lg-1 text-white"></p>
+                    <p id="post-title" class="pt-0 pt-lg-1 m-0 ps-lg-1 text-white"></p>
                 </div>
 
                 <!-- Close (desktop) -->
@@ -91,6 +92,22 @@
 
             </div>
         </div>
+
+        <!-- Older posts, below the opened one (mobile) -->
+        <div id="feed" class="d-lg-none"></div>
+
+        <!-- One older post, filled by initPostPage() with api/posts-index.json -->
+        <template id="feed-template">
+            <article class="container p-0">
+                <div class="d-flex align-items-center p-2">
+                    <img src="./content/avatar.x64.webp" alt="" width="32" class="rounded-circle">
+                    <strong class="fs-5 ps-3 text-white">Frimousse the Cat</strong>
+                </div>
+                <img src="./assets/img/img-blank.jpg" alt="Frimousse the cat" loading="lazy"
+                    style="background-color: #2b2b2b;" class="feed-img d-block w-100">
+                <p class="feed-title px-3 pt-4 pb-5 m-0 text-white"></p>
+            </article>
+        </template>
     </main>
 
     <script src="./assets/js/my-app.js"></script>

@@ -2,6 +2,7 @@ const POSTS_PER_ROW = 3;
 const FIRST_ROWS_DESKTOP = 6;
 const FIRST_ROWS_MOBILE = 8;
 const NEXT_ROWS = 8; // each time the end of the grid is reached
+const DESCRIPTION_SUFFIX = ' - Frimousse the Cat. #pet #cat #tabbycat';
 
 // ---------- PUBLIC ----------
 // Called by the html pages
@@ -15,12 +16,12 @@ async function initIndexPage() {
     loadPostsOnScroll(posts.reverse());
 }
 
-// post.html: show the picture, the date and the neighbours of the post given in the address (?post=...)
+// post.html: show the post given in the address (?post=...), the links to its neighbours (desktop) and the older posts (mobile)
 async function initPostPage() {
     const paramValue = new URL(window.location).searchParams.get('post');
     if (paramValue) {
         document.getElementById('post-img').src = `./content/posts/${paramValue}.webp`;
-        document.getElementById('post-title').textContent = formatFilenameToDatePlace(paramValue);
+        document.getElementById('post-title').textContent = formatDescription(paramValue);
 
         // posts are sorted from the oldest to the newest
         const posts = await fetchPosts();
@@ -28,6 +29,7 @@ async function initPostPage() {
         if (index >= 0) {
             showPostLink('post-newer', posts[index + 1]);
             showPostLink('post-older', posts[index - 1]);
+            posts.slice(0, index).reverse().forEach(appendFeedPost);
         }
     }
 }
@@ -85,6 +87,14 @@ function appendPost(post) {
     document.getElementById('posts').append(item);
 }
 
+// Add one post below the others in post.html (the browser loads its picture when it gets close to the screen)
+function appendFeedPost(post) {
+    const item = document.getElementById('feed-template').content.cloneNode(true);
+    item.querySelector('.feed-img').src = post.filepath;
+    item.querySelector('.feed-title').textContent = formatDescription(post.name);
+    document.getElementById('feed').append(item);
+}
+
 // Show a link of post.html to another post (it stays hidden if there is none)
 function showPostLink(id, post) {
     if (post) {
@@ -96,6 +106,11 @@ function showPostLink(id, post) {
 
 function getPostUrl(post) {
     return `./post.html?post=${encodeURIComponent(post.name)}`;
+}
+
+// Text below the picture of a post
+function formatDescription(filename) {
+    return formatFilenameToDatePlace(filename) + DESCRIPTION_SUFFIX;
 }
 
 // 20220212_005832-compressed => 2022-02-12 00:58

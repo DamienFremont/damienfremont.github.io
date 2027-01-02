@@ -52,9 +52,17 @@
     -webkit-text-stroke: 0.05em currentColor;
 }
 
-/* post.html, newer and older buttons: under the picture (mobile), each side of the card (desktop) */
+/* post.html, older posts (mobile): keep the place of a picture before it is loaded */
+.feed-img {
+    aspect-ratio: 1;
+}
+
+/* post.html, newer and older buttons (desktop): each side of the card */
 .post-nav {
-    --post-nav-size: 3.25rem;
+    --post-nav-size: 2.75rem;
+    --post-nav-gap: 0.25rem;
+    position: absolute;
+    top: calc(50% - var(--post-nav-size) / 2);
     display: flex;
     align-items: center;
     justify-content: center;
@@ -63,28 +71,12 @@
     font-size: 1.5rem;
 }
 
-@media (max-width: 991.98px) {
-    /* Keep the place of the buttons before they are shown */
-    .post-nav-row {
-        min-height: 3.25rem;
-    }
+.post-nav-newer {
+    right: calc(100% + var(--post-nav-gap));
 }
 
-@media (min-width: 992px) {
-    .post-nav {
-        --post-nav-size: 2.75rem;
-        --post-nav-gap: 0.25rem;
-        position: absolute;
-        top: calc(50% - var(--post-nav-size) / 2);
-    }
-
-    .post-nav-newer {
-        right: calc(100% + var(--post-nav-gap));
-    }
-
-    .post-nav-older {
-        left: calc(100% + var(--post-nav-gap));
-    }
+.post-nav-older {
+    left: calc(100% + var(--post-nav-gap));
 }
 
 @media (min-width: 1200px) {
