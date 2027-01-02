@@ -1,7 +1,7 @@
 const POSTS_PER_ROW = 3;
-const FIRST_ROWS_DESKTOP = 3;
-const FIRST_ROWS_MOBILE = 4;
-const NEXT_ROWS = 3; // each time the end of the grid is reached
+const FIRST_ROWS_DESKTOP = 6;
+const FIRST_ROWS_MOBILE = 8;
+const NEXT_ROWS = 8; // each time the end of the grid is reached
 
 // ---------- PUBLIC ----------
 // Called by the html pages
