@@ -15,12 +15,20 @@ async function initIndexPage() {
     loadPostsOnScroll(posts.reverse());
 }
 
-// post.html: show the picture and the date of the post given in the address (?post=...)
-function initPostPage() {
+// post.html: show the picture, the date and the neighbours of the post given in the address (?post=...)
+async function initPostPage() {
     const paramValue = new URL(window.location).searchParams.get('post');
     if (paramValue) {
         document.getElementById('post-img').src = `./content/posts/${paramValue}.webp`;
         document.getElementById('post-title').textContent = formatFilenameToDatePlace(paramValue);
+
+        // posts are sorted from the oldest to the newest
+        const posts = await fetchPosts();
+        const index = posts.findIndex((post) => post.name === paramValue);
+        if (index >= 0) {
+            showPostLink('post-newer', posts[index + 1]);
+            showPostLink('post-older', posts[index - 1]);
+        }
     }
 }
 
@@ -65,7 +73,7 @@ function loadPostsOnScroll(posts) {
 // Add one post to the page, from the template of index.html
 function appendPost(post) {
     const item = document.getElementById('post-template').content.cloneNode(true);
-    item.querySelector('a').href = `./post.html?post=${encodeURIComponent(post.name)}`;
+    item.querySelector('a').href = getPostUrl(post);
 
     // Small picture first, then the full size one
     const img = item.querySelector('img');
@@ -75,6 +83,19 @@ function appendPost(post) {
     // fullImg.src = post.filepath;
 
     document.getElementById('posts').append(item);
+}
+
+// Show a link of post.html to another post (it stays hidden if there is none)
+function showPostLink(id, post) {
+    if (post) {
+        const link = document.getElementById(id);
+        link.href = getPostUrl(post);
+        link.hidden = false;
+    }
+}
+
+function getPostUrl(post) {
+    return `./post.html?post=${encodeURIComponent(post.name)}`;
 }
 
 // 20220212_005832-compressed => 2022-02-12 00:58

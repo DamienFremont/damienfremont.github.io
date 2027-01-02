@@ -41,8 +41,8 @@
     <!-- Header (mobile) -->
     <nav class="navbar d-lg-none" data-bs-theme="my-app" aria-label="Back navigation">
         <div class="container justify-content-start">
-            <a class="navbar-brand" href="./" aria-label="Back">
-                <i class="bi bi-arrow-left"></i>
+            <a class="navbar-brand text-secondary" href="./" aria-label="Back">
+                <i class="bi bi-arrow-left icon-bold display-5 lh-1"></i>
             </a>
         </div>
     </nav>
@@ -71,11 +71,21 @@
                         width="32" style="background-color: #2b2b2b;" >
                         <strong class="fs-5 ps-3 text-white">Frimousse the cat</strong>
                     </div>
-                    <p id="post-title" class="m-0 ps-lg-5 text-white"></p>
+                    <!-- Newer and older pictures, shown by initPostPage() when there is one -->
+                    <div class="post-nav-row d-flex d-lg-block mb-3 mb-lg-0">
+                        <a id="post-newer" class="btn btn-outline-secondary rounded-circle text-secondary post-nav post-nav-newer" aria-label="Newer picture" hidden>
+                            <i class="bi bi-caret-left-fill"></i>
+                        </a>
+                        <a id="post-older" class="btn btn-outline-secondary rounded-circle text-secondary post-nav post-nav-older ms-auto" aria-label="Older picture" hidden>
+                            <i class="bi bi-caret-right-fill"></i>
+                        </a>
+                    </div>
+                    <!-- Description-->
+                    <p id="post-title" class="pt-3 pt-lg-1 m-0 ps-lg-1 text-white"></p>
                 </div>
 
                 <!-- Close (desktop) -->
-                <a class="d-none d-lg-block position-absolute top-0 start-100 w-auto px-2 pt-2 ms-xl-4 fs-2 lh-1 text-white" href="./" aria-label="Close">
+                <a class="d-none d-lg-block position-absolute top-0 start-100 w-auto pt-2 ms-1 ms-xl-4 icon-bold display-5 lh-1 text-secondary" href="./" aria-label="Close">
                     <i class="bi bi-x-lg"></i>
                 </a>
 

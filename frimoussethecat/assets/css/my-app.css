@@ -47,6 +47,54 @@
     }
 }
 
+/* post.html, close and back icons: thicker lines */
+.icon-bold {
+    -webkit-text-stroke: 0.05em currentColor;
+}
+
+/* post.html, newer and older buttons: under the picture (mobile), each side of the card (desktop) */
+.post-nav {
+    --post-nav-size: 3.25rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: var(--post-nav-size);
+    height: var(--post-nav-size);
+    font-size: 1.5rem;
+}
+
+@media (max-width: 991.98px) {
+    /* Keep the place of the buttons before they are shown */
+    .post-nav-row {
+        min-height: 3.25rem;
+    }
+}
+
+@media (min-width: 992px) {
+    .post-nav {
+        --post-nav-size: 2.75rem;
+        --post-nav-gap: 0.25rem;
+        position: absolute;
+        top: calc(50% - var(--post-nav-size) / 2);
+    }
+
+    .post-nav-newer {
+        right: calc(100% + var(--post-nav-gap));
+    }
+
+    .post-nav-older {
+        left: calc(100% + var(--post-nav-gap));
+    }
+}
+
+@media (min-width: 1200px) {
+    .post-nav {
+        --post-nav-size: 4rem;
+        --post-nav-gap: 1rem;
+        font-size: 2rem;
+    }
+}
+
 /* index.html, posts: keep the place of a photo before it is loaded */
 .fs-post img {
     width: 100%;
